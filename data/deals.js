@@ -4,7 +4,7 @@ window.DEAL_DATA = {
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-11-27T10:49:10+08:00",
+    "updated": "2026-11-28T22:00:56+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -13,83 +13,15 @@ window.DEAL_DATA = {
     "adsenseClientId": "ca-pub-1777376842974340",
     "stats": {
       "total": 175,
-      "active": 40,
-      "ending": 19,
-      "expired": 135,
+      "active": 38,
+      "ending": 21,
+      "expired": 137,
       "flight": 19,
       "dining": 156,
       "hotel": 0
     }
   },
   "deals": [
-    {
-      "id": "dining-teahouse-crabfirstjin111-20261111",
-      "category": "dining",
-      "title": "茶皇殿・茶皇漁港雙11：自撈鮮活阿拉斯加蟹首斤 HK$111（原價 HK$338/斤）",
-      "subtitle": "KKday 雙11 快閃 · 11/11 15:00 開搶至 11/27 · 11/12 至 12/30 適用",
-      "venue": "茶皇殿／茶皇漁港（8 門店）",
-      "priceLabel": "自撈鮮活阿拉斯加蟹（4 斤）：首斤 HK$111，4 斤 HK$555（原價每斤 HK$338）；另有 HK$148/斤、HK$168/斤及獨家 HK$188/斤，需 6 位或 8 位起入座、額外惠顧小菜，另收原價加一及茶芥",
-      "priceValue": 111,
-      "originalLabel": "阿拉斯加蟹原價每斤 HK$338",
-      "discountPct": 33,
-      "endsAt": "2026-11-27T23:59:00+08:00",
-      "period": "KKday 預訂期：2026-11-11 15:00 至 2026-11-27 23:59；使用日期：2026-11-12 至 2026-12-30（12/11–13 及 12/18–22 不適用）",
-      "summary": "茶皇殿雙11 快閃今日 3 時開搶：自撈鮮活阿拉斯加蟹首斤 HK$111，對照原價每斤 HK$338 即係約 3 折；一次過食 4 斤都只係 HK$555。另有 HK$148/斤、HK$168/斤同獨家 HK$188/斤方案。留意要 6 位或 8 位起入座、需額外惠顧小菜，現場另收原價加一及茶芥；12 月 11–13 日同 18–22 日不適用。價格以 KKday 頁面即時顯示為準。",
-      "highlights": [
-        "阿拉斯加蟹首斤 HK$111（原價 HK$338/斤，約 3 折）；4 斤 HK$555",
-        "另有 HK$148／HK$168／獨家 HK$188 每斤方案",
-        "使用期 11/12 至 12/30（12/11–13、12/18–22 不適用）",
-        "需 6 或 8 位起入座、額外惠顧小菜；11/11 15:00 開搶"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E7%9A%87%E6%AE%BF%20%E9%A6%99%E6%B8%AF",
-      "sourceLabel": "GroupBuya 557233（轉載 KKday 雙11 官方 promo hk-double11 方案）",
-      "sourceUrl": "https://www.groupbuya.com/jetso/557233-KKday-%E9%9B%9911%E5%BF%AB%E9%96%8311%E6%9C%8811",
-      "tags": [
-        "雙11",
-        "快閃",
-        "阿拉斯加蟹",
-        "海鮮"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-metropolis-promenade-xmas-kkday-20261121",
-      "category": "dining",
-      "title": "紅磡都會海逸酒店 Promenade 聖誕自助餐快閃：午餐人均 HK$388、晚餐 HK$618（低至 62 折）",
-      "subtitle": "今日 12:00 開搶至 11/27 · 買二送一／買二送二 · 週末下午茶買一送一人均 HK$318 · 12/31 次輪可到戶外花園看煙花",
-      "venue": "紅磡都會道 7 號都會海逸酒店 7 樓 西餐廳 Promenade（港鐵紅磡站 C2 出口）",
-      "priceLabel": "聖誕及元旦國際美食自助午餐 3 位 HK$1,164 起（人均 HK$388，原價 HK$647/位，約 6 折）；自助晚餐 3 位 HK$1,854 起（人均 HK$618，原價 HK$922/位，約 67 折）；11 月自助晚餐買二送二 4 位 HK$2,152（人均 HK$538，一至四）；週末下午茶買一送一 2 位 HK$636 起（人均 HK$318，原價 HK$460/位，約 69 折）；以上已包原價加一，部分方案含無限暢飲指定餐酒",
-      "priceValue": 388,
-      "originalLabel": "原價午餐 HK$647/位、晚餐 HK$922/位、週末下午茶 HK$460/位（已包原價加一，U Food 引 KKday）",
-      "discountPct": 62,
-      "endsAt": "2026-11-27T23:59:00+08:00",
-      "period": "預訂期：2026-11-21 12:00 至 11-27 23:59（KKday 快閃）；使用期：2026-11 至 2027-01-01；最早可預訂日：下午茶 11/21、自助晚餐 11/23、聖誕午餐 12/3；12/24–26 及 31 為「夜幕降臨・聖誕舞會之夜」主題，12/31 次輪顧客可到戶外花園 The Patio 看煙花",
-      "summary": "紅磡都會海逸酒店西餐廳 Promenade 今日中午 12 點在 KKday 開搶聖誕自助餐快閃，至 11 月 27 日 23:59。買二送一後，12 月至 1 月 1 日的國際美食自助午餐人均 HK$388 起（原價 HK$647）、自助晚餐人均 HK$618 起（原價 HK$922），大約 6 至 67 折；11 月自助晚餐買二送二 4 位 HK$2,152，人均 HK$538。想平平哋試就先搶週末下午茶買一送一，2 位 HK$636 起、人均 HK$318，成人每位送指定紅酒、白酒或啤酒一杯。12 月 24 至 26 日及 31 日轉「聖誕舞會之夜」主題，有即開生蠔、香草烤聖誕火雞、威靈頓牛肉及即席火焰海中鮮，12 月 24、25 日有聖誕老人巡禮。滿 HK$500 輸入碼【263PAY30】減 HK$30；恒生信用卡簽滿 HK$1,000 再回贈價值 HK$250 KKday Points。名額有限，一切以 KKday 頁面為準。",
-      "highlights": [
-        "聖誕午餐人均 HK$388 起（原價 HK$647，約 6 折）",
-        "聖誕晚餐人均 HK$618 起（原價 HK$922，約 67 折）",
-        "週末下午茶買一送一 2 位 HK$636（人均 HK$318）",
-        "11 月晚餐買二送二 4 位 HK$2,152（人均 HK$538）",
-        "預訂 11/21 12:00–11/27 23:59；碼 263PAY30 滿 $500 減 $30"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E7%A3%A1%E9%83%BD%E6%9C%83%E6%B5%B7%E9%80%B8%E9%85%92%E5%BA%97%20Promenade%20%E8%A5%BF%E9%A4%90%E5%BB%B3",
-      "sourceLabel": "U Food（2026-11-19）KKday 快閃詳情 · GroupBuya（2026-11-21）雙源核實",
-      "sourceUrl": "https://ufood.com.hk/restaurant/news/detail/20119709",
-      "bookingUrl": "https://www.kkday.com/zh-hk/product/143340",
-      "tags": [
-        "自助餐",
-        "聖誕",
-        "酒店餐飲",
-        "買二送一",
-        "紅磡",
-        "KKday"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
     {
       "id": "dining-cafeonm-tst-crabfeast-30off-20261030",
       "category": "dining",
@@ -123,7 +55,7 @@ window.DEAL_DATA = {
         "蟹宴"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -159,7 +91,7 @@ window.DEAL_DATA = {
         "限時快閃"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -195,7 +127,7 @@ window.DEAL_DATA = {
         "買一送一"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -226,7 +158,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -257,7 +189,7 @@ window.DEAL_DATA = {
       ],
       "sample": false,
       "postedFacebook": true,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -288,7 +220,7 @@ window.DEAL_DATA = {
       ],
       "sample": false,
       "postedFacebook": true,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -318,7 +250,7 @@ window.DEAL_DATA = {
       ],
       "sample": false,
       "postedFacebook": true,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -353,7 +285,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -388,7 +320,7 @@ window.DEAL_DATA = {
         "10 月活動"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -423,7 +355,7 @@ window.DEAL_DATA = {
         "炭烤"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -459,7 +391,7 @@ window.DEAL_DATA = {
         "第2位優惠"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -494,7 +426,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": false,
       "postedThreads": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -528,7 +460,7 @@ window.DEAL_DATA = {
         "PayMe"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -563,7 +495,7 @@ window.DEAL_DATA = {
         "週年優惠"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -599,7 +531,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -633,7 +565,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -670,7 +602,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -704,8 +636,8 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-lhotel-islandsouth-ion-bogo2-20261125",
@@ -738,8 +670,8 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-baci-lkf-weekendbrunch-bogo-20261125",
@@ -773,8 +705,8 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-tokiojoe-lkf-weekendbrunch-bogo-20261125",
@@ -807,8 +739,8 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-ymca-salisbury-lunch-flash125-20261126",
@@ -844,7 +776,7 @@ window.DEAL_DATA = {
         "買一送一"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -880,7 +812,7 @@ window.DEAL_DATA = {
         "海鮮"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -917,7 +849,7 @@ window.DEAL_DATA = {
         "週末早午餐"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -955,7 +887,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 10,
+      "daysLeft": 9,
       "status": "active"
     },
     {
@@ -992,7 +924,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 16,
+      "daysLeft": 15,
       "status": "active"
     },
     {
@@ -1027,7 +959,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 21,
+      "daysLeft": 20,
       "status": "active"
     },
     {
@@ -1059,7 +991,7 @@ window.DEAL_DATA = {
         "早午餐"
       ],
       "sample": false,
-      "daysLeft": 23,
+      "daysLeft": 22,
       "status": "active"
     },
     {
@@ -1095,7 +1027,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 29,
+      "daysLeft": 28,
       "status": "active"
     },
     {
@@ -1129,7 +1061,7 @@ window.DEAL_DATA = {
         "酒店"
       ],
       "sample": false,
-      "daysLeft": 33,
+      "daysLeft": 32,
       "status": "active"
     },
     {
@@ -1164,7 +1096,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 34,
+      "daysLeft": 33,
       "status": "active"
     },
     {
@@ -1200,7 +1132,7 @@ window.DEAL_DATA = {
         "無限暢飲"
       ],
       "sample": false,
-      "daysLeft": 34,
+      "daysLeft": 33,
       "status": "active"
     },
     {
@@ -1236,7 +1168,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 34,
+      "daysLeft": 33,
       "status": "active"
     },
     {
@@ -1272,7 +1204,7 @@ window.DEAL_DATA = {
         "蟹粉"
       ],
       "sample": false,
-      "daysLeft": 34,
+      "daysLeft": 33,
       "status": "active"
     },
     {
@@ -1308,7 +1240,7 @@ window.DEAL_DATA = {
         "5折"
       ],
       "sample": false,
-      "daysLeft": 35,
+      "daysLeft": 34,
       "status": "active"
     },
     {
@@ -1344,7 +1276,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 37,
+      "daysLeft": 36,
       "status": "active"
     },
     {
@@ -1381,7 +1313,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 37,
+      "daysLeft": 36,
       "status": "active"
     },
     {
@@ -1417,7 +1349,7 @@ window.DEAL_DATA = {
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 65,
+      "daysLeft": 64,
       "status": "active"
     },
     {
@@ -6176,6 +6108,74 @@ window.DEAL_DATA = {
         "屯門",
         "黃金海岸",
         "Klook"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-teahouse-crabfirstjin111-20261111",
+      "category": "dining",
+      "title": "茶皇殿・茶皇漁港雙11：自撈鮮活阿拉斯加蟹首斤 HK$111（原價 HK$338/斤）",
+      "subtitle": "KKday 雙11 快閃 · 11/11 15:00 開搶至 11/27 · 11/12 至 12/30 適用",
+      "venue": "茶皇殿／茶皇漁港（8 門店）",
+      "priceLabel": "自撈鮮活阿拉斯加蟹（4 斤）：首斤 HK$111，4 斤 HK$555（原價每斤 HK$338）；另有 HK$148/斤、HK$168/斤及獨家 HK$188/斤，需 6 位或 8 位起入座、額外惠顧小菜，另收原價加一及茶芥",
+      "priceValue": 111,
+      "originalLabel": "阿拉斯加蟹原價每斤 HK$338",
+      "discountPct": 33,
+      "endsAt": "2026-11-27T23:59:00+08:00",
+      "period": "KKday 預訂期：2026-11-11 15:00 至 2026-11-27 23:59；使用日期：2026-11-12 至 2026-12-30（12/11–13 及 12/18–22 不適用）",
+      "summary": "茶皇殿雙11 快閃今日 3 時開搶：自撈鮮活阿拉斯加蟹首斤 HK$111，對照原價每斤 HK$338 即係約 3 折；一次過食 4 斤都只係 HK$555。另有 HK$148/斤、HK$168/斤同獨家 HK$188/斤方案。留意要 6 位或 8 位起入座、需額外惠顧小菜，現場另收原價加一及茶芥；12 月 11–13 日同 18–22 日不適用。價格以 KKday 頁面即時顯示為準。",
+      "highlights": [
+        "阿拉斯加蟹首斤 HK$111（原價 HK$338/斤，約 3 折）；4 斤 HK$555",
+        "另有 HK$148／HK$168／獨家 HK$188 每斤方案",
+        "使用期 11/12 至 12/30（12/11–13、12/18–22 不適用）",
+        "需 6 或 8 位起入座、額外惠顧小菜；11/11 15:00 開搶"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E7%9A%87%E6%AE%BF%20%E9%A6%99%E6%B8%AF",
+      "sourceLabel": "GroupBuya 557233（轉載 KKday 雙11 官方 promo hk-double11 方案）",
+      "sourceUrl": "https://www.groupbuya.com/jetso/557233-KKday-%E9%9B%9911%E5%BF%AB%E9%96%8311%E6%9C%8811",
+      "tags": [
+        "雙11",
+        "快閃",
+        "阿拉斯加蟹",
+        "海鮮"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-metropolis-promenade-xmas-kkday-20261121",
+      "category": "dining",
+      "title": "紅磡都會海逸酒店 Promenade 聖誕自助餐快閃：午餐人均 HK$388、晚餐 HK$618（低至 62 折）",
+      "subtitle": "今日 12:00 開搶至 11/27 · 買二送一／買二送二 · 週末下午茶買一送一人均 HK$318 · 12/31 次輪可到戶外花園看煙花",
+      "venue": "紅磡都會道 7 號都會海逸酒店 7 樓 西餐廳 Promenade（港鐵紅磡站 C2 出口）",
+      "priceLabel": "聖誕及元旦國際美食自助午餐 3 位 HK$1,164 起（人均 HK$388，原價 HK$647/位，約 6 折）；自助晚餐 3 位 HK$1,854 起（人均 HK$618，原價 HK$922/位，約 67 折）；11 月自助晚餐買二送二 4 位 HK$2,152（人均 HK$538，一至四）；週末下午茶買一送一 2 位 HK$636 起（人均 HK$318，原價 HK$460/位，約 69 折）；以上已包原價加一，部分方案含無限暢飲指定餐酒",
+      "priceValue": 388,
+      "originalLabel": "原價午餐 HK$647/位、晚餐 HK$922/位、週末下午茶 HK$460/位（已包原價加一，U Food 引 KKday）",
+      "discountPct": 62,
+      "endsAt": "2026-11-27T23:59:00+08:00",
+      "period": "預訂期：2026-11-21 12:00 至 11-27 23:59（KKday 快閃）；使用期：2026-11 至 2027-01-01；最早可預訂日：下午茶 11/21、自助晚餐 11/23、聖誕午餐 12/3；12/24–26 及 31 為「夜幕降臨・聖誕舞會之夜」主題，12/31 次輪顧客可到戶外花園 The Patio 看煙花",
+      "summary": "紅磡都會海逸酒店西餐廳 Promenade 今日中午 12 點在 KKday 開搶聖誕自助餐快閃，至 11 月 27 日 23:59。買二送一後，12 月至 1 月 1 日的國際美食自助午餐人均 HK$388 起（原價 HK$647）、自助晚餐人均 HK$618 起（原價 HK$922），大約 6 至 67 折；11 月自助晚餐買二送二 4 位 HK$2,152，人均 HK$538。想平平哋試就先搶週末下午茶買一送一，2 位 HK$636 起、人均 HK$318，成人每位送指定紅酒、白酒或啤酒一杯。12 月 24 至 26 日及 31 日轉「聖誕舞會之夜」主題，有即開生蠔、香草烤聖誕火雞、威靈頓牛肉及即席火焰海中鮮，12 月 24、25 日有聖誕老人巡禮。滿 HK$500 輸入碼【263PAY30】減 HK$30；恒生信用卡簽滿 HK$1,000 再回贈價值 HK$250 KKday Points。名額有限，一切以 KKday 頁面為準。",
+      "highlights": [
+        "聖誕午餐人均 HK$388 起（原價 HK$647，約 6 折）",
+        "聖誕晚餐人均 HK$618 起（原價 HK$922，約 67 折）",
+        "週末下午茶買一送一 2 位 HK$636（人均 HK$318）",
+        "11 月晚餐買二送二 4 位 HK$2,152（人均 HK$538）",
+        "預訂 11/21 12:00–11/27 23:59；碼 263PAY30 滿 $500 減 $30"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E7%A3%A1%E9%83%BD%E6%9C%83%E6%B5%B7%E9%80%B8%E9%85%92%E5%BA%97%20Promenade%20%E8%A5%BF%E9%A4%90%E5%BB%B3",
+      "sourceLabel": "U Food（2026-11-19）KKday 快閃詳情 · GroupBuya（2026-11-21）雙源核實",
+      "sourceUrl": "https://ufood.com.hk/restaurant/news/detail/20119709",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/143340",
+      "tags": [
+        "自助餐",
+        "聖誕",
+        "酒店餐飲",
+        "買二送一",
+        "紅磡",
+        "KKday"
       ],
       "sample": false,
       "daysLeft": 0,

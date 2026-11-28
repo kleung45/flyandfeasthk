@@ -47,6 +47,7 @@ JAPAN_FILE = ROOT / "japan.json"
 HOTELS_FILE = ROOT / "japan-hotels.json"
 DRIVE_FILE = ROOT / "japan-drive.json"
 BARS_FILE = ROOT / "japan-bars.json"
+TAIWAN_FILE = ROOT / "taiwan.json"
 SITEMAP = PROJECT / "sitemap.xml"
 
 # 日本美食專欄：城市顯示次序（未列出的城市按首次出現排在後面）
@@ -685,6 +686,7 @@ def nav_html(active: str) -> str:
         ("/japan/hotels/", "日本酒店", "japan-hotel"),
         ("/japan/drive/", "日本自駕", "japan-drive"),
         ("/japan/bars/", "日本酒吧", "japan-bar"),
+        ("/taiwan/", "中國台灣美食", "taiwan"),
         ("/guides/", "優惠攻略", "guides"),
         ("/about/", "關於本站", "about"),
     ]
@@ -726,6 +728,7 @@ def footer_html() -> str:
         '<a href="/japan/hotels/">日本酒店</a>'
         '<a href="/japan/drive/">日本自駕</a>'
         '<a href="/japan/bars/">日本酒吧</a>'
+        '<a href="/taiwan/">中國台灣美食</a>'
         '<a href="/guides/">優惠攻略</a>'
         "</div>"
         '<div class="footer-links">'
@@ -2770,6 +2773,7 @@ def build_404(deals: list[dict], meta: dict) -> str:
         ("餐廳優惠", "/deals/dining/"),
         ("酒店優惠", "/deals/hotel/"),
         ("日本美食", "/japan/"),
+        ("中國台灣美食", "/taiwan/"),
         ("優惠攻略", "/guides/"),
     ]
     body = (
@@ -2801,6 +2805,252 @@ def build_404(deals: list[dict], meta: dict) -> str:
         body=body,
         meta=meta,
         robots="noindex, follow",
+    )
+
+
+# --------------------------------------------------------------------------
+# 中國台灣美食專欄（/taiwan/）
+# --------------------------------------------------------------------------
+# 獨立頂層目錄，與 /japan/ 分開。資料檔 pipeline/taiwan.json。
+# 地圖合規：本欄不嵌入 Google Maps iframe，只提供門牌地址文字與來源連結；
+#   地點導向的 mapsUrl 僅作對外導航連結（target=_blank），不作站內地圖渲染。
+
+TAIWAN_CITY_ORDER = ["台北", "台中", "高雄", "台南", "桃園", "新竹", "花蓮", "宜蘭", "屏東", "金門"]
+
+
+def load_taiwan() -> list[dict]:
+    if not TAIWAN_FILE.exists():
+        return []
+    try:
+        payload = json.loads(TAIWAN_FILE.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return []
+    eats = payload.get("eats") or []
+    return [e for e in eats if e.get("id") and e.get("name")]
+
+
+def taiwan_card(e: dict) -> str:
+    url = f"/taiwan/{esc(e['id'])}/"
+    star = f"{e.get('rating'):.1f}" if isinstance(e.get("rating"), (int, float)) else "—"
+    reviews = ""
+    if e.get("reviews"):
+        reviews = f" · {e['reviews']:,} 則評論"
+    hl = ""
+    if e.get("tips"):
+        hl = "<ul>" + "".join(f"<li>{esc(t)}</li>" for t in e["tips"][:2]) + "</ul>"
+    return (
+        f'<article class="card" data-id="{esc(e["id"])}">'
+        '<div class="card-top">'
+        f'<span class="badge badge-dining">{esc(e.get("city") or "中國台灣")}</span>'
+        f'<span class="badge badge-rating" aria-label="Google 評分">{esc(star + " Google")}</span>'
+        '<span class="card-sticker st-dining" aria-hidden="true">🍜</span>'
+        "</div>"
+        f'<h3><a href="{url}">{esc(e["name"])}</a></h3>'
+        + (f'<p class="sub">{esc(e["nameEn"])}</p>' if e.get("nameEn") else "")
+        + f'<p class="route">{esc(e.get("cuisine") or "")}｜{esc(e.get("area") or "")}</p>'
+        + '<div class="price-row">'
+        f'<span class="price">{esc(e.get("priceRange") or "價位見詳情頁")}</span>'
+        f'<span class="save">★ {esc(star)}{esc(reviews)}</span>'
+        "</div>"
+        + (f'<p class="summary">{esc(e["blurb"])}</p>' if e.get("blurb") else "")
+        + hl
+        + f'<div class="card-foot"><span class="period">{esc(rating_line(e))}</span>'
+        f'<span class="actions"><a class="link-btn" href="{url}">睇詳情 →</a></span></div>'
+        + "</article>"
+    )
+
+
+def taiwan_grid(eats: list[dict]) -> str:
+    if not eats:
+        return '<p class="empty">這個城市暫時未有收錄的餐廳。</p>'
+    return '<div class="grid">' + "".join(taiwan_card(e) for e in eats) + "</div>"
+
+
+def build_taiwan_index(eats: list[dict], meta: dict) -> str:
+    site = (meta.get("siteUrl") or SITE_FALLBACK).rstrip("/")
+    updated = str(meta.get("updated") or "")[:10]
+    cities: list[str] = []
+    for e in eats:
+        c = str(e.get("city") or "其他")
+        if c not in cities:
+            cities.append(c)
+    cities.sort(key=lambda c: (TAIWAN_CITY_ORDER.index(c) if c in TAIWAN_CITY_ORDER else 99))
+
+    city_nav = "".join(
+        f'<a href="#city-{i}">{esc(c)}（{sum(1 for e in eats if e.get("city") == c)}）</a>'
+        for i, c in enumerate(cities)
+    )
+    sections = ""
+    for i, c in enumerate(cities):
+        pool = [e for e in eats if e.get("city") == c]
+        pool.sort(key=lambda e: -(e.get("rating") or 0))
+        sections += (
+            f'<h2 class="section-h2" id="city-{i}">📍 {esc(c)}'
+            f'<span class="ed-cat">共 {len(pool)} 間</span></h2>'
+            + taiwan_grid(pool)
+        )
+
+    body = (
+        '<main class="wrap page-main">'
+        + breadcrumb_html([("中國台灣美食", None)])
+        + '<div class="page-head">'
+        "<h1>🍜 中國台灣美食專欄：Google Maps 高分餐廳逐個講</h1>"
+        '<p class="page-lede">由台北的巷弄壽司到高雄的溫體牛肉火鍋，'
+        "這個專欄收羅中國台灣不同城市在 Google Maps 上高分、有相當評論規模的餐廳，"
+        "每間有獨立詳情頁：評分點解讀、價位預算、訂位與交通貼士，並附上資料來源，"
+        "等你唔使齋靠一句「好好食」做決定。</p>"
+        f'<div class="page-meta"><span>已收錄：<b>{len(eats)}</b> 間</span>'
+        f'<span>城市：<b>{len(cities)}</b> 個</span>'
+        f'<span>最後更新：<b>{esc(updated)}</b></span></div>'
+        + f'<div class="cat-nav">{city_nav}</div>'
+        "</div>"
+        + '<div class="prose">'
+        "<h2>收錄準則</h2>"
+        "<ul>"
+        "<li><b>評分以 Google Maps 為準</b>：評分與評論數由公開來源抄錄並附出處，"
+        "只收 4.3 分以上、評論數有相當規模，且有兩個來源評分一致的餐廳。</li>"
+        "<li><b>評分會浮動</b>：每筆資料標明核對日期，出發前請以 Google Map 即時顯示為準。</li>"
+        "<li><b>唔收閉門造車的評價</b>：我們不會自己「評分」，"
+        "兩來源評分矛盾或查不到可引用評分的餐廳一律不收。</li>"
+        "<li><b>地址要講到門牌級</b>：方便導航，但本欄不嵌入互動地圖，"
+        "只提供文字地址與對外導航連結。</li>"
+        "</ul>"
+        "</div>"
+        + sections
+        + "</main>"
+    )
+    return layout(
+        title="中國台灣美食專欄：Google Maps 高分餐廳推薦｜Fly & Feast HK",
+        desc=f"中國台灣不同城市的 Google Maps 高分餐廳專欄，現收錄 {len(eats)} 間，"
+             "每間附評分解讀、價位預算、訂位貼士及資料來源。",
+        path="/taiwan/",
+        body=body,
+        meta=meta,
+        active="taiwan",
+        ld=[breadcrumb_ld([("中國台灣美食", None)], site),
+            {"@context": "https://schema.org", "@type": "CollectionPage",
+             "name": "中國台灣美食專欄", "inLanguage": "zh-Hant-HK"}],
+    )
+
+
+def build_taiwan_eat_page(e: dict, peers: list[dict], meta: dict) -> str:
+    site = (meta.get("siteUrl") or SITE_FALLBACK).rstrip("/")
+    city = str(e.get("city") or "中國台灣")
+    url = f"/taiwan/{e['id']}/"
+    updated = str(meta.get("updated") or "")[:10]
+    star = f"{e.get('rating'):.1f}" if isinstance(e.get("rating"), (int, float)) else "—"
+
+    facts = [
+        ("城市／地區", f"{city} · {e.get('area') or '—'}"),
+        ("菜式", e.get("cuisine") or "—"),
+        ("招牌", e.get("signature") or "—"),
+        ("Google 評分", rating_line(e)),
+        ("價位", e.get("priceRange") or "—"),
+        ("地址", e.get("address") or "—"),
+    ]
+    facts_html = "".join(
+        f'<div class="deal-fact"><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>' for k, v in facts
+    )
+
+    rating = e.get("rating") or 0
+    review_n = e.get("reviews") or 0
+    rating_para = (
+        f"Google 評分 {star} 分，連同 {review_n:,} 則評論，"
+        + ("屬高分且樣本大的餐廳，分數唔會因為幾單新評價就大幅波動。" if review_n >= 2000
+           else "評分與評論規模都有參考價值，出發前覆核近三個月評價就更穩陣。")
+        + "評分與評論數會隨時間浮動，以上為收錄時抄錄的數字，以 Google Map 即時顯示為準。"
+    )
+    tips = [str(t) for t in (e.get("tips") or []) if str(t).strip()]
+    if not tips:
+        tips = ["暫時未有特別注意事項，建議出發前以 Google Map 與店家公佈為準。"]
+    editorial = (
+        '<section class="editorial">'
+        '<h2>🧾 編輯觀點 <span class="ed-cat">由評分、價位與收錄資料推導</span></h2>'
+        "<h3>評分點解讀</h3>"
+        f"<p>{esc(rating_para)}</p>"
+        "<h3>消費預算</h3>"
+        f"<p>標示價位：{esc(e.get('priceRange') or '以店家公佈為準')}。"
+        "價位與供應隨時變動，一切以店家即時資訊為準。</p>"
+        "<h3>去之前要知道</h3>"
+        "<ul>" + "".join(f"<li>{esc(t)}</li>" for t in tips) + "</ul>"
+        '<p class="ed-foot">本頁評分、地址與注意事項由 Fly &amp; Feast HK 編輯部根據公開來源'
+        "核對抄錄，最後核對日期見頁首資料。一切以店家及 Google Map 即時資訊為準。</p>"
+        "</section>"
+    )
+
+    related = [p for p in peers
+               if p.get("id") != e.get("id") and p.get("city") == e.get("city")]
+    related.sort(key=lambda p: abs((p.get("rating") or 0) - (e.get("rating") or 0)))
+
+    body = (
+        '<main class="wrap page-main">'
+        + breadcrumb_html([("中國台灣美食", "/taiwan/"), (e.get("name", ""), None)])
+        + '<article>'
+        '<div class="deal-hero">'
+        '<div class="card-top">'
+        '<span class="badge badge-dining">中國台灣美食</span>'
+        f'<span class="badge badge-rating">★ {esc(star)} Google</span>'
+        "</div>"
+        f"<h1>{esc(e.get('name'))}</h1>"
+        + (f'<p class="lede-line">{esc(e["nameEn"])}</p>' if e.get("nameEn") else "")
+        + '<div class="price-panel">'
+        f'<span class="p-now">{esc(e.get("priceRange") or "價位以店家公佈為準")}</span>'
+        '<span class="p-note">價位與營業時間以店家及 Google Map 即時資訊為準。</span>'
+        "</div>"
+        f'<dl class="deal-facts">{facts_html}</dl>'
+        "</div>"
+        + (f'<h2 class="section-h2">📖 編輯簡介</h2><p>{esc(e.get("blurb"))}</p>'
+           if e.get("blurb") else "")
+        + editorial
+        + (
+            '<div class="deal-actions">'
+            f'<a class="link-btn" href="{esc(e.get("mapsUrl") or "#")}" target="_blank" rel="noopener nofollow">'
+            "在 Google Maps 打開（導航／睇最新評價）→</a>"
+            '<a class="btn-ghost" href="/taiwan/">睇晒全部中國台灣餐廳</a>'
+            "</div>"
+            '<div class="source-block"><p><strong>評分與資料來源：</strong>'
+            + (
+                f'<a href="{esc(e["sourceUrl"])}" target="_blank" rel="noopener nofollow">'
+                f'{esc(e.get("sourceLabel") or e["sourceUrl"])}</a>'
+                if e.get("sourceUrl") else esc(e.get("sourceLabel"))
+            )
+            + f"</p><p>評分與評論數於 {esc(e.get('ratingCheckedAt') or updated)} 核對抄錄，"
+            "會隨時間浮動；營業時間、價格與供應隨時變動，一切以店家及 Google Map 即時資訊為準。</p></div>"
+        )
+        + "</article>"
+        + (
+            '<section class="related"><h2 class="section-h2">🔎 同城市仲有</h2>'
+            '<p class="section-note">評分最接近的同城選擇。</p>'
+            + taiwan_grid(related[:3])
+            + "</section>"
+            if related else ""
+        )
+        + "</main>"
+    )
+
+    trail = [("中國台灣美食", "/taiwan/"), (e.get("name", ""), None)]
+    ld = [
+        breadcrumb_ld(trail, site),
+        {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": e.get("name"),
+            "description": (e.get("blurb") or "")[:155],
+            "inLanguage": "zh-Hant-HK",
+            "dateModified": str(meta.get("updated") or ""),
+            "author": {"@type": "Organization", "name": "Fly & Feast HK 編輯部"},
+            "publisher": {"@type": "Organization", "name": "Fly & Feast HK"},
+            "mainEntityOfPage": {"@type": "WebPage", "@id": site + url},
+        },
+    ]
+    return layout(
+        title=f"{e.get('name')}｜{city} Google Maps 高分餐廳｜Fly & Feast HK",
+        desc=((e.get("blurb") or e.get("name") or "")[:155]),
+        path=url,
+        body=body,
+        meta=meta,
+        active="taiwan",
+        ld=ld,
     )
 
 
@@ -5444,7 +5694,8 @@ def _mtime_date(path: Path) -> str | None:
 def build_sitemap(deals: list[dict], meta: dict, japan_eats: list[dict] | None = None,
                   japan_hotels: list[dict] | None = None,
                   japan_routes: list[dict] | None = None,
-                  japan_bars: list[dict] | None = None) -> str:
+                  japan_bars: list[dict] | None = None,
+                  taiwan_eats: list[dict] | None = None) -> str:
     """產生 sitemap.xml。
 
     lastmod 用真實更新日期，唔再一律寫今日 —— 全部頁面都寫今日的話，
@@ -5457,12 +5708,13 @@ def build_sitemap(deals: list[dict], meta: dict, japan_eats: list[dict] | None =
     jp_hotel_date = _mtime_date(HOTELS_FILE) or today
     jp_drive_date = _mtime_date(DRIVE_FILE) or today
     jp_bar_date = _mtime_date(BARS_FILE) or today
+    tw_date = _mtime_date(TAIWAN_FILE) or today
     # 合規頁內容固定，只有實際改過才應更新 lastmod
     legal_date = "2026-09-24"
     # 首頁與優惠總覽頁的 lastmod = 最新一筆優惠的上架日（真的加了新內容才算更新）
     deal_dates = [d for d in (published_date(x) for x in deals) if d]
     index_date = max(
-        deal_dates + [jp_eat_date, jp_hotel_date, jp_drive_date, jp_bar_date],
+        deal_dates + [jp_eat_date, jp_hotel_date, jp_drive_date, jp_bar_date, tw_date],
         default=today,
     )
 
@@ -5497,6 +5749,10 @@ def build_sitemap(deals: list[dict], meta: dict, japan_eats: list[dict] | None =
             urls.append((f"{BARS_INDEX_PATH}{rk}/", "0.7", "weekly", jp_bar_date))
         for b in japan_bars:
             urls.append((f"{BARS_INDEX_PATH}{b['id']}/", "0.6", "weekly", jp_bar_date))
+    if taiwan_eats:
+        urls.append(("/taiwan/", "0.8", "weekly", tw_date))
+        for e in taiwan_eats:
+            urls.append((f"/taiwan/{e['id']}/", "0.6", "weekly", tw_date))
     urls.append(("/guides/", "0.8", "weekly", index_date))
     for g in GUIDES:
         urls.append((f"/guides/{g['slug']}/", "0.7", "weekly", index_date))
@@ -5688,13 +5944,23 @@ def build_all(meta: dict | None = None, deals: list[dict] | None = None) -> dict
     else:
         print("  日本酒吧專欄：japan-bars.json 無資料或不存在，已略過")
 
+    # 中國台灣美食專欄（/taiwan/ 頂層目錄，與 /japan/ 分開）
+    taiwan_eats = load_taiwan()
+    if taiwan_eats:
+        write_page(PROJECT / "taiwan" / "index.html", build_taiwan_index(taiwan_eats, meta))
+        for e in taiwan_eats:
+            write_page(PROJECT / "taiwan" / e["id"] / "index.html",
+                       build_taiwan_eat_page(e, taiwan_eats, meta))
+    else:
+        print("  中國台灣美食專欄：taiwan.json 無資料或不存在，已略過")
+
     write_page(PROJECT / "about" / "index.html", build_about(deals, meta))
     write_page(PROJECT / "contact" / "index.html", build_contact(deals, meta))
     write_page(PROJECT / "privacy" / "index.html", build_privacy(deals, meta))
     write_page(PROJECT / "terms" / "index.html", build_terms(deals, meta))
     write_page(PROJECT / "404.html", build_404(deals, meta))
 
-    total = build_sitemap(deals, meta, eats, hotels, routes, bars)
+    total = build_sitemap(deals, meta, eats, hotels, routes, bars, taiwan_eats)
     result = {
         "deals": written,
         "pages": written + 4 + 3 + 1 + len(GUIDES) + 4 + len(eats)
@@ -5703,7 +5969,8 @@ def build_all(meta: dict | None = None, deals: list[dict] | None = None) -> dict
                  + len(routes) + (1 if routes else 0) + (1 if routes else 0)
                  + n_drive_region_pages
                  + len(bars) + (1 if bars else 0) + (1 if bars else 0)
-                 + n_bar_region_pages,
+                 + n_bar_region_pages
+                 + len(taiwan_eats) + (1 if taiwan_eats else 0),
         "sitemap": total,
     }
     print(
@@ -5712,6 +5979,7 @@ def build_all(meta: dict | None = None, deals: list[dict] | None = None) -> dict
         f"{len(hotels)} 個日本酒店頁（另 {n_hotel_region_pages} 個地區排行頁）、"
         f"{len(routes)} 個日本自駕頁（另 {n_drive_region_pages} 個地區頁＋1 篇實務指南）、"
         f"{len(bars)} 個日本酒吧頁（另 {n_bar_region_pages} 個地區頁＋1 篇禮儀指南）、"
+        f"{len(taiwan_eats)} 個中國台灣美食頁、"
         f"{len(GUIDES)} 篇攻略、4 個合規頁；"
         f"sitemap 收錄 {total} 條 URL"
         + (f"；已清除 {pruned} 個優惠孤兒頁面" if pruned else "")

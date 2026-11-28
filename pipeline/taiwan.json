@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "updated": "2026-11-28",
+    "siteUrl": "https://www.flyandfeasthk.com",
+    "disclaimer": "評分與評論數由公開來源抄錄，會隨時間浮動，一切以 Google Map 即時顯示為準。",
+    "rotation": ["台北", "台中", "高雄", "台南", "桃園", "新竹", "花蓮", "沖繩"]
+  },
+  "eats": [
+    {
+      "id": "tw-taipei-yosushi",
+      "name": "游壽司 中山店",
+      "nameEn": "Yo Sushi (Zhongshan)",
+      "city": "台北",
+      "area": "中山區 · 近當代藝術館",
+      "cuisine": "日本料理／無菜單 Omakase",
+      "signature": "比目魚鰭邊肉、海膽、鮭魚卵丼、玉子燒",
+      "rating": 4.5,
+      "reviews": 1446,
+      "ratingCheckedAt": "2026-11-28",
+      "priceRange": "午餐套餐 NT$520–580；晚餐 Omakase 約 NT$1,600–1,800／位（來源標示，實際以店家為準）",
+      "address": "台北市中山區民安里中山北路一段126巷14-1號（10491）",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%B8%E5%AF%BF%E5%8F%B8%20%E4%B8%AD%E5%B1%B1%E5%BA%97%20%E5%8F%B0%E5%8C%97",
+      "blurb": "中山巷內只有十九個吧台座位的小型壽司店，午市有 NT$520 起的三款 Omakase 風格套餐，晚市做正式 Omakase。評分在兩個公開來源都係 4.5，評論逾一千四百則，屬台北壽司價位同質素都用得着的一間。",
+      "tips": [
+        "座位少（吧台約 19 位），午晚市都建議先訂位，晚市部分時段需信用卡擔保",
+        "午市套餐 NT$520–580，是同類 Omakase 中較易負擔的入場選擇",
+        "周一休息；不善中文者店方可透過 iPad 提供菜名與圖片對照"
+      ],
+      "sourceLabel": "Wanderlog 游壽司中山店Place 頁（From Google 4.5／1,446 則）；Restaurant Guru Yo Sushi Taipei（Google 4.5／1,405 票）",
+      "sourceUrl": "https://wanderlog.com/place/details/1559848",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "id": "tw-taipei-taizhizui",
+      "name": "台之最 台菜餐廳",
+      "nameEn": "Tai Zhi Zui Restaurant",
+      "city": "台北",
+      "area": "士林區 · 陽明山文化大學附近",
+      "cuisine": "台式合菜／台菜",
+      "signature": "紅燒豬腳、五更腸旺、蛤蜊絲瓜、白斬雞、拔絲地瓜",
+      "rating": 4.5,
+      "reviews": 593,
+      "ratingCheckedAt": "2026-11-28",
+      "priceRange": "人均約 NT$400–600；四人合菜約 NT$2,340（來源標示，實際以店家為準）",
+      "address": "台北市士林區愛富一街2號（111）",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B9%8B%E6%9C%80%20%E5%A3%AB%E6%9E%97%E5%8D%80%20%E5%8F%B0%E5%8C%97",
+      "blurb": "陽明山文化大學附近的台菜合菜店，空間寬敞、有免費停車場，適合一家大細或多人聚餐。評分在 Restaurant Guru 的 Google 數據為 4.5，約六百則評論；招牌紅燒豬腳與五更腸旺在多篇食記都獲點名。",
+      "tips": [
+        "適合多人點合菜分食，四人套餐來源記錄約 NT$2,340",
+        "有免費停車場，自駕上山較方便；亦可搭公車上陽明山",
+        "建議先訂位，尤其假日與寒暑假"
+      ],
+      "sourceLabel": "Restaurant Guru Tai Zhi Zui Restaurant Taipei（Google 4.5／593 票）；OpenRice 台灣 台之最（地址與招牌菜）",
+      "sourceUrl": "https://restaurantguru.com/Tai-Zhi-Zui-Restaurant-Taipei",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "id": "tw-taichung-tangzhan",
+      "name": "唐啄 公益店（TANG ZHAN）",
+      "nameEn": "TANG ZHAN Gongyi Branch",
+      "city": "台中",
+      "area": "南屯區 · 公益路水安宮一帶",
+      "cuisine": "台式／火鍋・家常合菜",
+      "signature": "芝麻油湯底火鍋、現燙肉品、梅子汁",
+      "rating": 4.5,
+      "reviews": 11233,
+      "ratingCheckedAt": "2026-11-28",
+      "priceRange": "人均約 NT$400–600；多人聚餐可達 NT$800–1,800（來源標示，實際以店家為準）",
+      "address": "台中市南屯區公益路二段248號",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%94%90%E5%96%BB%20%E5%85%AC%E7%9B%8A%E5%BA%97%20%E5%8F%B0%E4%B8%AD",
+      "blurb": "台中公益路一帶的人氣台式火鍋店，營業到凌晨兩點，湯底與肉品是多數評論焦點。Restaurant Guru 抄錄的 Google 評分為 4.5，評論逾一萬一千則，屬樣本極大的高分店，但尖峰時間服務節奏較急。",
+      "tips": [
+        "評論逾萬則，分數穩定但尖峰時段服務較匆忙，可避開熱門晚餐時段",
+        "營業至凌晨 2 點，適合宵夜場",
+        "公益路一帶停車較擠，建議搭捷運至水安宮站再步行"
+      ],
+      "sourceLabel": "Restaurant Guru TANG ZHAN Gongyi Branch Taichung（Google 4.5／11,233 票）",
+      "sourceUrl": "https://restaurantguru.com/amp/TANG-ZHAN-Gongyi-Branch-Taichung",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "id": "tw-kaohsiung-hudong",
+      "name": "湖東牛肉館",
+      "nameEn": "Hudong Beef Restaurant",
+      "city": "高雄",
+      "area": "湖內區 · 近台南邊界",
+      "cuisine": "溫體牛肉火鍋",
+      "signature": "現切溫體牛肉、牛臉頰、清甜牛骨湯底、肉燥飯",
+      "rating": 4.5,
+      "reviews": 2993,
+      "ratingCheckedAt": "2026-11-28",
+      "priceRange": "人均約 NT$600–1,000（來源標示，實際以店家為準）",
+      "address": "高雄市湖內區湖東里中山路一段107號（829）",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B9%96%E6%9D%B1%E7%89%9B%E8%82%89%E9%A4%A8%20%E9%AB%98%E9%9B%84",
+      "blurb": "高雄湖內區的溫體牛肉火鍋名店，連續兩年獲米其林必比登推介。來源抄錄的 Google 評分為 4.5、約三千則評論；招牌係每日現切溫體牛，下湯三至五秒就食得，湯底清甜。位置偏远且要訂位，但多篇評論都覺得值得專程去。",
+      "tips": [
+        "位置較遠（近台南邊界），建議自駕或事先安排交通",
+        "熱門時段一位難求，务必提前訂位；只收現金",
+        "牛肉下湯約 3–5 秒最嫩；湯頭前段最清甜，涮多會混濁"
+      ],
+      "sourceLabel": "RankedFood 湖東牛肉館（Google 4.5／2,993 則，米其林必比登）；在地人在臺灣 locguy（4.5／3,300+ 則）",
+      "sourceUrl": "https://rankedfood.com/restaurant/%E6%B9%96%E6%9D%B1%E7%89%9B%E8%82%89%E9%A4%A8/",
+      "addedAt": "2026-11-28"
+    }
+  ]
+}
