@@ -4,7 +4,7 @@ window.DEAL_DATA = {
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-11-28T22:00:56+08:00",
+    "updated": "2026-11-29T13:51:41+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -12,52 +12,16 @@ window.DEAL_DATA = {
     "gtmContainerId": "GTM-KQVGKZTS",
     "adsenseClientId": "ca-pub-1777376842974340",
     "stats": {
-      "total": 175,
-      "active": 38,
-      "ending": 21,
-      "expired": 137,
+      "total": 177,
+      "active": 39,
+      "ending": 24,
+      "expired": 138,
       "flight": 19,
-      "dining": 156,
+      "dining": 158,
       "hotel": 0
     }
   },
   "deals": [
-    {
-      "id": "dining-cafeonm-tst-crabfeast-30off-20261030",
-      "category": "dining",
-      "title": "尖東海景嘉福洲際 Café on M 秋日蟹宴自助晚餐 7 折，連加一每位 HK$694.4",
-      "subtitle": "限定 10/30–31 及 11/27–28 四晚 · 每位 2 隻大閘蟹＋即點即製皇帝蟹腳 · 官網網上商店 7 折",
-      "venue": "尖沙咀東麼地道 70 號香港海景嘉福洲際酒店 M 層 Café on M（海景咖啡廊）",
-      "priceLabel": "官網網上商店 7 折：成人每位 HK$694.4（原價 HK$868 另加一，連服務費 HK$954.8）、小童 4–11 歲每位 HK$422.4（原價 HK$528 另加一，連服務費 HK$580.8），7 折價已包加一服務費；Signature Club 會員 65 折（以酒店確認為準）。價格以酒店網上商店即時公佈為準",
-      "priceValue": 694,
-      "originalLabel": "成人原價每位 HK$868（另加一，連服務費 HK$954.8）",
-      "discountPct": 70,
-      "endsAt": "2026-11-28T23:59:00+08:00",
-      "period": "用餐日期：2026-10-30、10-31、11-27、11-28（四晚限定，18:30–22:00，共 3.5 小時）；須於酒店官方網上商店最少提前一日預訂，訂單確認後不可退款；7 折只適用於餐費部分，服務費以原價計算",
-      "summary": "香港海景嘉福洲際酒店海景咖啡廊 Café on M 推出「秋日蟹之盛宴」自助晚餐，只在 10 月 30、31 日及 11 月 27、28 日四晚供應。酒店網上商店提供 7 折優惠，成人每位 HK$694.4（原價 HK$868 另加一，即 HK$954.8）、4 至 11 歲小童每位 HK$422.4，折後價已包加一服務費。每位賓客可享 2 隻約 3 両清蒸大閘蟹，即點即製區有蒜香牛油烤阿拉斯加皇帝蟹腳，冰鎮海鮮有加拿大鱈場蟹腳、麵包蟹及日本北海道栗蟹，熱葷包括新加坡黑胡椒蟹、芝士蟹黃海鮮焗飯及海鮮焗釀蟹蓋，另有冰鎮波士頓龍蝦、刺身、壽司、清酒煮鮑魚、烤羊架及燒鴨。餐廳位於酒店 M 層，可眺望維多利亞港。",
-      "highlights": [
-        "官網網上商店 7 折：成人每位 HK$694.4（原價連服務費 HK$954.8），已包加一",
-        "4–11 歲小童每位 HK$422.4；4 歲以下免費",
-        "每位賓客 2 隻約 3 両清蒸大閘蟹（非任食，按人頭配額）",
-        "即點即製蒜香牛油烤阿拉斯加皇帝蟹腳、冰鎮鱈場蟹腳、麵包蟹、北海道栗蟹",
-        "熱葷：新加坡黑胡椒蟹、芝士蟹黃海鮮焗飯、海鮮焗釀蟹蓋",
-        "只限 10/30、10/31、11/27、11/28 四晚；須最少提前一日於官網網上商店預訂"
-      ],
-      "url": "https://zh-tw.icgrandstanford.com/collections/cafe-on-m",
-      "sourceLabel": "香港海景嘉福洲際酒店官網（供應日期及原價）· 酒店網上商店 7 折價 · KONGGOK 2026-10-29 價格計算",
-      "sourceUrl": "https://www.hongkong.intercontinental.com/zh-hant/dining/cafe-on-m",
-      "tags": [
-        "自助餐",
-        "大閘蟹",
-        "尖沙咀",
-        "洲際",
-        "7折",
-        "蟹宴"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
     {
       "id": "flight-hkexpress-china-8fare-20261125",
       "category": "flight",
@@ -91,7 +55,7 @@ window.DEAL_DATA = {
         "限時快閃"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -127,7 +91,7 @@ window.DEAL_DATA = {
         "買一送一"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -158,7 +122,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -189,7 +153,7 @@ window.DEAL_DATA = {
       ],
       "sample": false,
       "postedFacebook": true,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -220,7 +184,7 @@ window.DEAL_DATA = {
       ],
       "sample": false,
       "postedFacebook": true,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -250,7 +214,7 @@ window.DEAL_DATA = {
       ],
       "sample": false,
       "postedFacebook": true,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -285,7 +249,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -320,7 +284,7 @@ window.DEAL_DATA = {
         "10 月活動"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -355,7 +319,7 @@ window.DEAL_DATA = {
         "炭烤"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -391,7 +355,7 @@ window.DEAL_DATA = {
         "第2位優惠"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -426,7 +390,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": false,
       "postedThreads": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -460,7 +424,7 @@ window.DEAL_DATA = {
         "PayMe"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -495,7 +459,7 @@ window.DEAL_DATA = {
         "週年優惠"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -531,7 +495,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -565,7 +529,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -602,7 +566,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -636,7 +600,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -670,7 +634,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -705,7 +669,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -739,7 +703,42 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
+      "status": "ending"
+    },
+    {
+      "id": "dining-courtyard-shatin-european-dinner-bogo-20261129",
+      "category": "dining",
+      "title": "沙田萬怡 MoMo Café「歐陸風情」自助晚餐買一送一：2 位 HK$886（人均 HK$443，約 55 折）",
+      "subtitle": "KKday 開售至 12/1 23:59 · 12 月轉「節慶歐陸風情」餐牌 · 德國鹹豬手＋即開生蠔任食",
+      "venue": "MoMo Café（香港沙田萬怡酒店），新界沙田安平街 1 號 2 樓",
+      "priceLabel": "【買一送一】平日自助晚餐 2 位 HK$886（人均 HK$443）；【單人票】HK$517（KKday 標示「低至 6 折」）。主題「歐陸風情自助餐」：即開生蠔、波士頓龍蝦、鱈蟹腳、烤澳洲牛肩胛肉、德國鹹豬手、匈牙利燴牛肉、煲仔飯，指定飲品任飲；12 月期間轉「節慶歐陸風情」餐牌。價目以 KKday 產品頁即時報價為準",
+      "priceValue": 443,
+      "originalLabel": "原價 HK$812／位（cheaphotelhero 2026-11-29 快照標示；KKday 單人票 HK$517 標示「低至 6 折」）；以 KKday 即時報價為準",
+      "discountPct": 55,
+      "endsAt": "2026-12-01T23:59:00+08:00",
+      "period": "KKday 開售期：至 2026-12-01 23:59；用餐日期：2026-11-26 起（11 月為「歐陸風情」、12 月為「節慶歐陸風情」餐牌，實際適用日期以 KKday 頁面為準）；晚市時段 18:00–21:30",
+      "summary": "沙田萬怡酒店 MoMo Café「歐陸風情自助餐」於 KKday 設買一送一快閃：平日自助晚餐 2 位 HK$886，人均 HK$443，對比原價 HK$812／位約 55 折；搶唔到買一送一亦可選單人票 HK$517（KKday 標示「低至 6 折」）。主題菜式包括即開生蠔、波士頓龍蝦、鱈蟹腳、烤澳洲牛肩胛肉、德國鹹豬手及匈牙利燴牛肉，指定飲品任飲；12 月期間轉「節慶歐陸風情」餐牌。開售至 12 月 1 日 23:59，價格浮動，以 KKday 頁面及酒店即時公佈為準。",
+      "highlights": [
+        "平日自助晚餐買一送一：2 位 HK$886，人均 HK$443（原價 HK$812／位，約 55 折）",
+        "單人票 HK$517（KKday 標示「低至 6 折」）",
+        "即開生蠔、波士頓龍蝦、鱈蟹腳、德國鹹豬手、烤澳洲牛肩胛肉任食，指定飲品任飲",
+        "12 月轉「節慶歐陸風情」餐牌；KKday 開售至 12/1 23:59"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MoMo%20Cafe%20%E9%A6%99%E6%B8%AF%E6%B2%99%E7%94%B0%E8%90%AC%E6%80%A1%E9%85%92%E5%BA%97%20%E5%AE%89%E5%B9%B3%E8%A1%97%201%20%E8%99%9F",
+      "sourceLabel": "HKBuffetHunter KKday 開賣時間表（2026-11-29，截止 12/1 23:59）· GroupBuya 557935 / U Lifestyle 20111732（引 KKday 快閃價目：晚餐買一送一 2 位 HK$886、人均 HK$443）· cheaphotelhero（2026-11-29 快照，原價 HK$812）· Marriott 官網（地址）",
+      "sourceUrl": "https://hkbuffethunter.com/kkday-buffet-deals",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/142478",
+      "tags": [
+        "快閃",
+        "自助餐",
+        "酒店自助餐",
+        "沙田",
+        "買一送一",
+        "聖誕"
+      ],
+      "sample": false,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -776,8 +775,8 @@ window.DEAL_DATA = {
         "買一送一"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-courtyard-momo-dec-bogo-20261126",
@@ -812,8 +811,8 @@ window.DEAL_DATA = {
         "海鮮"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-fumi-lkf-izakaya-bogo-20261126",
@@ -849,7 +848,43 @@ window.DEAL_DATA = {
         "週末早午餐"
       ],
       "sample": false,
-      "daysLeft": 4,
+      "daysLeft": 3,
+      "status": "ending"
+    },
+    {
+      "id": "dining-kowloonhotel-harbourview-crab-bogo-20261129",
+      "category": "dining",
+      "title": "九龍酒店倚窗閣「蟹逅海洋」自助晚餐買一送一：2 位 HK$910（人均 HK$455，原價 HK$834／位）",
+      "subtitle": "KKday 11/30 中午 12:00 開搶至 12/6 · A5 和牛＋片皮鴨＋蟹腳任食 · 另設自助午餐買一送一人均 HK$275",
+      "venue": "倚窗閣 The Window Café（九龍酒店），尖沙咀彌敦道 19–21 號 2 樓",
+      "priceLabel": "【成人買一送一】自助晚餐 HK$910／2 位（人均 HK$455，原價 HK$834／位已包加一，約 55 折），使用 12/8–9；【買二送二】HK$1,820／4 位（人均 HK$455），使用 11/30、12/8–9、14–16、28–30；【自助午餐買一送一】HK$550／2 位（人均 HK$275，原價 HK$504／位），使用 12/7–8、10；【長者買五送一】HK$1,428／6 位（人均 HK$238，60 歲或以上、星期一至五）。「蟹逅海洋」主題：雪花蟹腳、三點蟹、北海道蟹肉蟹膏三文魚籽丼、香煎鵝肝、日本 A5 和牛、北京片皮鴨，啤酒汽水無限暢飲；12/14 起「北歐冬日」節慶自助餐。價目以 KKday 產品頁即時報價為準",
+      "priceValue": 455,
+      "originalLabel": "原價 HK$834／位（自助晚餐，已包加一）；自助午餐原價 HK$504／位；以 KKday 即時報價為準",
+      "discountPct": 55,
+      "endsAt": "2026-12-06T23:59:00+08:00",
+      "period": "KKday 開售期：2026-11-30 12:00 至 12-06 23:59；晚餐買一送一使用 12-08–09；買二送二使用 11-30、12-08–09、14–16、28–30；午餐買一送一使用 12-07–08、10；長者買五送一為星期一至五",
+      "summary": "尖沙咀九龍酒店倚窗閣「蟹逅海洋」自助晚餐於 KKday 推出快閃買一送一：11 月 30 日中午 12 時開搶至 12 月 6 日，自助晚餐 2 位 HK$910，人均 HK$455，對比原價 HK$834／位（已包加一）約 55 折；另設買二送二 4 位 HK$1,820、自助午餐買一送一 2 位 HK$550（人均 HK$275）及 60 歲或以上長者買五送一（人均 HK$238）。主題菜式包括雪花蟹腳、三點蟹、北海道蟹肉蟹膏三文魚籽丼、香煎鵝肝、日本 A5 和牛及北京片皮鴨，啤酒汽水無限暢飲；12 月 14 日起轉「北歐冬日」節慶自助餐。數量有限售完即止，價格以 KKday 頁面即時公佈為準。",
+      "highlights": [
+        "自助晚餐買一送一：2 位 HK$910，人均 HK$455（原價 HK$834／位已包加一，約 55 折）",
+        "自助午餐買一送一：2 位 HK$550，人均 HK$275（原價 HK$504／位）",
+        "長者買五送一：6 位 HK$1,428，人均 HK$238（60 歲或以上、星期一至五）",
+        "A5 和牛、片皮鴨、雪花蟹腳任食，啤酒汽水無限暢飲",
+        "KKday 11/30 12:00 開搶至 12/6 23:59，數量有限售完即止"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Window%20Cafe%20%E4%B9%9D%E9%BE%8D%E9%85%92%E5%BA%97%20%E5%BD%8C%E6%95%A6%E9%81%93%2019-21%20%E8%99%9F",
+      "sourceLabel": "GroupBuya 557935（2026-11-29 更新，引 KKday 快閃價目：預訂期 11/30 12:00–12/6、原價 HK$834／HK$504、各方案使用日期）· Klook/KKday 產品 120782（九龍酒店倚窗閣）· 九龍酒店官網（地址）",
+      "sourceUrl": "https://www.groupbuya.com/jetso/557935-KKday-11%E6%9C%8830%E6%97%A512",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/120782",
+      "tags": [
+        "快閃",
+        "自助餐",
+        "酒店自助餐",
+        "尖沙咀",
+        "買一送一",
+        "聖誕"
+      ],
+      "sample": false,
+      "daysLeft": 7,
       "status": "active"
     },
     {
@@ -887,7 +922,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 9,
+      "daysLeft": 8,
       "status": "active"
     },
     {
@@ -924,7 +959,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 15,
+      "daysLeft": 14,
       "status": "active"
     },
     {
@@ -959,7 +994,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 20,
+      "daysLeft": 19,
       "status": "active"
     },
     {
@@ -991,7 +1026,7 @@ window.DEAL_DATA = {
         "早午餐"
       ],
       "sample": false,
-      "daysLeft": 22,
+      "daysLeft": 21,
       "status": "active"
     },
     {
@@ -1027,7 +1062,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 28,
+      "daysLeft": 27,
       "status": "active"
     },
     {
@@ -1061,7 +1096,7 @@ window.DEAL_DATA = {
         "酒店"
       ],
       "sample": false,
-      "daysLeft": 32,
+      "daysLeft": 31,
       "status": "active"
     },
     {
@@ -1096,7 +1131,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 33,
+      "daysLeft": 32,
       "status": "active"
     },
     {
@@ -1132,7 +1167,7 @@ window.DEAL_DATA = {
         "無限暢飲"
       ],
       "sample": false,
-      "daysLeft": 33,
+      "daysLeft": 32,
       "status": "active"
     },
     {
@@ -1168,7 +1203,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 33,
+      "daysLeft": 32,
       "status": "active"
     },
     {
@@ -1204,7 +1239,7 @@ window.DEAL_DATA = {
         "蟹粉"
       ],
       "sample": false,
-      "daysLeft": 33,
+      "daysLeft": 32,
       "status": "active"
     },
     {
@@ -1240,7 +1275,7 @@ window.DEAL_DATA = {
         "5折"
       ],
       "sample": false,
-      "daysLeft": 34,
+      "daysLeft": 33,
       "status": "active"
     },
     {
@@ -1276,7 +1311,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 36,
+      "daysLeft": 35,
       "status": "active"
     },
     {
@@ -1313,7 +1348,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 36,
+      "daysLeft": 35,
       "status": "active"
     },
     {
@@ -1349,7 +1384,7 @@ window.DEAL_DATA = {
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 64,
+      "daysLeft": 63,
       "status": "active"
     },
     {
@@ -6176,6 +6211,42 @@ window.DEAL_DATA = {
         "買二送一",
         "紅磡",
         "KKday"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-cafeonm-tst-crabfeast-30off-20261030",
+      "category": "dining",
+      "title": "尖東海景嘉福洲際 Café on M 秋日蟹宴自助晚餐 7 折，連加一每位 HK$694.4",
+      "subtitle": "限定 10/30–31 及 11/27–28 四晚 · 每位 2 隻大閘蟹＋即點即製皇帝蟹腳 · 官網網上商店 7 折",
+      "venue": "尖沙咀東麼地道 70 號香港海景嘉福洲際酒店 M 層 Café on M（海景咖啡廊）",
+      "priceLabel": "官網網上商店 7 折：成人每位 HK$694.4（原價 HK$868 另加一，連服務費 HK$954.8）、小童 4–11 歲每位 HK$422.4（原價 HK$528 另加一，連服務費 HK$580.8），7 折價已包加一服務費；Signature Club 會員 65 折（以酒店確認為準）。價格以酒店網上商店即時公佈為準",
+      "priceValue": 694,
+      "originalLabel": "成人原價每位 HK$868（另加一，連服務費 HK$954.8）",
+      "discountPct": 70,
+      "endsAt": "2026-11-28T23:59:00+08:00",
+      "period": "用餐日期：2026-10-30、10-31、11-27、11-28（四晚限定，18:30–22:00，共 3.5 小時）；須於酒店官方網上商店最少提前一日預訂，訂單確認後不可退款；7 折只適用於餐費部分，服務費以原價計算",
+      "summary": "香港海景嘉福洲際酒店海景咖啡廊 Café on M 推出「秋日蟹之盛宴」自助晚餐，只在 10 月 30、31 日及 11 月 27、28 日四晚供應。酒店網上商店提供 7 折優惠，成人每位 HK$694.4（原價 HK$868 另加一，即 HK$954.8）、4 至 11 歲小童每位 HK$422.4，折後價已包加一服務費。每位賓客可享 2 隻約 3 両清蒸大閘蟹，即點即製區有蒜香牛油烤阿拉斯加皇帝蟹腳，冰鎮海鮮有加拿大鱈場蟹腳、麵包蟹及日本北海道栗蟹，熱葷包括新加坡黑胡椒蟹、芝士蟹黃海鮮焗飯及海鮮焗釀蟹蓋，另有冰鎮波士頓龍蝦、刺身、壽司、清酒煮鮑魚、烤羊架及燒鴨。餐廳位於酒店 M 層，可眺望維多利亞港。",
+      "highlights": [
+        "官網網上商店 7 折：成人每位 HK$694.4（原價連服務費 HK$954.8），已包加一",
+        "4–11 歲小童每位 HK$422.4；4 歲以下免費",
+        "每位賓客 2 隻約 3 両清蒸大閘蟹（非任食，按人頭配額）",
+        "即點即製蒜香牛油烤阿拉斯加皇帝蟹腳、冰鎮鱈場蟹腳、麵包蟹、北海道栗蟹",
+        "熱葷：新加坡黑胡椒蟹、芝士蟹黃海鮮焗飯、海鮮焗釀蟹蓋",
+        "只限 10/30、10/31、11/27、11/28 四晚；須最少提前一日於官網網上商店預訂"
+      ],
+      "url": "https://zh-tw.icgrandstanford.com/collections/cafe-on-m",
+      "sourceLabel": "香港海景嘉福洲際酒店官網（供應日期及原價）· 酒店網上商店 7 折價 · KONGGOK 2026-10-29 價格計算",
+      "sourceUrl": "https://www.hongkong.intercontinental.com/zh-hant/dining/cafe-on-m",
+      "tags": [
+        "自助餐",
+        "大閘蟹",
+        "尖沙咀",
+        "洲際",
+        "7折",
+        "蟹宴"
       ],
       "sample": false,
       "daysLeft": 0,
