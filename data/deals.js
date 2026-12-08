@@ -4,7 +4,7 @@ window.DEAL_DATA = {
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-12-07T22:03:25+08:00",
+    "updated": "2026-12-08T10:16:26+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -13,125 +13,15 @@ window.DEAL_DATA = {
     "adsenseClientId": "ca-pub-1777376842974340",
     "stats": {
       "total": 179,
-      "active": 16,
-      "ending": 3,
-      "expired": 163,
+      "active": 13,
+      "ending": 0,
+      "expired": 166,
       "flight": 20,
       "dining": 159,
       "hotel": 0
     }
   },
   "deals": [
-    {
-      "id": "dining-wmhotel-cafewm-second12-20261127",
-      "category": "dining",
-      "title": "西貢 WM 酒店自助晚餐第 2 位 HK$12：2 位 HK$780（人均 HK$390，約 51 折）",
-      "subtitle": "Klook 開售至 12/7 · 用餐 11/25–12/30 · 12/1 起轉「冬日節慶盛宴」餐牌",
-      "venue": "WM 咖啡廳 Cafe WM（WM 酒店），西貢惠民路 28 號",
-      "priceLabel": "【第 2 位 HK$12】3 小時自助晚餐 2 位 HK$780（人均 HK$390，原價 HK$1,536／2 位＝人均 HK$768，約 51 折）；【買一送一】2 位 HK$838（人均 HK$419）。用餐時段 18:30–21:30；11/30 前為「金秋蟹宴」（每位成人送 4.5 両大閘蟹一隻），12/1 起轉「冬日節慶盛宴」（即開生蠔、松葉蟹腳、聖誕火雞、威靈頓牛柳等）",
-      "priceValue": 390,
-      "originalLabel": "原價 HK$1,536／2 位（人均 HK$768）；以 Klook 產品頁即時報價為準",
-      "discountPct": 51,
-      "endsAt": "2026-12-07T23:59:00+08:00",
-      "period": "Klook 開售期：2026-11-24 12:00 至 12-07；用餐日期：2026-11-25 至 12-30（18:30–21:30）",
-      "summary": "西貢 WM 酒店咖啡廳推出自助晚餐快閃第 2 位 HK$12：2 位 HK$780，人均 HK$390，對比原價 2 位 HK$1,536（人均 HK$768）約 51 折；搶不到第 2 位 $12 亦可選買一送一 2 位 HK$838（人均 HK$419），兩者人均只差 HK$29。開售期 11 月 24 日中午 12 時至 12 月 7 日，用餐期 11 月 25 日至 12 月 30 日，時段 18:30–21:30。11 月 30 日前為「金秋蟹宴」，每位成人送 4.5 両大閘蟹一隻；12 月 1 日起轉「冬日節慶盛宴」自助餐，12 月 24–26、31 及 1 月 1 日加推威靈頓牛柳、香煎鴨肝等節慶菜式。價格浮動，以 Klook 頁面及酒店即時公佈為準。",
-      "highlights": [
-        "第 2 位 HK$12：2 位 HK$780，人均 HK$390（原價人均 HK$768，約 51 折）",
-        "買一送一後備方案 2 位 HK$838，人均 HK$419",
-        "開售 11/24 12:00–12/7；用餐 11/25–12/30，18:30–21:30",
-        "11/30 前金秋蟹宴每位成人送 4.5 両大閘蟹一隻",
-        "12/1 起轉「冬日節慶盛宴」，12/24–26、31 及 1/1 加推節慶菜式"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=WM%20Hotel%20%E8%A5%BF%E8%B2%A2%E6%83%A0%E6%B0%91%E8%B7%AF%2028%20%E8%99%9F",
-      "sourceLabel": "U Lifestyle 港生活 20120209（2026-11-24，引 Klook 67113 快閃價目）",
-      "sourceUrl": "https://hk.ulifestyle.com.hk/activity/detail/20120209",
-      "bookingUrl": "https://www.klook.com/zh-HK/activity/67113-cafewm-wm-hotel",
-      "tags": [
-        "快閃",
-        "自助餐",
-        "酒店自助餐",
-        "西貢",
-        "WM酒店",
-        "第二位優惠",
-        "蟹宴",
-        "聖誕"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "flight-gba-alipayhk-asia-20261207",
-      "category": "flight",
-      "title": "大灣區航空 AlipayHK 85 折：香港飛台北來回連稅 HK$1,342 起",
-      "subtitle": "官方優惠碼 HBALI261201 · 今日（12/7）訂票截止 · 12 個亞洲航點 · 包 20kg 寄艙行李",
-      "route": "香港出發 · 台北／曼谷／馬尼拉／泗水／舟山／馬累／東京／大阪／札幌／福岡／仙台／沖繩",
-      "priceLabel": "香港飛台北來回連稅 HK$1,342／位起（包 20kg 寄艙行李；U Travel 實測 2027/2/17–22，折扣已減 HK$60）",
-      "priceValue": 1342,
-      "originalLabel": "指定航點淨票價 85 折；燃油附加費、稅項及其他費用不包括在折扣計算內",
-      "discountPct": 15,
-      "endsAt": "2026-12-07T23:59:00+08:00",
-      "period": "官方訂票期：2026-12-01 至 2026-12-07（官方未列截止時分）；旅遊日期：2026-12-07 至 2027-03-19；不適用 2026-12-18 至 2027-01-01、2027-01-30 至 02-09",
-      "summary": "大灣區航空聯乘 AlipayHK 推出 12 航點來回機票 85 折，訂票期至 12 月 7 日。香港飛台北 2027 年 2 月 17 至 22 日來回連稅實測 HK$1,342，包 20kg 寄艙行李；東京及大阪同一測試日連稅分別 HK$2,207 及 HK$2,150，超出本站篩選門檻。優惠只適用於淨票價，須先於 AlipayHK 領券，並在大灣區航空官網或 App 結賬時輸入 HBALI261201 及以 AlipayHK 付款。票價及名額浮動，一切以商戶官方公佈為準。",
-      "highlights": [
-        "官方優惠碼 HBALI261201，12 個香港出發亞洲航點淨票價 85 折",
-        "台北來回連稅 HK$1,342 起，包 20kg 寄艙行李（U Travel 實測）",
-        "訂票期至 2026-12-07；旅遊期至 2027-03-19，指定節日不適用",
-        "須先領 AlipayHK 優惠券並以 AlipayHK 付款；名額有限"
-      ],
-      "url": "https://www.greaterbay-airlines.com/hk/zh_HK/offers/promotions/GBA-Alipayhk-Dec26.html",
-      "sourceLabel": "大灣區航空官方優惠頁（訂票期／航點／優惠碼／條款）· U Travel 20122132（台北連稅實測 HK$1,342，包 20kg）",
-      "sourceUrl": "https://www.greaterbay-airlines.com/hk/zh_HK/offers/promotions/GBA-Alipayhk-Dec26.html",
-      "bookingUrl": "https://www.greaterbay-airlines.com/hk/zh_HK/offers/promotions/GBA-Alipayhk-Dec26.html",
-      "tags": [
-        "機票",
-        "大灣區航空",
-        "AlipayHK",
-        "台北",
-        "85折",
-        "今日截止"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-oceanpark-marriott-marinakitchen-dec-bogo-20261207",
-      "category": "dining",
-      "title": "海洋公園萬豪海灣餐廳 12 月快閃：自助午餐買一送一人均 HK$311 起",
-      "subtitle": "KKday 今日（12/7）截止 · 晚餐買一送一人均 HK$479 起 · 12/4 起蝦蟹主題",
-      "venue": "海灣餐廳 Marina Kitchen（香港海洋公園萬豪酒店），香港黃竹坑黃竹坑道 180 號",
-      "priceLabel": "【自助午餐買一送一】HK$622／2 位起（人均 HK$311，原價 HK$570／位）；12/4–11、27–31 為 HK$646／2 位（人均 HK$323）。【自助晚餐買一送一】HK$958／2 位起（人均 HK$479，原價 HK$878／位）；12/31 人均 HK$725",
-      "priceValue": 311,
-      "originalLabel": "自助午餐原價 HK$570／位；自助晚餐原價 HK$878／位",
-      "discountPct": 55,
-      "endsAt": "2026-12-07T23:59:00+08:00",
-      "period": "KKday 訂票期：2026-12-01 12:00 至 12-07 23:59；使用期：2026-12-01 至 2027-01-31（各方案適用日期不同）；午餐 12:00–14:30、晚餐 18:00–21:30",
-      "summary": "香港海洋公園萬豪酒店海灣餐廳推出 12 月 KKday 快閃，自助午餐買一送一 2 位 HK$622 起，人均 HK$311，對比原價 HK$570／位約 55 折；12 月 4 至 11 日及 27 至 31 日為 2 位 HK$646（人均 HK$323）。自助晚餐買一送一 2 位 HK$958 起，人均 HK$479（原價 HK$878／位）。12 月 4 日起晚市轉「蝦蟹鮮味盛宴」，有清蒸波士頓龍蝦、藍蟹、花雕醉蝦及韓式醬油蟹飯；12 月 12 至 26 日供應聖誕自助餐。訂票期至 12 月 7 日 23:59，價格及名額以 KKday 和酒店即時公佈為準。",
-      "highlights": [
-        "自助午餐買一送一：2 位 HK$622 起，人均 HK$311（原價 HK$570／位）",
-        "自助晚餐買一送一：2 位 HK$958 起，人均 HK$479（原價 HK$878／位）",
-        "12/4 起晚市轉「蝦蟹鮮味盛宴」，12/12–26 供應聖誕自助餐",
-        "海灣餐廳自助餐客人可免費使用兒童遊樂天地",
-        "KKday 12/7 23:59 截止，使用期至 2027/1/31（按方案日期）"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marina%20Kitchen%20%E9%A6%99%E6%B8%AF%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E8%90%AC%E8%B1%AA%E9%85%92%E5%BA%97%20%E9%BB%83%E7%AB%B9%E5%9D%AA%E9%81%93%20180%20%E8%99%9F",
-      "sourceLabel": "KKday 產品 141238（海灣餐廳官方產品頁）· U Food 20121500（2026-11-30，引 KKday 完整價目及訂票期）",
-      "sourceUrl": "https://ufood.com.hk/restaurant/news/detail/20121500",
-      "bookingUrl": "https://www.kkday.com/zh-hk/product/141238",
-      "tags": [
-        "自助餐",
-        "酒店自助餐",
-        "海洋公園",
-        "萬豪",
-        "買一送一",
-        "蝦蟹",
-        "今日截止"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
     {
       "id": "dining-harbourplaza8degrees-lobster-20260929",
       "category": "dining",
@@ -166,7 +56,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 6,
+      "daysLeft": 5,
       "status": "active"
     },
     {
@@ -201,7 +91,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 11,
+      "daysLeft": 10,
       "status": "active"
     },
     {
@@ -233,7 +123,7 @@ window.DEAL_DATA = {
         "早午餐"
       ],
       "sample": false,
-      "daysLeft": 13,
+      "daysLeft": 12,
       "status": "active"
     },
     {
@@ -269,7 +159,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 19,
+      "daysLeft": 18,
       "status": "active"
     },
     {
@@ -303,7 +193,7 @@ window.DEAL_DATA = {
         "酒店"
       ],
       "sample": false,
-      "daysLeft": 23,
+      "daysLeft": 22,
       "status": "active"
     },
     {
@@ -338,7 +228,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 24,
+      "daysLeft": 23,
       "status": "active"
     },
     {
@@ -374,7 +264,7 @@ window.DEAL_DATA = {
         "無限暢飲"
       ],
       "sample": false,
-      "daysLeft": 24,
+      "daysLeft": 23,
       "status": "active"
     },
     {
@@ -410,7 +300,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 24,
+      "daysLeft": 23,
       "status": "active"
     },
     {
@@ -446,7 +336,7 @@ window.DEAL_DATA = {
         "蟹粉"
       ],
       "sample": false,
-      "daysLeft": 24,
+      "daysLeft": 23,
       "status": "active"
     },
     {
@@ -482,7 +372,7 @@ window.DEAL_DATA = {
         "5折"
       ],
       "sample": false,
-      "daysLeft": 25,
+      "daysLeft": 24,
       "status": "active"
     },
     {
@@ -518,7 +408,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 27,
+      "daysLeft": 26,
       "status": "active"
     },
     {
@@ -555,7 +445,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 27,
+      "daysLeft": 26,
       "status": "active"
     },
     {
@@ -591,7 +481,7 @@ window.DEAL_DATA = {
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 55,
+      "daysLeft": 54,
       "status": "active"
     },
     {
@@ -6319,6 +6209,116 @@ window.DEAL_DATA = {
         "尖沙咀",
         "買一送一",
         "聖誕"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-wmhotel-cafewm-second12-20261127",
+      "category": "dining",
+      "title": "西貢 WM 酒店自助晚餐第 2 位 HK$12：2 位 HK$780（人均 HK$390，約 51 折）",
+      "subtitle": "Klook 開售至 12/7 · 用餐 11/25–12/30 · 12/1 起轉「冬日節慶盛宴」餐牌",
+      "venue": "WM 咖啡廳 Cafe WM（WM 酒店），西貢惠民路 28 號",
+      "priceLabel": "【第 2 位 HK$12】3 小時自助晚餐 2 位 HK$780（人均 HK$390，原價 HK$1,536／2 位＝人均 HK$768，約 51 折）；【買一送一】2 位 HK$838（人均 HK$419）。用餐時段 18:30–21:30；11/30 前為「金秋蟹宴」（每位成人送 4.5 両大閘蟹一隻），12/1 起轉「冬日節慶盛宴」（即開生蠔、松葉蟹腳、聖誕火雞、威靈頓牛柳等）",
+      "priceValue": 390,
+      "originalLabel": "原價 HK$1,536／2 位（人均 HK$768）；以 Klook 產品頁即時報價為準",
+      "discountPct": 51,
+      "endsAt": "2026-12-07T23:59:00+08:00",
+      "period": "Klook 開售期：2026-11-24 12:00 至 12-07；用餐日期：2026-11-25 至 12-30（18:30–21:30）",
+      "summary": "西貢 WM 酒店咖啡廳推出自助晚餐快閃第 2 位 HK$12：2 位 HK$780，人均 HK$390，對比原價 2 位 HK$1,536（人均 HK$768）約 51 折；搶不到第 2 位 $12 亦可選買一送一 2 位 HK$838（人均 HK$419），兩者人均只差 HK$29。開售期 11 月 24 日中午 12 時至 12 月 7 日，用餐期 11 月 25 日至 12 月 30 日，時段 18:30–21:30。11 月 30 日前為「金秋蟹宴」，每位成人送 4.5 両大閘蟹一隻；12 月 1 日起轉「冬日節慶盛宴」自助餐，12 月 24–26、31 及 1 月 1 日加推威靈頓牛柳、香煎鴨肝等節慶菜式。價格浮動，以 Klook 頁面及酒店即時公佈為準。",
+      "highlights": [
+        "第 2 位 HK$12：2 位 HK$780，人均 HK$390（原價人均 HK$768，約 51 折）",
+        "買一送一後備方案 2 位 HK$838，人均 HK$419",
+        "開售 11/24 12:00–12/7；用餐 11/25–12/30，18:30–21:30",
+        "11/30 前金秋蟹宴每位成人送 4.5 両大閘蟹一隻",
+        "12/1 起轉「冬日節慶盛宴」，12/24–26、31 及 1/1 加推節慶菜式"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=WM%20Hotel%20%E8%A5%BF%E8%B2%A2%E6%83%A0%E6%B0%91%E8%B7%AF%2028%20%E8%99%9F",
+      "sourceLabel": "U Lifestyle 港生活 20120209（2026-11-24，引 Klook 67113 快閃價目）",
+      "sourceUrl": "https://hk.ulifestyle.com.hk/activity/detail/20120209",
+      "bookingUrl": "https://www.klook.com/zh-HK/activity/67113-cafewm-wm-hotel",
+      "tags": [
+        "快閃",
+        "自助餐",
+        "酒店自助餐",
+        "西貢",
+        "WM酒店",
+        "第二位優惠",
+        "蟹宴",
+        "聖誕"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "flight-gba-alipayhk-asia-20261207",
+      "category": "flight",
+      "title": "大灣區航空 AlipayHK 85 折：香港飛台北來回連稅 HK$1,342 起",
+      "subtitle": "官方優惠碼 HBALI261201 · 今日（12/7）訂票截止 · 12 個亞洲航點 · 包 20kg 寄艙行李",
+      "route": "香港出發 · 台北／曼谷／馬尼拉／泗水／舟山／馬累／東京／大阪／札幌／福岡／仙台／沖繩",
+      "priceLabel": "香港飛台北來回連稅 HK$1,342／位起（包 20kg 寄艙行李；U Travel 實測 2027/2/17–22，折扣已減 HK$60）",
+      "priceValue": 1342,
+      "originalLabel": "指定航點淨票價 85 折；燃油附加費、稅項及其他費用不包括在折扣計算內",
+      "discountPct": 15,
+      "endsAt": "2026-12-07T23:59:00+08:00",
+      "period": "官方訂票期：2026-12-01 至 2026-12-07（官方未列截止時分）；旅遊日期：2026-12-07 至 2027-03-19；不適用 2026-12-18 至 2027-01-01、2027-01-30 至 02-09",
+      "summary": "大灣區航空聯乘 AlipayHK 推出 12 航點來回機票 85 折，訂票期至 12 月 7 日。香港飛台北 2027 年 2 月 17 至 22 日來回連稅實測 HK$1,342，包 20kg 寄艙行李；東京及大阪同一測試日連稅分別 HK$2,207 及 HK$2,150，超出本站篩選門檻。優惠只適用於淨票價，須先於 AlipayHK 領券，並在大灣區航空官網或 App 結賬時輸入 HBALI261201 及以 AlipayHK 付款。票價及名額浮動，一切以商戶官方公佈為準。",
+      "highlights": [
+        "官方優惠碼 HBALI261201，12 個香港出發亞洲航點淨票價 85 折",
+        "台北來回連稅 HK$1,342 起，包 20kg 寄艙行李（U Travel 實測）",
+        "訂票期至 2026-12-07；旅遊期至 2027-03-19，指定節日不適用",
+        "須先領 AlipayHK 優惠券並以 AlipayHK 付款；名額有限"
+      ],
+      "url": "https://www.greaterbay-airlines.com/hk/zh_HK/offers/promotions/GBA-Alipayhk-Dec26.html",
+      "sourceLabel": "大灣區航空官方優惠頁（訂票期／航點／優惠碼／條款）· U Travel 20122132（台北連稅實測 HK$1,342，包 20kg）",
+      "sourceUrl": "https://www.greaterbay-airlines.com/hk/zh_HK/offers/promotions/GBA-Alipayhk-Dec26.html",
+      "bookingUrl": "https://www.greaterbay-airlines.com/hk/zh_HK/offers/promotions/GBA-Alipayhk-Dec26.html",
+      "tags": [
+        "機票",
+        "大灣區航空",
+        "AlipayHK",
+        "台北",
+        "85折",
+        "今日截止"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-oceanpark-marriott-marinakitchen-dec-bogo-20261207",
+      "category": "dining",
+      "title": "海洋公園萬豪海灣餐廳 12 月快閃：自助午餐買一送一人均 HK$311 起",
+      "subtitle": "KKday 今日（12/7）截止 · 晚餐買一送一人均 HK$479 起 · 12/4 起蝦蟹主題",
+      "venue": "海灣餐廳 Marina Kitchen（香港海洋公園萬豪酒店），香港黃竹坑黃竹坑道 180 號",
+      "priceLabel": "【自助午餐買一送一】HK$622／2 位起（人均 HK$311，原價 HK$570／位）；12/4–11、27–31 為 HK$646／2 位（人均 HK$323）。【自助晚餐買一送一】HK$958／2 位起（人均 HK$479，原價 HK$878／位）；12/31 人均 HK$725",
+      "priceValue": 311,
+      "originalLabel": "自助午餐原價 HK$570／位；自助晚餐原價 HK$878／位",
+      "discountPct": 55,
+      "endsAt": "2026-12-07T23:59:00+08:00",
+      "period": "KKday 訂票期：2026-12-01 12:00 至 12-07 23:59；使用期：2026-12-01 至 2027-01-31（各方案適用日期不同）；午餐 12:00–14:30、晚餐 18:00–21:30",
+      "summary": "香港海洋公園萬豪酒店海灣餐廳推出 12 月 KKday 快閃，自助午餐買一送一 2 位 HK$622 起，人均 HK$311，對比原價 HK$570／位約 55 折；12 月 4 至 11 日及 27 至 31 日為 2 位 HK$646（人均 HK$323）。自助晚餐買一送一 2 位 HK$958 起，人均 HK$479（原價 HK$878／位）。12 月 4 日起晚市轉「蝦蟹鮮味盛宴」，有清蒸波士頓龍蝦、藍蟹、花雕醉蝦及韓式醬油蟹飯；12 月 12 至 26 日供應聖誕自助餐。訂票期至 12 月 7 日 23:59，價格及名額以 KKday 和酒店即時公佈為準。",
+      "highlights": [
+        "自助午餐買一送一：2 位 HK$622 起，人均 HK$311（原價 HK$570／位）",
+        "自助晚餐買一送一：2 位 HK$958 起，人均 HK$479（原價 HK$878／位）",
+        "12/4 起晚市轉「蝦蟹鮮味盛宴」，12/12–26 供應聖誕自助餐",
+        "海灣餐廳自助餐客人可免費使用兒童遊樂天地",
+        "KKday 12/7 23:59 截止，使用期至 2027/1/31（按方案日期）"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marina%20Kitchen%20%E9%A6%99%E6%B8%AF%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E8%90%AC%E8%B1%AA%E9%85%92%E5%BA%97%20%E9%BB%83%E7%AB%B9%E5%9D%AA%E9%81%93%20180%20%E8%99%9F",
+      "sourceLabel": "KKday 產品 141238（海灣餐廳官方產品頁）· U Food 20121500（2026-11-30，引 KKday 完整價目及訂票期）",
+      "sourceUrl": "https://ufood.com.hk/restaurant/news/detail/20121500",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/141238",
+      "tags": [
+        "自助餐",
+        "酒店自助餐",
+        "海洋公園",
+        "萬豪",
+        "買一送一",
+        "蝦蟹",
+        "今日截止"
       ],
       "sample": false,
       "daysLeft": 0,
