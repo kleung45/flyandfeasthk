@@ -1489,6 +1489,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.flyandfeasthk.com/tokyo/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.flyandfeasthk.com/guides/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>

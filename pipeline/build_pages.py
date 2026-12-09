@@ -687,6 +687,7 @@ def nav_html(active: str) -> str:
         ("/japan/drive/", "日本自駕", "japan-drive"),
         ("/japan/bars/", "日本酒吧", "japan-bar"),
         ("/taiwan/", "中國台灣美食", "taiwan"),
+        ("/tokyo/", "東京遊記", "tokyo"),
         ("/guides/", "優惠攻略", "guides"),
         ("/about/", "關於本站", "about"),
     ]
@@ -729,6 +730,7 @@ def footer_html() -> str:
         '<a href="/japan/drive/">日本自駕</a>'
         '<a href="/japan/bars/">日本酒吧</a>'
         '<a href="/taiwan/">中國台灣美食</a>'
+        '<a href="/tokyo/">東京遊記</a>'
         '<a href="/guides/">優惠攻略</a>'
         "</div>"
         '<div class="footer-links">'
@@ -2774,6 +2776,7 @@ def build_404(deals: list[dict], meta: dict) -> str:
         ("酒店優惠", "/deals/hotel/"),
         ("日本美食", "/japan/"),
         ("中國台灣美食", "/taiwan/"),
+        ("東京遊記", "/tokyo/"),
         ("優惠攻略", "/guides/"),
     ]
     body = (
@@ -5758,6 +5761,10 @@ def build_sitemap(deals: list[dict], meta: dict, japan_eats: list[dict] | None =
         urls.append(("/taiwan/", "0.8", "weekly", tw_date))
         for e in taiwan_eats:
             urls.append((f"/taiwan/{e['id']}/", "0.6", "weekly", tw_date))
+    # 東京遊記為原創深度內容（靜態頁），lastmod 用檔案真實 mtime
+    tokyo_index = PROJECT / "tokyo" / "index.html"
+    if tokyo_index.exists():
+        urls.append(("/tokyo/", "0.7", "monthly", _mtime_date(tokyo_index) or today))
     urls.append(("/guides/", "0.8", "weekly", index_date))
     for g in GUIDES:
         urls.append((f"/guides/{g['slug']}/", "0.7", "weekly", index_date))
