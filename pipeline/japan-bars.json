@@ -1,12 +1,11 @@
 {
   "meta": {
     "note": "日本各地區最有特色的威士忌／雞尾酒吧。每筆必須有可引用的公開來源明確寫出 Google 評分（最好連評論數）；兩個來源評分矛盾即跳過；查不到評分不收錄，不得自行評分或估算。分 whisky（威士忌專門）／cocktail（雞尾酒專門）／both 兩類，兩類都要有。",
-    "updated": "2026-11-25",
+    "updated": "2026-12-09",
     "minRating": 4.3,
     "ratingPolicy": "評分與評論數一律標明查核日期，並註明以 Google Maps 即時顯示為準。評分一致但評論數因快照時間不同而有差異可以接受；評分本身矛盾即跳過。",
     "etiquetteNote": "日本正統吧（オーセンティックバー）普遍收座位費／チャージ（約 ¥500–1,500，通常包小食或毛巾），另可能收服務費；冇小費文化。營業時間、收費同吸煙規定各店差異大，出發前請查店家 Google 即時資訊或官方社交平台。",
     "rotation": [
-      "關東",
       "北海道",
       "中國／瀨戶內",
       "四國",
@@ -14,9 +13,10 @@
       "九州",
       "東北",
       "沖繩",
-      "關西"
+      "關西",
+      "關東"
     ],
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-12-09"
   },
   "bars": [
     {
@@ -1591,6 +1591,108 @@
       "sourceLabel": "Wanderlog（引用 Google 評分 4.3、373 則）",
       "sourceUrl": "https://wanderlog.com/place/details/387220",
       "addedAt": "2026-10-14"
+    },
+    {
+      "id": "jp-bar-yokohama-minton",
+      "name": "MINTON HOUSE（ミントンハウス）",
+      "nameEn": "Minton House",
+      "city": "橫濱",
+      "area": "山下町・中華街",
+      "region": "kanto",
+      "barType": "whisky",
+      "signature": "黑膠爵士＋多款威士忌；店主親手打造的巨型喇叭音箱",
+      "rating": 4.5,
+      "reviews": 126,
+      "ratingCheckedAt": "2026-12-09",
+      "priceBand": "每人約 ¥3,000–4,000（Google 評論「Price per person」區間）；另設 music charge／座位費，金額以現場為準",
+      "address": "神奈川県横浜市中区山下町276 浜田ビル 1F",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minton%20House%20%E5%B1%B1%E4%B8%8B%E7%94%BA%20%E6%A9%AB%E6%BF%B1",
+      "blurb": "1975 年開業、今年邁入 50 年的橫濱老牌黑膠爵士吧，就喺中華街邊緣、石川町站徒步可達。店主暱稱「おいどん」，27 歲開店至今守住呢間店，收藏嘅爵士唱片被評為全城數一數二，店內後方一座巨型喇叭係佢親手打造，播放出來嘅音質被形容似現場演出。左邊一條長吧檯、右邊幾張檯，木系裝潢加昏暗燈光，威士忌款式多，評論指價錢比其他店相宜。常客好多，但外國客亦受歡迎——想感受昭和年代嘅橫濱夜生活，呢度係活化石。",
+      "highlights": [
+        "1975 年開業、即將 50 年歷史，被譽為橫濱最佳爵士酒吧之一",
+        "店主收藏大量黑膠爵士，自家製巨型喇叭音箱，音質被評如現場演出",
+        "威士忌選擇多，多篇評論指定價比其他酒吧相宜",
+        "長吧檯加木系內裝，常客與外國客共存，氣氛親切不拘謹",
+        "緊鄰中華街、石川町站，行完中華街可順路落腳"
+      ],
+      "tips": [
+        "⚠️ 設 music charge／座位費：有客人投訴三杯酒帳單比預期高好多，店主已公開回覆可退款；入座前先問清楚「チャージはいくらですか？」同有冇music charge，最穩陣",
+        "酒吧以黑膠爵士為主，音量偏大（多篇評論提到「爆音」），想安靜傾計就唔係最適合",
+        "英文：店主同部分常客可用英文溝通，翻譯 App 輔助更穩",
+        "影相：室內昏暗且以聽音樂為主，影相前先問店主一聲比較禮貌",
+        "地址喺中華街邊緣，導航可用 Google Maps 搜尋店名；酒後唔好揸車"
+      ],
+      "sourceLabel": "Wanderlog place 頁明列「Review score 4.5 out of 5 – 126 reviews – From Google」（2026-12-09 查核）；Google Maps 短連結同顯示 4.5（126）。評論數另有 112 嘅舊快照，屬時序差異",
+      "sourceUrl": "https://wanderlog.com/place/details/3996511",
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "jp-bar-yokohama-peat-house",
+      "name": "THE PEAT HOUSE（ザ・ピートハウス）",
+      "nameEn": "The Peat House",
+      "city": "橫濱",
+      "area": "野毛",
+      "region": "kanto",
+      "barType": "whisky",
+      "signature": "艾雷島・Ardbeg 泥煤威士忌專門；招牌 Ardbeg 前割（預調）與熱燗（お燗）",
+      "rating": 4.6,
+      "reviews": 30,
+      "ratingCheckedAt": "2026-12-09",
+      "priceBand": "評論指「.the price is very reasonable」但無具體數字，以現場酒單為準；接受信用卡（AMEX）",
+      "address": "神奈川県横浜市中区野毛町1-6-6 加賀美ビル 103",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=THE%20PEAT%20HOUSE%20%E9%87%8E%E6%AF%9B%E7%94%BA%20%E6%A9%AB%E6%BF%B1",
+      "blurb": "野毛一間只為泥煤愛好者而開嘅隱世酒吧，紅色圓形木門做標記，無誇張招牌。店主對艾雷島同 Ardbeg 有近乎狂熱嘅研究，吧檯後一排排瓶子被形容「壯觀」，Ardbeg 款式多到令人眼花；兩張用威士忌桶改裝嘅枱、黑膠唱片作背景，牆上掛住蒸餾廠相片。最特別係「前割」（預先調兌）同「熱燗」（加热）嘅 Ardbeg 飲法，香气被評論形容「煙燻入心」，配上煙燻果仁、螢火魷等小食。係「泥煤狂人為泥煤狂人開嘅酒吧」——唔鍾意煙味就唔好入。",
+      "highlights": [
+        "艾雷島／Ardbeg 泥煤威士忌專門，款式齊全，被評為橫濱最好的泥煤選擇",
+        "招牌 Ardbeg 前割（預調）同熱燗（加热）飲法，香氣突出",
+        "木桶改裝枱、黑膠背景音樂，店主知識豐富逐款講解",
+        "有煙燻果仁、螢火魷等配酒小食，亦有手工啤酒",
+        "野毛紅色圓門地標，深受本地泥煤愛好者追捧"
+      ],
+      "tips": [
+        "⚠️ 全店禁煙：第三來源（Lavie Taste）列所有座位禁煙，但泥煤威士忌本身煙燻味濃，怕煙味要留意",
+        "座位極少：只得數個吧檯位加兩張桶枱，Wanderlog 明言 3–4 人以上較難安排，建議先聯絡",
+        "唔熟泥煤威士忌先請店主推薦，入門可試招牌 Ardbeg 前割；店主會詳細講解",
+        "接受信用卡（AMEX），但小店付款方式以現場為準",
+        "紅色圓形木門無明顯招牌，導航請用 Google Maps 搜尋店名「THE PEAT HOUSE」；酒後唔好揸車"
+      ],
+      "sourceLabel": "Wanderlog place 頁明列「Review score 4.6 out of 5 – Wonderful – 30 reviews – From Google」（2026-12-09 查核）。Lavie Taste 地址／禁煙資料作補充，其 3.07 屬平台自家評分，不混入 Google 評分",
+      "sourceUrl": "https://wanderlog.com/place/details/9408144",
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "jp-bar-yokohama-sheep",
+      "name": "バー・シープ（Bar Sheep）",
+      "nameEn": "Bar Sheep",
+      "city": "橫濱",
+      "area": "野毛",
+      "region": "kanto",
+      "barType": "whisky",
+      "signature": "蘇格蘭單一麥芽威士忌、稀有厚岸（Akkeshi）、Laphroaig 10 年；無酒單按口味揀",
+      "rating": 4.3,
+      "reviews": 67,
+      "ratingCheckedAt": "2026-12-09",
+      "priceBand": "有客人實付兩杯 double（厚岸＋Laphroaig 10 年）共 ¥5,700（2025-10 Google 評論）；只收現金，實際價位以現場酒單為準",
+      "address": "神奈川県横浜市中区野毛町1-46-1 ＭＳ野毛ビル",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%90%E3%83%BC%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%97%20%E9%87%8E%E6%AF%9B%E7%94%BA%20%E6%A9%AB%E6%BF%B1",
+      "blurb": "藏身野毛小巷嘅隱世蘇格蘭威士忌吧，無酒單，靠店主 Ishikawa-san 同你傾口味再揀酒。評論一致讚佢 scotch 選擇廣、氣氛安靜，仲飲到極難搵嘅厚岸（Akkeshi）同 Laphroaig。店主會盡力用英文介紹靚酒，有客人形容係「喺橫濱最好嘅酒吧」。唔飲得威士忌？佢亦會用葡萄柚汁即場調一杯清爽雞尾酒，彈性十足。吧檯座位少、常客多，適合一個人慢慢飲。",
+      "highlights": [
+        "無酒單小店，店主 Ishikawa-san 按你喜好逐款推薦威士忌",
+        "飲到稀有厚岸（Akkeshi）同 Laphroaig 10 年，scotch 選擇廣",
+        "多篇英文評論讚店主英文可溝通、服務親切",
+        "爵士樂配威士忌，氣氛安靜，係野毛一帶嘅隱世小店",
+        "唔飲威士忌都可請店主用果汁即場調雞尾酒，彈性高"
+      ],
+      "tips": [
+        "⚠️ 只收現金：2025-10 評論明確寫「cash only」，出發前備定現金",
+        "無酒單：唔熟威士忌可直接講/smoky、fruity、smooth／同預算，請店主推薦",
+        "英文程度：評論一話「speaks wonderful English」、一話「could speak a little bit of English」——可溝通但唔算流利，翻譯 App 輔助較穩",
+        "位置隱蔽、無明顯招牌，導航請用 Google Maps 搜尋店名「バー・シープ」；地址喺野毛町 1 丁目，近櫻木町站",
+        "酒吧座位少，多人同行（3 人以上）先聯絡或避開繁忙時段；酒後唔好揸車"
+      ],
+      "sourceLabel": "Wanderlog place 頁明列「Review score 4.3 out of 5 – Excellent – 67 reviews – From Google」（2026-12-09 查核）。另有 Tripadvisor 4.5／4，只作參考唔混入 Google 評分",
+      "sourceUrl": "https://wanderlog.com/place/details/3431825/%E3%83%90%E3%83%BC%E3%82%B7%E3%83%BC%E3%83%97",
+      "addedAt": "2026-12-09"
     }
   ]
 }
