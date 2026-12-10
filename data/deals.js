@@ -4,7 +4,7 @@ window.DEAL_DATA = {
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-12-09T14:07:24+08:00",
+    "updated": "2026-12-10T10:42:23+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -14,7 +14,7 @@ window.DEAL_DATA = {
     "stats": {
       "total": 183,
       "active": 17,
-      "ending": 0,
+      "ending": 1,
       "expired": 166,
       "flight": 20,
       "dining": 163,
@@ -56,8 +56,8 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-ritzcarlton-cafe103-b2g2-20261209",
@@ -92,7 +92,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -129,7 +129,7 @@ window.DEAL_DATA = {
         "KKday快閃"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -165,7 +165,7 @@ window.DEAL_DATA = {
         "Klook快閃"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -202,7 +202,7 @@ window.DEAL_DATA = {
         "Klook快閃"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -237,7 +237,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 9,
+      "daysLeft": 8,
       "status": "active"
     },
     {
@@ -269,7 +269,7 @@ window.DEAL_DATA = {
         "早午餐"
       ],
       "sample": false,
-      "daysLeft": 11,
+      "daysLeft": 10,
       "status": "active"
     },
     {
@@ -305,7 +305,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 17,
+      "daysLeft": 16,
       "status": "active"
     },
     {
@@ -339,7 +339,7 @@ window.DEAL_DATA = {
         "酒店"
       ],
       "sample": false,
-      "daysLeft": 21,
+      "daysLeft": 20,
       "status": "active"
     },
     {
@@ -374,7 +374,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 22,
+      "daysLeft": 21,
       "status": "active"
     },
     {
@@ -410,7 +410,7 @@ window.DEAL_DATA = {
         "無限暢飲"
       ],
       "sample": false,
-      "daysLeft": 22,
+      "daysLeft": 21,
       "status": "active"
     },
     {
@@ -446,7 +446,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 22,
+      "daysLeft": 21,
       "status": "active"
     },
     {
@@ -482,7 +482,7 @@ window.DEAL_DATA = {
         "蟹粉"
       ],
       "sample": false,
-      "daysLeft": 22,
+      "daysLeft": 21,
       "status": "active"
     },
     {
@@ -518,7 +518,7 @@ window.DEAL_DATA = {
         "5折"
       ],
       "sample": false,
-      "daysLeft": 23,
+      "daysLeft": 22,
       "status": "active"
     },
     {
@@ -554,7 +554,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 25,
+      "daysLeft": 24,
       "status": "active"
     },
     {
@@ -591,7 +591,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 25,
+      "daysLeft": 24,
       "status": "active"
     },
     {
@@ -627,7 +627,7 @@ window.DEAL_DATA = {
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 53,
+      "daysLeft": 52,
       "status": "active"
     },
     {

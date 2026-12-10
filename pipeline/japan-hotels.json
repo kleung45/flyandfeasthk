@@ -1,7 +1,7 @@
 {
   "meta": {
     "note": "日本高性價比酒店推介資料庫。收錄鐵律：(1) 每間必須有可引用的來源網頁明確寫出 Google 評分（最好連評論數）；兩個來源評分矛盾即跳過；查不到評分不收錄，絕不自行評分或估算。(2) 地址須為門牌級。(3) 價位只寫來源有講的數字並標明查價日期；酒店房價浮動，頁面一律註明以訂房平台即時報價為準。(4)「性價比」以可量化硬指標判斷（Google 評分／距車站步行時間／評論數規模／房型與設施亮點），非編輯主觀評選。評分會浮動，ratingCheckedAt 記錄核對日期，出發前請以 Google Map 即時顯示為準。與 store.json（優惠）、japan.json（美食）分開管理，由 build_pages.py 讀取產生 /japan/hotels/ 專欄。",
-    "updated": "2026-12-07",
+    "updated": "2026-12-10",
     "minRating": 4.3,
     "rotation": [
       "高松",
@@ -10,17 +10,17 @@
       "大阪",
       "京都",
       "東京",
-      "福岡",
       "仙台",
       "金澤",
       "札幌",
       "廣島",
       "松山",
       "沖繩",
-      "名古屋"
+      "名古屋",
+      "福岡"
     ],
     "pricePolicy": "價格一律標示「參考價＋查價日期」，並註明以訂房平台即時報價為準；未見可靠公開參考價者，不列數字，只寫「以訂房平台即時報價為準」。",
-    "rotationNote": "2026-12-07：名古屋新增 3 間（西鐵 Croom 名古屋 4.4／1,331、Montblanc Hotel Raffine 名古屋站前 4.4／753、三井花園名古屋普米爾 4.3／2,609），名古屋 2→5、中部 4→7。三間 priceBand 一律「以訂房平台即時報價為準」，不填寫没有可靠查價日期的數字。名古屋站表（bigfang 2026/02）中 Sotetsu Fresa Inn 新幹線口現值只 4.2、Daiwa Roynet 太閤通現值 4.2、Comfort Hotel 名站南三源 4.3／4.4／4.5 矛盾，全部按鐵律跳過。現時酒店各地區收錄：關東 6／關西 8／中部 7／九州 4／北海道 5／東北 4／中國 5／四國 6／沖繩 5（共 50 間）。下輪首選九州福岡（4）與東北仙台（4）。"
+    "rotationNote": "2026-12-10：福岡新增 2 間（THE BLOSSOM 博多 Premier 4.5／1,689、西鐵 Croom 博多祇園 櫛田神社前 4.5／827），福岡 4→6、九州 4→6。兩間都以 Google 旅遊實體頁＋Open桑 2026-12-10 查詢表雙源核實，評分同分；BLOSSOM Premier 另有 Mr. Miles 第三源 4.5。priceBand 只寫 Open桑 2026-12-10 查到的參考價，並註明以平台即時報價為準。9HOTEL TENJIN（Open桑 Google 4.8）與仙台京阪（Open桑 Google 4.4）只有單一 Google 來源，按鐵律未收。現時酒店各地區收錄：關東 6／關西 8／中部 7／九州 6／北海道 5／東北 4／中國 5／四國 6／沖繩 5（共 52 間）。下輪首選東北仙台（4）與關東東京（3）、神戶（2）。"
   },
   "hotels": [
     {
@@ -1626,6 +1626,74 @@
       "sourceLabel": "Wanderlog place 頁（From Google 4.3／2,609）＋bigfang 名古屋住宿表（4.3／5,699）＋alinalife 名古屋住宿實住文（Google 地圖 4.3）＋tournews 名古屋住宿文（Google 4.3）",
       "sourceUrl": "https://wanderlog.com/tl/place/details/471094",
       "addedAt": "2026-12-07"
+    },
+    {
+      "id": "jp-fukuoka-blossom-premier",
+      "name": "THE BLOSSOM 博多 Premier",
+      "nameEn": "THE BLOSSOM HAKATA Premier",
+      "city": "福岡",
+      "area": "博多區博多站前2丁目（JR 博多站博多口步行約 7 分鐘；地鐵櫛田神社前站 5 號出口約 2 分鐘）",
+      "type": "城市型高級酒店（附大浴場）",
+      "highlight": "接待樓層大浴場＋蒸氣桑拿、健身室、投幣洗衣房、博多織意象設計",
+      "rating": 4.5,
+      "reviews": 1689,
+      "ratingCheckedAt": "2026-12-10",
+      "priceBand": "Open桑 2026-12-10 查詢：平日一晚約 TWD 6,090（2 位大人、12–5 月參考），以訂房平台即時報價為準",
+      "address": "福岡県福岡市博多区博多駅前2丁目8-12",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=THE%20BLOSSOM%20HAKATA%20Premier%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E5%89%8D2%E4%B8%81%E7%9B%AE8-12",
+      "blurb": "博多站步行七分鐘的高級酒店，外觀同內裝都用博多織紋理做設計語言，低調但有質感。最大賣點係接待樓層的大浴場連蒸氣桑拿——喺福岡市中心唔係間間有，行完一日回來泡一泡正好。房型由標準雙人到有榻榻米區的房都有，面積比一般商務酒店鬆動，早餐喺二樓 Nine Doors 以九州食材做自助，質素穩定。",
+      "valuePoints": [
+        "Google 4.5 分、1,689 則評論（Google 旅遊實體頁明示；另一快照 1,515；Open桑 2026-12-10 表列 4.5）。",
+        "JR 博多站博多口步行約 7 分鐘；地鐵櫛田神社前站 5 號出口約 2 分鐘、祇園站 5 號出口約 6 分鐘（Open桑）。",
+        "接待樓層設大浴場連蒸氣桑拿及熱湯（Google 實體頁住客評論明寫「Large Bath house… steam sauna and hot bath」）。",
+        "設健身室（跑步機、橢圓機、單車）及投幣式洗衣房（Google 實體頁設施欄／Open桑）。",
+        "早餐為二樓 Nine Doors 自助餐，以九州食材為主（Google 實體頁／Open桑）。",
+        "客房約 18㎡ 起，部分房型設榻榻米區，住客評「以日本標準算寬敞」（Google 實體頁評論）。"
+      ],
+      "tips": [
+        "大浴場晚上 11 點前人最多，想靜啲可以遲少少或翌日清晨去。",
+        "週末／連假退房日電梯常滿，趕新幹線或飛機要早 10–15 分鐘落樓。",
+        "洗衣房晚上 8 點後最旺，想洗衫可以揀 8 點前或 11 點後。",
+        "訂房時可備註要高樓層，景觀同採光差好遠。",
+        "由博多站行過去約 7 分鐘，拖大行李可考慮由櫛田神社前站落車，行 2 分鐘就到。"
+      ],
+      "sourceLabel": "Google 旅遊實體頁（4.5／1,689）＋Open桑 2026 福岡住宿 21 間（2026-12-10 查詢：Google 4.5、地址、步行分鐘、參考房價）＋Mr. Miles 福岡酒店推介（Google 4.5），三源同分",
+      "sourceUrl": "https://tahokkaido.com/fukuoka-hotels-review/",
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "jp-fukuoka-croom-gion",
+      "name": "西鐵 Croom 博多祇園 櫛田神社前",
+      "nameEn": "Nishitetsu Hotel Croom Hakata Gion Kushida Shrine",
+      "city": "福岡",
+      "area": "博多區祇園町（地鐵櫛田神社前站步行約 1–2 分鐘）",
+      "type": "商務酒店（附大浴場、部分房型房內洗衣機）",
+      "highlight": "大浴場＋戶外風呂、房內洗衣機／微波爐／大冰箱、對面 24 小時超市",
+      "rating": 4.5,
+      "reviews": 827,
+      "ratingCheckedAt": "2026-12-10",
+      "priceBand": "Open桑 2026-12-10 查詢：平日一晚約 TWD 4,040（2 位大人、12–5 月參考），以訂房平台即時報價為準",
+      "address": "福岡県福岡市博多区祇園町6-30",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E9%89%84%E3%83%9B%E3%83%86%E3%83%AB%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%A0%E5%8D%9A%E5%A4%9A%E7%A5%87%E5%9C%92%20%E6%AB%9B%E7%94%B0%E7%A5%9E%E7%A4%BE%E5%89%8D%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E7%A5%87%E5%9C%92%E7%94%BA6-30",
+      "blurb": "2023 年開業的西鐵新品牌，位置靚到犯規——地鐵櫛田神社前站行一兩分鐘，去 Canal City 兩分鐘、櫛田神社三分鐘。最實用係部分「住宅雙人房」房內已經有洗衣機、微波爐同大冰箱，仲有小廚房，長住或者帶小朋友都好方便。一樓有大浴場同戶外風呂，泡完有免費冰棒，對面就係 24 小時超市，夜歸都唔怕冇嘢食。",
+      "valuePoints": [
+        "Google 4.5 分、827 則評論（Google 旅遊實體頁明示；Open桑 2026-12-10 表列 4.5）。",
+        "地鐵櫛田神社前站步行約 1–2 分鐘；由博多站出口步行亦只需約 3 分鐘（Google 實體頁住客評論／Open桑）。",
+        "一樓設大浴場連戶外風呂，泡完提供免費冰棒（Google 實體頁住客評論明寫「outdoor public onsen… popsicle bars」）。",
+        "部分房型（住宅雙人房）配洗衣機、微波爐、大冰箱及小廚房（Google 實體頁「rooms have microwaves and kitchenettes」／同程房型表）。",
+        "對面有 24 小時超市 Maxvalu，樓下有便利店（Mr. Miles 實地介紹）。",
+        "步行 2 分鐘到 Canal City、3 分鐘到櫛田神社（Google 實體頁地點分）。"
+      ],
+      "tips": [
+        "想用房內洗衣機，訂房時要揀「住宅雙人房」或標明有洗衣機的房型，普通房冇。",
+        "大浴場開放時間約 15:00–01:00 及 06:00–09:30，避開晚上 6–11 點人潮會舒服啲。",
+        "房間偏細，兩人帶大行李建議訂 21㎡ 以上房型。",
+        "停車場車位有限、先到先得，自駕要預早少少到。",
+        "同一集團有「博多本店」（博多站前 1-17-6），呢間係「祇園店」（祇園町 6-30），訂房唔好撳錯。"
+      ],
+      "sourceLabel": "Google 旅遊實體頁（4.5／827）＋Open桑 2026 福岡住宿 21 間（2026-12-10 查詢：Google 4.5、地址、步行 1 分鐘、參考房價），兩源同分",
+      "sourceUrl": "https://tahokkaido.com/fukuoka-hotels-review/",
+      "addedAt": "2026-12-10"
     }
   ]
 }
