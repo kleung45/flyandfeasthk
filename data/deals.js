@@ -4,7 +4,7 @@ window.DEAL_DATA = {
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-12-10T10:42:23+08:00",
+    "updated": "2026-12-11T15:04:16+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -12,12 +12,12 @@ window.DEAL_DATA = {
     "gtmContainerId": "GTM-KQVGKZTS",
     "adsenseClientId": "ca-pub-1777376842974340",
     "stats": {
-      "total": 183,
-      "active": 17,
-      "ending": 1,
+      "total": 186,
+      "active": 20,
+      "ending": 6,
       "expired": 166,
       "flight": 20,
-      "dining": 163,
+      "dining": 166,
       "hotel": 0
     }
   },
@@ -56,7 +56,40 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 3,
+      "daysLeft": 2,
+      "status": "ending"
+    },
+    {
+      "id": "dining-marcopolo-cafemarco-double12-20261211",
+      "category": "dining",
+      "title": "尖沙咀馬哥孛羅咖啡廳雙 12 限定：自助午餐 HK$120／位",
+      "subtitle": "優惠碼 DB12CM · 12/7 下午 3 時開賣至 12/13 · 12 月用餐",
+      "venue": "尖沙咀海港城廣東道 3 號馬哥孛羅香港酒店 1 樓馬哥孛羅咖啡廳 Cafe Marco",
+      "priceLabel": "【雙 12 限定】自助午餐 HK$120／位（結帳前輸入優惠碼 DB12CM）；另設 67 折再減 HK$50 方案，星期一至五 HK$278／位",
+      "priceValue": 120,
+      "originalLabel": "原價以馬哥孛羅酒店及 KKday 頁面即時公佈為準；同區尖沙咀酒店自助午餐一般 HK$300–600／位",
+      "endsAt": "2026-12-13T23:59:00+08:00",
+      "period": "KKday 開賣期：2026-12-07 15:00 至 12-13；用餐期為 2026 年 12 月，實際可選日期以 KKday 日曆為準；優惠碼須於結帳前輸入",
+      "summary": "馬哥孛羅香港酒店咖啡廳推出雙 12 限定自助午餐，輸入優惠碼 DB12CM 後每位 HK$120，12 月 7 日下午 3 時開賣、12 月 13 日截止。餐廳主打環球海鮮自助午餐：雪蟹腿、凍蝦、青口、小龍蝦、三文魚及吞拿魚刺身、即切燒牛肉、香草烤羊腿、招牌龍蝦意麵，另有中式燒味、泰式咖喱及多款甜品，用餐時間每日 12:00–14:30。同期另有「67 折再減 HK$50」方案，星期一至五 HK$278／位、星期六日 HK$384／位，適合搶不到 $120 名額時作後備。",
+      "highlights": [
+        "輸入優惠碼 DB12CM，自助午餐每位 HK$120",
+        "開賣 12/7 15:00，預訂至 12/13，名額有限",
+        "後備方案：碼 CM12OFF 享 67 折再減 HK$50，一至五 HK$278／位、六日 HK$384／位",
+        "自助午餐 12:00–14:30：雪蟹腿、凍蝦、青口、小龍蝦、刺身、即切燒牛肉、龍蝦意麵",
+        "原價以酒店及 KKday 頁面為準，加一服務費依平台條款"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/101419",
+      "sourceLabel": "Big Fun Trip 自助餐總表（馬哥孛羅 12/7 開賣）· Klook Cafe Marco 頁",
+      "sourceUrl": "https://www.bigfuntrip.com/buffet/",
+      "tags": [
+        "自助餐",
+        "雙12",
+        "尖沙咀",
+        "優惠碼",
+        "午餐"
+      ],
+      "sample": false,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -92,8 +125,8 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-prudential-hungrywindow-flash1228-20261209",
@@ -129,8 +162,8 @@ window.DEAL_DATA = {
         "KKday快閃"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-harbourgrand-hongkong-cafe-second1-20261209",
@@ -165,8 +198,8 @@ window.DEAL_DATA = {
         "Klook快閃"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-oceanpark-marriott-pier-bogo-20261209",
@@ -202,7 +235,42 @@ window.DEAL_DATA = {
         "Klook快閃"
       ],
       "sample": false,
-      "daysLeft": 4,
+      "daysLeft": 3,
+      "status": "ending"
+    },
+    {
+      "id": "dining-royalpark-palatial-first12-20261211",
+      "category": "dining",
+      "title": "沙田帝都酒店柏麗廳「第一位成人 $12」：自助午餐人均 HK$225 起",
+      "subtitle": "KKday 12/11 中午 12 時開搶 · 預訂至 12/17 · 聖誕及跨年檔期適用",
+      "venue": "沙田白鶴汀街 8 號帝都酒店 3 樓柏麗廳 The Palate",
+      "priceLabel": "【二位同行第一位成人 $12】自助午餐 2 位 HK$450 起（人均 HK$225）；自助晚餐 2 位 HK$510 起（人均 HK$255）；聖誕自助晚餐 2 位 HK$870 起（人均 HK$435）；跨年自助餐 2 位 HK$560（人均 HK$280）",
+      "priceValue": 225,
+      "originalLabel": "自助晚餐原價 HK$588／位，折後人均 HK$255 約 43 折；午餐原價以酒店及 KKday 頁面即時公佈為準",
+      "discountPct": 57,
+      "endsAt": "2026-12-17T23:59:00+08:00",
+      "period": "KKday 預訂期：2026-12-11 12:00 至 12-17；用餐期由 2026-12-14 起，按各方案適用日期（12/31 跨年及聖誕檔期另有定價）；每次須購買 2 位",
+      "summary": "沙田帝都酒店柏麗廳推出「二位同行、第一位成人 $12」快閃，12 月 11 日中午 12 時於 KKday 開搶，預訂至 12 月 17 日。自助午餐 2 位 HK$450 起、人均 HK$225；自助晚餐 2 位 HK$510 起、人均 HK$255，對照晚餐原價 HK$588／位約 43 折。12 月主題為「美國極黑牛鐵板燒」，供應即燒極黑牛、北海道白樺豚壽喜燒、長腳蟹腳、生蠔及即焗心太軟，12 月更有無限量生蠔。聖誕自助晚餐 2 位 HK$870 起、跨年自助餐 2 位 HK$560，適合節日家庭聚餐。",
+      "highlights": [
+        "12/11 中午 12:00 開搶，預訂期至 12/17，售完即止",
+        "自助午餐 2 位 HK$450 起（人均 HK$225）；自助晚餐 2 位 HK$510 起（人均 HK$255）",
+        "晚餐原價 HK$588／位，折後約 43 折",
+        "12 月主題「美國極黑牛鐵板燒」：即燒極黑牛、白樺豚壽喜燒、長腳蟹腳、生蠔、即焗心太軟",
+        "聖誕自助晚餐 2 位 HK$870 起（人均 HK$435）、跨年自助餐 2 位 HK$560（人均 HK$280）",
+        "每次須購買 2 位；加一及現場收費以 KKday 頁面及餐廳為準"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/279517",
+      "sourceLabel": "Big Fun Trip 自助餐總表（12/11 開賣）· HKBuffetHunter 柏麗廳價目",
+      "sourceUrl": "https://www.bigfuntrip.com/buffet/",
+      "tags": [
+        "自助餐",
+        "第一位$12",
+        "沙田",
+        "聖誕",
+        "12月快閃"
+      ],
+      "sample": false,
+      "daysLeft": 6,
       "status": "active"
     },
     {
@@ -237,7 +305,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 8,
+      "daysLeft": 7,
       "status": "active"
     },
     {
@@ -269,7 +337,42 @@ window.DEAL_DATA = {
         "早午餐"
       ],
       "sample": false,
-      "daysLeft": 10,
+      "daysLeft": 9,
+      "status": "active"
+    },
+    {
+      "id": "dining-whotel-kitchen-bogo-20261211",
+      "category": "dining",
+      "title": "W 酒店 KITCHEN 節日自助餐買一送一：午餐人均 HK$335 起",
+      "subtitle": "KKday 12/10 開賣至 12/23 · 用餐 12/11–2027/1/31 · PayMe 碼再減 HK$80",
+      "venue": "尖沙咀柯士甸道西 1 號香港 W 酒店 6 樓 KITCHEN",
+      "priceLabel": "【買一送一】自助午餐 2 位 HK$670 起（人均 HK$335）；自助晚餐連無限暢飲 2 位 HK$1,042 起（人均 HK$521）。以 PayMe 付款並輸入碼 KK11PMWHB 再減 HK$80：午餐 2 位 HK$590 起（人均 HK$295）、晚餐 2 位 HK$962 起（人均 HK$481）",
+      "priceValue": 335,
+      "originalLabel": "原價（已包加一）：午餐星期一至五 HK$614／位、星期六及公眾假期 HK$757／位、星期日 HK$878／位；買一送一折合約 55 折",
+      "discountPct": 45,
+      "endsAt": "2026-12-23T23:59:00+08:00",
+      "period": "KKday 預訂期：2026-12-10 12:00 至 12-23；用餐期 2026-12-11 至 2027-01-31；每次須購買 2 位；PayMe 優惠碼 KK11PMWHB 名額有限",
+      "summary": "香港 W 酒店 KITCHEN 推出節日自助餐買一送一，12 月 10 日中午在 KKday 開賣、預訂至 12 月 23 日，用餐期由 12 月 11 日至 2027 年 1 月 31 日。自助午餐 2 位 HK$670 起、人均 HK$335（原價一至五 HK$614／位，約 55 折）；自助晚餐連無限暢飲 2 位 HK$1,042 起、人均 HK$521。以 PayMe 付款並輸入優惠碼 KK11PMWHB 可再減 HK$80，午餐人均低至 HK$295、晚餐 HK$481。12 月 1 日至 1 月 3 日主題為「a perfect SYMPHONY」，晚餐供應法式芝士焗新鮮龍蝦、麵包蟹、雪蟹腳及香烤火雞，星期五至日及假期前夕更有新鮮生蠔任食。",
+      "highlights": [
+        "買一送一：午餐 2 位 HK$670 起（人均 HK$335）、晚餐 2 位 HK$1,042 起（人均 HK$521）",
+        "PayMe 付款輸入碼 KK11PMWHB 再減 HK$80，午餐人均低至 HK$295",
+        "原價午餐 HK$614／位起（已包加一），折合约 55 折",
+        "用餐期 12/11–2027/1/31，涵蓋聖誕及新年",
+        "「a perfect SYMPHONY」主題：法式龍蝦、麵包蟹、雪蟹腳、香烤火雞，週末加開生蠔",
+        "每次須購買 2 位，名額有限"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/131045",
+      "sourceLabel": "Big Fun Trip 自助餐總表（W 酒店 12/10 開賣）· myTV SUPER 原價對照",
+      "sourceUrl": "https://www.bigfuntrip.com/buffet/",
+      "tags": [
+        "自助餐",
+        "買一送一",
+        "W酒店",
+        "九龍站",
+        "節日"
+      ],
+      "sample": false,
+      "daysLeft": 12,
       "status": "active"
     },
     {
@@ -305,7 +408,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 16,
+      "daysLeft": 15,
       "status": "active"
     },
     {
@@ -339,7 +442,7 @@ window.DEAL_DATA = {
         "酒店"
       ],
       "sample": false,
-      "daysLeft": 20,
+      "daysLeft": 19,
       "status": "active"
     },
     {
@@ -374,7 +477,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 21,
+      "daysLeft": 20,
       "status": "active"
     },
     {
@@ -410,7 +513,7 @@ window.DEAL_DATA = {
         "無限暢飲"
       ],
       "sample": false,
-      "daysLeft": 21,
+      "daysLeft": 20,
       "status": "active"
     },
     {
@@ -446,7 +549,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 21,
+      "daysLeft": 20,
       "status": "active"
     },
     {
@@ -482,7 +585,7 @@ window.DEAL_DATA = {
         "蟹粉"
       ],
       "sample": false,
-      "daysLeft": 21,
+      "daysLeft": 20,
       "status": "active"
     },
     {
@@ -518,7 +621,7 @@ window.DEAL_DATA = {
         "5折"
       ],
       "sample": false,
-      "daysLeft": 22,
+      "daysLeft": 21,
       "status": "active"
     },
     {
@@ -554,7 +657,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 24,
+      "daysLeft": 23,
       "status": "active"
     },
     {
@@ -591,7 +694,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 24,
+      "daysLeft": 23,
       "status": "active"
     },
     {
@@ -627,7 +730,7 @@ window.DEAL_DATA = {
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 52,
+      "daysLeft": 51,
       "status": "active"
     },
     {
