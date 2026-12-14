@@ -4,7 +4,7 @@ window.DEAL_DATA = {
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-12-13T10:47:56+08:00",
+    "updated": "2026-12-14T11:22:20+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -13,85 +13,15 @@ window.DEAL_DATA = {
     "adsenseClientId": "ca-pub-1777376842974340",
     "stats": {
       "total": 188,
-      "active": 22,
-      "ending": 6,
-      "expired": 166,
+      "active": 20,
+      "ending": 5,
+      "expired": 168,
       "flight": 20,
       "dining": 168,
       "hotel": 0
     }
   },
   "deals": [
-    {
-      "id": "dining-harbourplaza8degrees-lobster-20260929",
-      "category": "dining",
-      "title": "8度海逸 8 度餐廳龍蝦海鮮自助晚餐半價，成人 HK$334 起",
-      "subtitle": "官方 eShop 預訂 · 10/1–12/13 · 同行 5 歲以下小童免費",
-      "venue": "土瓜灣道 8 號 8 度海逸酒店 8 度餐廳",
-      "priceLabel": "經酒店官方 eShop 預訂半價：星期一至五成人 HK$334 起（原價 HK$668 起）、長者 60 歲或以上 HK$289 起、小童 6–11 歲 HK$254 起；星期六至日、公眾假期及前夕成人 HK$374 起（原價 HK$748 起）、長者 HK$339 起、小童 HK$304 起",
-      "priceValue": 334,
-      "originalLabel": "原價成人 HK$668 起（星期一至五）／HK$748 起（週末、公眾假期及前夕）",
-      "discountPct": 50,
-      "endsAt": "2026-12-13T23:59:00+08:00",
-      "period": "自助晚餐供應期 2026-10-01 至 12-13（晚上 18:00-21:00）；經 8 度海逸酒店官方 eShop 預訂；每 2 位成人惠顧可帶 1 位 5 歲或以下小童免費用餐",
-      "summary": "8 度海逸酒店 8 度餐廳 10 月 1 日起推出全新「香江龍情・龍蝦海鮮自助晚餐」，經酒店官方 eShop 預訂半價，星期一至五成人 HK$334 起（原價 HK$668 起）、週末 HK$374 起。每位送「即煮龍蝦金湯紅薯粉」一份，同行 5 歲或以下小童免費；冰鎮海鮮有鱈場蟹腳、海蝦、海螺，即點即切阿根廷紅蝦，仲有脆皮有米豬、原盅黑菌芝士焗蟹肉同燕窩薑汁撞奶。供應期長到 12 月 13 日。",
-      "highlights": [
-        "官方 eShop 預訂半價：星期一至五成人 HK$334 起、週末及假期 HK$374 起",
-        "每 2 位成人惠顧可帶 1 位 5 歲或以下小童免費用餐",
-        "每位送「即煮龍蝦金湯紅薯粉」一份",
-        "冰鎮海鮮：鱈場蟹腳、海蝦、海螺、紐西蘭青口；即點即切阿根廷紅蝦及三文魚刺身",
-        "經典港式熱葷：脆皮有米豬、蒜蓉蒸扇貝、原盅黑菌芝士焗蟹肉；甜品有燕窩薑汁撞奶及 Mövenpick 雪糕",
-        "生日禮遇：4 位或以上同行，當月生日之星平日半價連免費餐酒一支"
-      ],
-      "url": "https://bit.ly/3UZbuJq",
-      "sourceLabel": "8 度海逸酒店 8 度餐廳（官方 eShop）· U Lifestyle 港生活",
-      "sourceUrl": "https://hk.ulifestyle.com.hk/activity/detail/20111715/",
-      "tags": [
-        "自助餐",
-        "5折",
-        "龍蝦",
-        "土瓜灣",
-        "小童免費"
-      ],
-      "sample": false,
-      "postedFacebook": true,
-      "postedThreads": true,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-marcopolo-cafemarco-double12-20261211",
-      "category": "dining",
-      "title": "尖沙咀馬哥孛羅咖啡廳雙 12 限定：自助午餐 HK$120／位",
-      "subtitle": "優惠碼 DB12CM · 12/7 下午 3 時開賣至 12/13 · 12 月用餐",
-      "venue": "尖沙咀海港城廣東道 3 號馬哥孛羅香港酒店 1 樓馬哥孛羅咖啡廳 Cafe Marco",
-      "priceLabel": "【雙 12 限定】自助午餐 HK$120／位（結帳前輸入優惠碼 DB12CM）；另設 67 折再減 HK$50 方案，星期一至五 HK$278／位",
-      "priceValue": 120,
-      "originalLabel": "原價以馬哥孛羅酒店及 KKday 頁面即時公佈為準；同區尖沙咀酒店自助午餐一般 HK$300–600／位",
-      "endsAt": "2026-12-13T23:59:00+08:00",
-      "period": "KKday 開賣期：2026-12-07 15:00 至 12-13；用餐期為 2026 年 12 月，實際可選日期以 KKday 日曆為準；優惠碼須於結帳前輸入",
-      "summary": "馬哥孛羅香港酒店咖啡廳推出雙 12 限定自助午餐，輸入優惠碼 DB12CM 後每位 HK$120，12 月 7 日下午 3 時開賣、12 月 13 日截止。餐廳主打環球海鮮自助午餐：雪蟹腿、凍蝦、青口、小龍蝦、三文魚及吞拿魚刺身、即切燒牛肉、香草烤羊腿、招牌龍蝦意麵，另有中式燒味、泰式咖喱及多款甜品，用餐時間每日 12:00–14:30。同期另有「67 折再減 HK$50」方案，星期一至五 HK$278／位、星期六日 HK$384／位，適合搶不到 $120 名額時作後備。",
-      "highlights": [
-        "輸入優惠碼 DB12CM，自助午餐每位 HK$120",
-        "開賣 12/7 15:00，預訂至 12/13，名額有限",
-        "後備方案：碼 CM12OFF 享 67 折再減 HK$50，一至五 HK$278／位、六日 HK$384／位",
-        "自助午餐 12:00–14:30：雪蟹腿、凍蝦、青口、小龍蝦、刺身、即切燒牛肉、龍蝦意麵",
-        "原價以酒店及 KKday 頁面為準，加一服務費依平台條款"
-      ],
-      "url": "https://www.kkday.com/zh-hk/product/101419",
-      "sourceLabel": "Big Fun Trip 自助餐總表（馬哥孛羅 12/7 開賣）· Klook Cafe Marco 頁",
-      "sourceUrl": "https://www.bigfuntrip.com/buffet/",
-      "tags": [
-        "自助餐",
-        "雙12",
-        "尖沙咀",
-        "優惠碼",
-        "午餐"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
     {
       "id": "dining-ritzcarlton-cafe103-b2g2-20261209",
       "category": "dining",
@@ -125,7 +55,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -162,7 +92,7 @@ window.DEAL_DATA = {
         "KKday快閃"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -198,7 +128,7 @@ window.DEAL_DATA = {
         "Klook快閃"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -235,7 +165,7 @@ window.DEAL_DATA = {
         "Klook快閃"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -270,8 +200,8 @@ window.DEAL_DATA = {
         "12月快閃"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-sheraton-tungchung-lnt-20260917",
@@ -305,7 +235,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -337,7 +267,7 @@ window.DEAL_DATA = {
         "早午餐"
       ],
       "sample": false,
-      "daysLeft": 7,
+      "daysLeft": 6,
       "status": "active"
     },
     {
@@ -376,7 +306,7 @@ window.DEAL_DATA = {
         "12月快閃"
       ],
       "sample": false,
-      "daysLeft": 8,
+      "daysLeft": 7,
       "status": "active"
     },
     {
@@ -411,7 +341,7 @@ window.DEAL_DATA = {
         "節日"
       ],
       "sample": false,
-      "daysLeft": 10,
+      "daysLeft": 9,
       "status": "active"
     },
     {
@@ -449,7 +379,7 @@ window.DEAL_DATA = {
         "12月快閃"
       ],
       "sample": false,
-      "daysLeft": 10,
+      "daysLeft": 9,
       "status": "active"
     },
     {
@@ -485,7 +415,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 13,
+      "daysLeft": 12,
       "status": "active"
     },
     {
@@ -519,7 +449,7 @@ window.DEAL_DATA = {
         "酒店"
       ],
       "sample": false,
-      "daysLeft": 17,
+      "daysLeft": 16,
       "status": "active"
     },
     {
@@ -554,7 +484,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 18,
+      "daysLeft": 17,
       "status": "active"
     },
     {
@@ -590,7 +520,7 @@ window.DEAL_DATA = {
         "無限暢飲"
       ],
       "sample": false,
-      "daysLeft": 18,
+      "daysLeft": 17,
       "status": "active"
     },
     {
@@ -626,7 +556,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 18,
+      "daysLeft": 17,
       "status": "active"
     },
     {
@@ -662,7 +592,7 @@ window.DEAL_DATA = {
         "蟹粉"
       ],
       "sample": false,
-      "daysLeft": 18,
+      "daysLeft": 17,
       "status": "active"
     },
     {
@@ -698,7 +628,7 @@ window.DEAL_DATA = {
         "5折"
       ],
       "sample": false,
-      "daysLeft": 19,
+      "daysLeft": 18,
       "status": "active"
     },
     {
@@ -734,7 +664,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 21,
+      "daysLeft": 20,
       "status": "active"
     },
     {
@@ -771,7 +701,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 21,
+      "daysLeft": 20,
       "status": "active"
     },
     {
@@ -807,7 +737,7 @@ window.DEAL_DATA = {
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 49,
+      "daysLeft": 48,
       "status": "active"
     },
     {
@@ -6645,6 +6575,76 @@ window.DEAL_DATA = {
         "買一送一",
         "蝦蟹",
         "今日截止"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-harbourplaza8degrees-lobster-20260929",
+      "category": "dining",
+      "title": "8度海逸 8 度餐廳龍蝦海鮮自助晚餐半價，成人 HK$334 起",
+      "subtitle": "官方 eShop 預訂 · 10/1–12/13 · 同行 5 歲以下小童免費",
+      "venue": "土瓜灣道 8 號 8 度海逸酒店 8 度餐廳",
+      "priceLabel": "經酒店官方 eShop 預訂半價：星期一至五成人 HK$334 起（原價 HK$668 起）、長者 60 歲或以上 HK$289 起、小童 6–11 歲 HK$254 起；星期六至日、公眾假期及前夕成人 HK$374 起（原價 HK$748 起）、長者 HK$339 起、小童 HK$304 起",
+      "priceValue": 334,
+      "originalLabel": "原價成人 HK$668 起（星期一至五）／HK$748 起（週末、公眾假期及前夕）",
+      "discountPct": 50,
+      "endsAt": "2026-12-13T23:59:00+08:00",
+      "period": "自助晚餐供應期 2026-10-01 至 12-13（晚上 18:00-21:00）；經 8 度海逸酒店官方 eShop 預訂；每 2 位成人惠顧可帶 1 位 5 歲或以下小童免費用餐",
+      "summary": "8 度海逸酒店 8 度餐廳 10 月 1 日起推出全新「香江龍情・龍蝦海鮮自助晚餐」，經酒店官方 eShop 預訂半價，星期一至五成人 HK$334 起（原價 HK$668 起）、週末 HK$374 起。每位送「即煮龍蝦金湯紅薯粉」一份，同行 5 歲或以下小童免費；冰鎮海鮮有鱈場蟹腳、海蝦、海螺，即點即切阿根廷紅蝦，仲有脆皮有米豬、原盅黑菌芝士焗蟹肉同燕窩薑汁撞奶。供應期長到 12 月 13 日。",
+      "highlights": [
+        "官方 eShop 預訂半價：星期一至五成人 HK$334 起、週末及假期 HK$374 起",
+        "每 2 位成人惠顧可帶 1 位 5 歲或以下小童免費用餐",
+        "每位送「即煮龍蝦金湯紅薯粉」一份",
+        "冰鎮海鮮：鱈場蟹腳、海蝦、海螺、紐西蘭青口；即點即切阿根廷紅蝦及三文魚刺身",
+        "經典港式熱葷：脆皮有米豬、蒜蓉蒸扇貝、原盅黑菌芝士焗蟹肉；甜品有燕窩薑汁撞奶及 Mövenpick 雪糕",
+        "生日禮遇：4 位或以上同行，當月生日之星平日半價連免費餐酒一支"
+      ],
+      "url": "https://bit.ly/3UZbuJq",
+      "sourceLabel": "8 度海逸酒店 8 度餐廳（官方 eShop）· U Lifestyle 港生活",
+      "sourceUrl": "https://hk.ulifestyle.com.hk/activity/detail/20111715/",
+      "tags": [
+        "自助餐",
+        "5折",
+        "龍蝦",
+        "土瓜灣",
+        "小童免費"
+      ],
+      "sample": false,
+      "postedFacebook": true,
+      "postedThreads": true,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-marcopolo-cafemarco-double12-20261211",
+      "category": "dining",
+      "title": "尖沙咀馬哥孛羅咖啡廳雙 12 限定：自助午餐 HK$120／位",
+      "subtitle": "優惠碼 DB12CM · 12/7 下午 3 時開賣至 12/13 · 12 月用餐",
+      "venue": "尖沙咀海港城廣東道 3 號馬哥孛羅香港酒店 1 樓馬哥孛羅咖啡廳 Cafe Marco",
+      "priceLabel": "【雙 12 限定】自助午餐 HK$120／位（結帳前輸入優惠碼 DB12CM）；另設 67 折再減 HK$50 方案，星期一至五 HK$278／位",
+      "priceValue": 120,
+      "originalLabel": "原價以馬哥孛羅酒店及 KKday 頁面即時公佈為準；同區尖沙咀酒店自助午餐一般 HK$300–600／位",
+      "endsAt": "2026-12-13T23:59:00+08:00",
+      "period": "KKday 開賣期：2026-12-07 15:00 至 12-13；用餐期為 2026 年 12 月，實際可選日期以 KKday 日曆為準；優惠碼須於結帳前輸入",
+      "summary": "馬哥孛羅香港酒店咖啡廳推出雙 12 限定自助午餐，輸入優惠碼 DB12CM 後每位 HK$120，12 月 7 日下午 3 時開賣、12 月 13 日截止。餐廳主打環球海鮮自助午餐：雪蟹腿、凍蝦、青口、小龍蝦、三文魚及吞拿魚刺身、即切燒牛肉、香草烤羊腿、招牌龍蝦意麵，另有中式燒味、泰式咖喱及多款甜品，用餐時間每日 12:00–14:30。同期另有「67 折再減 HK$50」方案，星期一至五 HK$278／位、星期六日 HK$384／位，適合搶不到 $120 名額時作後備。",
+      "highlights": [
+        "輸入優惠碼 DB12CM，自助午餐每位 HK$120",
+        "開賣 12/7 15:00，預訂至 12/13，名額有限",
+        "後備方案：碼 CM12OFF 享 67 折再減 HK$50，一至五 HK$278／位、六日 HK$384／位",
+        "自助午餐 12:00–14:30：雪蟹腿、凍蝦、青口、小龍蝦、刺身、即切燒牛肉、龍蝦意麵",
+        "原價以酒店及 KKday 頁面為準，加一服務費依平台條款"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/101419",
+      "sourceLabel": "Big Fun Trip 自助餐總表（馬哥孛羅 12/7 開賣）· Klook Cafe Marco 頁",
+      "sourceUrl": "https://www.bigfuntrip.com/buffet/",
+      "tags": [
+        "自助餐",
+        "雙12",
+        "尖沙咀",
+        "優惠碼",
+        "午餐"
       ],
       "sample": false,
       "daysLeft": 0,

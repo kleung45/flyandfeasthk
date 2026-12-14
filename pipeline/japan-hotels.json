@@ -1,7 +1,7 @@
 {
   "meta": {
     "note": "日本高性價比酒店推介資料庫。收錄鐵律：(1) 每間必須有可引用的來源網頁明確寫出 Google 評分（最好連評論數）；兩個來源評分矛盾即跳過；查不到評分不收錄，絕不自行評分或估算。(2) 地址須為門牌級。(3) 價位只寫來源有講的數字並標明查價日期；酒店房價浮動，頁面一律註明以訂房平台即時報價為準。(4)「性價比」以可量化硬指標判斷（Google 評分／距車站步行時間／評論數規模／房型與設施亮點），非編輯主觀評選。評分會浮動，ratingCheckedAt 記錄核對日期，出發前請以 Google Map 即時顯示為準。與 store.json（優惠）、japan.json（美食）分開管理，由 build_pages.py 讀取產生 /japan/hotels/ 專欄。",
-    "updated": "2026-12-10",
+    "updated": "2026-12-14",
     "minRating": 4.3,
     "rotation": [
       "高松",
@@ -10,17 +10,17 @@
       "大阪",
       "京都",
       "東京",
-      "仙台",
       "金澤",
       "札幌",
       "廣島",
       "松山",
       "沖繩",
       "名古屋",
-      "福岡"
+      "福岡",
+      "仙台"
     ],
     "pricePolicy": "價格一律標示「參考價＋查價日期」，並註明以訂房平台即時報價為準；未見可靠公開參考價者，不列數字，只寫「以訂房平台即時報價為準」。",
-    "rotationNote": "2026-12-10：福岡新增 2 間（THE BLOSSOM 博多 Premier 4.5／1,689、西鐵 Croom 博多祇園 櫛田神社前 4.5／827），福岡 4→6、九州 4→6。兩間都以 Google 旅遊實體頁＋Open桑 2026-12-10 查詢表雙源核實，評分同分；BLOSSOM Premier 另有 Mr. Miles 第三源 4.5。priceBand 只寫 Open桑 2026-12-10 查到的參考價，並註明以平台即時報價為準。9HOTEL TENJIN（Open桑 Google 4.8）與仙台京阪（Open桑 Google 4.4）只有單一 Google 來源，按鐵律未收。現時酒店各地區收錄：關東 6／關西 8／中部 7／九州 6／北海道 5／東北 4／中國 5／四國 6／沖繩 5（共 52 間）。下輪首選東北仙台（4）與關東東京（3）、神戶（2）。"
+    "rotationNote": "2026-12-14：仙台新增 2 間（大和 Roynet 仙台西口 PREMIER 4.4／689、大和 Roynet 仙台一番町 PREMIER 4.4／447），仙台 4→6、東北 4→6。西口 PREMIER 用 travelplus.cc（明確標 Source: Google）＋Open桑 2026-12-10＋bigfang 2025-11 三源同分；一番町 PREMIER 用 Open桑＋bigfang 兩源同分（Wanderlog 舊館頁 4.4 佐證）。兩間 priceBand 只寫 Open桑 2026-12-10 查到嘅參考價，並註明以平台即時報價為準。上輪提及嘅仙台京阪今輪 Open桑 2026-12-10 已明寫 Google 4.4，但仍只得單一明確 Google 來源（bigfang 4.3 舊快照有分歧），按鐵律未收。現時酒店各地區收錄：關東 6／關西 8／中部 7／九州 6／北海道 5／東北 6／中國 5／四國 6／沖繩 5（共 54 間）。下輪首選仍為最低覆蓋嘅北海道札幌（5）／中國廣島（5）／沖繩（5）。"
   },
   "hotels": [
     {
@@ -1694,6 +1694,72 @@
       "sourceLabel": "Google 旅遊實體頁（4.5／827）＋Open桑 2026 福岡住宿 21 間（2026-12-10 查詢：Google 4.5、地址、步行 1 分鐘、參考房價），兩源同分",
       "sourceUrl": "https://tahokkaido.com/fukuoka-hotels-review/",
       "addedAt": "2026-12-10"
+    },
+    {
+      "id": "jp-sendai-daiwa-roynet-nishiguchi-premier",
+      "name": "大和 Roynet 飯店 仙台西口 PREMIER",
+      "nameEn": "Daiwa Roynet Hotel Sendai-nishiguchi PREMIER",
+      "city": "仙台",
+      "area": "青葉區中央（JR 仙台站西口步行約 4 分鐘、地下鐵仙台站西 1 出口步行約 1 分鐘）",
+      "type": "商務酒店（2022 開業，全客房 21㎡ 以上）",
+      "highlight": "全房 21㎡+、29㎡ 雙床房可住 3 人、入口介乎 Starbucks 與 7-11 之間、13 樓早餐",
+      "rating": 4.4,
+      "reviews": 689,
+      "ratingCheckedAt": "2026-12-14",
+      "priceBand": "Open桑 2026-12-10 查詢：平日一晚約 TWD 2,940（2 位大人、12–5 月參考），以訂房平台即時報價為準",
+      "address": "宮城県仙台市青葉区中央3丁目7-25",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%92%8C%20Roynet%20%E9%A3%AF%E5%BA%97%20%E4%BB%99%E5%8F%B0%E8%A5%BF%E5%8F%A3%20PREMIER%20%E5%AE%AE%E5%9F%8E%E7%9C%8C%E4%BB%99%E5%8F%B0%E5%B8%82%E9%9D%92%E8%91%89%E5%8C%BA%E4%B8%AD%E5%A4%AE3%E4%B8%81%E7%9B%AE7-25",
+      "blurb": "2022 年開業嘅 PREMIER 新館，位置就係仙台站西口行四五分鐘、地下鐵西 1 出口行一分鐘，入口就喺 Starbucks 同 7-11 中間。全客房 21㎡ 以上，三人可以揀 29㎡ 雙床房，商務酒店嚟講空間算阔落。Google 4.4 分、近七百則評論，Open桑同 bigfang 對分數都一致。",
+      "valuePoints": [
+        "Google 4.4 分、689 則評論（travelplus.cc 明確標示「Source: Google」；Open桑 2026-12-10 表列 Google 4.4；bigfang 2025-11 表列 Google 4.4／586，評分一致）。",
+        "JR 仙台站西口步行約 4 分鐘、地下鐵仙台站西 1 出口步行約 1 分鐘（Open桑 2026-12-10）。",
+        "全客房 21㎡ 以上；29㎡ 雙床房可供 3 人入住（Open桑 2026-12-10）。",
+        "酒店入口位於星巴克與 7-Eleven 之間，樓下即有咖啡同便利店（Open桑 2026-12-10）。",
+        "13 樓早餐室，大人 2,200 日圓、小學生 900 日圓、學齡前免費（Open桑 2026-12-10）。"
+      ],
+      "tips": [
+        "呢間係「西口 PREMIER」（中央 3-7-25），同「一番町 PREMIER」係兩間唔同酒店，訂房唔好撳錯。",
+        "由 JR 仙台站出站建議行西出口最快；入口喺星巴克同 7-11 中間，第一次容易錯過。",
+        "雙床房一個人住不能帶小孩同床；12 歲以下同床免費只限其他房型。",
+        "合作機械停車 40 台、一晚 1,800 日圓，進出時間 06:30–23:00、車高限 2 米。",
+        "附近就係仙台朝市，唔想食酒店早餐可以去朝市試吓。"
+      ],
+      "sourceLabel": "travelplus.cc（明確標示 Google 4.4／689 reviews、門牌地址）＋Open桑 2026 仙台住宿（2026-12-10 查詢：Google 4.4、步行 4 分鐘、21㎡+、參考房價）＋bigfang 2025-11（Google 4.4／586），三源同分",
+      "sourceUrl": "https://tahokkaido.com/sendai-hotels-review/",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "jp-sendai-daiwa-roynet-ichibancho-premier",
+      "name": "大和 Roynet 飯店 仙台一番町 PREMIER",
+      "nameEn": "Daiwa Roynet Hotel Sendai Ichibancho PREMIER",
+      "city": "仙台",
+      "area": "青葉區一番町（地下鐵廣瀨通站西 5 出口步行約 1 分鐘、JR 仙台站步行約 20 分鐘）",
+      "type": "商務酒店（全客房 21㎡ 以上、每房 ReFa 系列）",
+      "highlight": "每房 ReFa 蓮蓬頭／吹風機／離子夾、雙床房 26.2㎡、一樓 Lawson、現場現做蛋包飯早餐",
+      "rating": 4.4,
+      "reviews": 447,
+      "ratingCheckedAt": "2026-12-14",
+      "priceBand": "Open桑 2026-12-10 查詢：平日一晚約 TWD 2,740（2 位大人、12–5 月參考），以訂房平台即時報價為準",
+      "address": "宮城県仙台市青葉区一番町4丁目2-2",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%92%8C%20Roynet%20%E9%A3%AF%E5%BA%97%20%E4%BB%99%E5%8F%B0%E4%B8%80%E7%95%AA%E7%94%BA%20PREMIER%20%E5%AE%AE%E5%9F%8E%E7%9C%8C%E4%BB%99%E5%8F%B0%E5%B8%82%E9%9D%92%E8%91%89%E5%8C%BA%E4%B8%80%E7%95%AA%E7%94%BA4%E4%B8%81%E7%9B%AE2-2",
+      "blurb": "想住一番町商店街就揀呢間 PREMIER——地下鐵廣瀨通站西 5 出口行一分鐘，落樓就係 Lawson 同商店街，食嘢買嘢都方便。全客房 21㎡ 以上、雙床房 26.2㎡，最吸引係每間房都有 ReFa 蓮蓬頭、吹風機同離子夾，早餐仲有現場現做蛋包飯。Open桑同 bigfang 都係 Google 4.4 分，係一番町商圈抵住之選。",
+      "valuePoints": [
+        "Google 4.4 分、447 則評論（Open桑 2026-12-10 表列 Google 4.4；bigfang 2025-11 表列 Google 4.4／447，兩源同分；Wanderlog 同名非 PREMIER 舊館亦為 4.4／548）。",
+        "地下鐵廣瀨通站西 5 出口步行約 1 分鐘；JR 仙台站步行約 20 分鐘，建議搭地下鐵（Open桑 2026-12-10）。",
+        "全客房 21㎡ 以上；雙床房 26.2㎡，可調房型 1–3 人（Open桑 2026-12-10）。",
+        "每間房標配 ReFa 系列蓮蓬頭、吹風機與離子夾（Open桑 2026-12-10）。",
+        "一樓直通 Lawson 便利店；對面係一番町商店街（hk.trip.com 住客評論／Open桑）。"
+      ],
+      "tips": [
+        "呢間係「一番町 PREMIER」（一番町 4-2-2），同「仙台西口 PREMIER」係兩間唔同酒店；同名仲有舊館「Daiwa Roynet Hotel Sendai Ichibancho」，訂房認清楚名同地址。",
+        "由 JR 仙台站行過嚟約 20 分鐘，拖行李建議搭地下鐵到廣瀨通站。",
+        "雙床房一個人住不能帶小孩同床；12 歲以下同床免費只限其他房型。",
+        "機械停車普通車 8 台、高頂車 8 台，進出時間 07:00–22:00。",
+        "想慳錢又可接受行遠啲，呢間比西口 PREMIER 平約 TWD 200／晚（Open桑 2026-12-10 參考）。"
+      ],
+      "sourceLabel": "Open桑 2026 仙台住宿（2026-12-10 查詢：Google 4.4、步行 1 分鐘、21㎡+、ReFa 配備、參考房價）＋bigfang 2025-11（Google 4.4／447），兩源同分；Wanderlog 舊館頁 4.4 佐證",
+      "sourceUrl": "https://tahokkaido.com/sendai-hotels-review/",
+      "addedAt": "2026-12-14"
     }
   ]
 }

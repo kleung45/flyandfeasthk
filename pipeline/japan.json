@@ -1,11 +1,10 @@
 {
   "meta": {
     "note": "日本美食專欄資料庫。每筆須有可查證的 Google Maps 評分來源（第三方公開網站引用 Google 資料並附出處）、地址與城市。評分會浮動，ratingCheckedAt 記錄核對日期；出發前請以 Google Map 即時顯示為準。與 store.json（優惠）分開管理，由 build_pages.py 讀取產生 /japan/ 專欄。",
-    "updated": "2026-12-10",
+    "updated": "2026-12-14",
     "minRating": 4.2,
     "rotation": [
       "神戶",
-      "大阪",
       "金澤",
       "福岡",
       "松山",
@@ -18,9 +17,10 @@
       "沖繩",
       "名古屋",
       "廣島",
-      "東京"
+      "東京",
+      "大阪"
     ],
-    "rotationNote": "2026-12-10：東京新增 3 間（淺草今半 國際通本店 4.5／2,310、淺草炸牛排 4.8／10,918、燒肉亭 六歌仙 西口本店 4.5／2,943），東京 5→8、關東 10→13。三間都有兩個以上來源明確寫出 Google 評分，評分一致（評論數屬不同快照）。四國三市（高松／松山／高知）4.3+ 選擇極少，已多次證實，本輪改攻 rotation 首位的東京。現時美食各地區收錄：關東 13／關西 11／中部 9／九州 6／北海道 7／東北 6／中國 8／四國 5／沖繩 7（共 72 筆）。下輪首選神戶（關西 3 筆、rotation 首位）或九州福岡／東北仙台加深。"
+    "rotationNote": "2026-12-14：大阪新增 2 間（炭火燒鳥 Kibitaki 4.8／293、炸豬排 大喜 4.5／1,490），大阪 6→8、關西 11→13。兩間都有 bigfang＋Wanderlog＋mimitable／Google Maps 商家卡明確寫出 Google 評分，評分一致（評論數屬不同快照）。本輪原按上輪建議試神戶，但神戶 4.3+ 候選集中喺已收錄嘅神戶牛／鐵板燒，其餘查唔到兩個同分 Google 來源，故按「同區加深」改做 rotation 次位嘅大阪。現時美食各地區收錄：關東 13／關西 13／中部 9／九州 6／北海道 7／東北 6／中國 8／四國 5／沖繩 7（共 74 筆）。四國三市（高松／松山／高知）4.3+ 已多次證實極少，神戶亦證實死路；下輪首選大阪以外嘅低覆蓋區——九州福岡（6）或東北仙台（6）加深。"
   },
   "eats": [
     {
@@ -1814,6 +1814,58 @@
       "sourceLabel": "bobbytravel 東京美食 Top42（Google 4.5／約 3,000）＋tyaward 東京晚餐清單（Google 4.5／逾 3,000）＋Google Maps 商家卡（4.5／2,943），評分三源一致",
       "sourceUrl": "https://bobbytravel.tw/?p=3059/",
       "addedAt": "2026-12-10"
+    },
+    {
+      "id": "jp-osaka-kibitaki",
+      "name": "炭火燒鳥 Kibitaki",
+      "nameEn": "Sumibi Yakitori Kibitaki",
+      "city": "大阪",
+      "area": "中央區心齋橋（地鐵心齋橋站步行約 4–5 分鐘，難波站步行約 7 分鐘）",
+      "cuisine": "串燒／燒鳥（雞肉串燒）",
+      "signature": "燒鳥 OMAKASE 套餐、雞刺身、稀有部位（淋巴、主動脈、輸卵管、雞腎）",
+      "rating": 4.8,
+      "reviews": 293,
+      "ratingCheckedAt": "2026-12-14",
+      "priceRange": "OMAKASE 套餐約 ¥4,000 起；晚市人均約 ¥6,000–7,999（bigfang／mimitable；以店家即時菜單為準）",
+      "address": "大阪府大阪市中央区心斎橋筋2-1-10 サンボアビル 3F",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%82%AD%E7%81%AB%E7%87%92%E9%B3%A5%20Kibitaki%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%BF%83%E6%96%8E%E6%A9%8B%E7%AD%8B2-1-10%20%E3%82%B5%E3%83%B3%E3%83%9C%E3%82%A2%E3%83%93%E3%83%AB%203F",
+      "blurb": "心齋橋巷仔內嘅炭火燒鳥名店，由福島縣兩兄弟主理，用備長炭蝶一串串燒，雞肉部位去到淋巴、主動脈、輸卵管呢啲平時食唔到嘅 rare cut。坐吧檯可以全程睇住師傅喺你面前烤，雞刺身同最後收尾嘅布丁都係招牌。喺 bigfang 同 Wanderlog 都係 4.8 分，評論數唔算多但分數極高，屬低調實力派。",
+      "tips": [
+        "主打 OMAKASE「お任せ」套餐，單點選擇少，訂位時講明食套餐。",
+        "全店約 18 個座位（吧檯 10＋半-private 桌 8），旺日要早訂；mimitable 顯示約 15–30 天前預約成功率最高。",
+        "雞刺身有人食完唔舒服，腸胃敏感者可以跳過。",
+        "地址係心齋橋筋 2-1-10 サンボアビル 3F，大廈唔起眼，認住門牌上三樓。",
+        "周日休息；若周一係假日則周日開、周一休。"
+      ],
+      "sourceLabel": "bigfang 難波心齋橋肉食 Top10（Google 4.8／252，2025-07 快照）＋Wanderlog place 頁（Google 4.8／293）＋mimitable（4.8），評分三源一致；評論數差異屬不同快照",
+      "sourceUrl": "https://www.bigfang.tw/blog/post/best-meat-namba-shinsaibashi",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "jp-osaka-tonkatsu-daiki",
+      "name": "炸豬排 大喜",
+      "nameEn": "Tonkatsu Daiki",
+      "city": "大阪",
+      "area": "中央區東心齋橋（心齋橋站／四橋站步行範圍）",
+      "cuisine": "日式炸豬排（米其林指南收錄）",
+      "signature": "現炸里肌肉／菲力豬排、特製濃醬、白飯高麗菜絲味噌湯套餐",
+      "rating": 4.5,
+      "reviews": 1490,
+      "ratingCheckedAt": "2026-12-14",
+      "priceRange": "午市／晚市人均約 ¥2,000–2,999（mimitable；以店家即時菜單為準）",
+      "address": "大阪府大阪市中央区東心斎橋1-6-2",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%82%B8%E8%B1%AC%E6%8E%92%20%E5%A4%A7%E5%96%9C%20%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%9D%B1%E5%BF%83%E6%96%8E%E6%A9%8B1-6-2",
+      "blurb": "東心齋橋嘅人氣炸豬排小店，獲米其林指南收錄。豬排現點現炸，外皮脆、肉芯嫩 juicy，配特製濃醬、白飯、高麗菜絲同味噌湯，套餐 ¥2,000–2,999 有找。店子細、常要排隊，但喺 bigfang、Wanderlog 同 Google Maps 商家卡都企穩 4.5 分、過千則評論，係心齋橋區少有「平靚正」嘅炸豬排之選。",
+      "tips": [
+        "鋪頭細、座位少，開店前或下午非繁忙時段去會少啲等。",
+        "豬排現炸要 20–25 分鐘，趕時間就唔好揀呢間。",
+        "只收現金（Google Maps／mimitable 註明），記得備現鈔。",
+        "地址東心齋橋 1-6-2，介乎心齋橋站同四橋站之間。",
+        "周三休息，出發前再確認營業時間。"
+      ],
+      "sourceLabel": "bigfang 難波心齋橋肉食 Top10（Google 4.5／1,235，2025-07 快照）＋Wanderlog place 頁（Google 4.5／1,336）＋Google Maps 商家卡（4.5／1,490），評分三源一致；評論數差異屬不同快照",
+      "sourceUrl": "https://www.bigfang.tw/blog/post/best-meat-namba-shinsaibashi",
+      "addedAt": "2026-12-14"
     }
   ]
 }
