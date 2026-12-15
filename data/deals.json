@@ -3,7 +3,7 @@
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-12-14T11:22:20+08:00",
+    "updated": "2026-12-15T11:07:39+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -11,162 +11,16 @@
     "gtmContainerId": "GTM-KQVGKZTS",
     "adsenseClientId": "ca-pub-1777376842974340",
     "stats": {
-      "total": 188,
-      "active": 20,
-      "ending": 5,
-      "expired": 168,
-      "flight": 20,
-      "dining": 168,
+      "total": 193,
+      "active": 21,
+      "ending": 2,
+      "expired": 172,
+      "flight": 21,
+      "dining": 172,
       "hotel": 0
     }
   },
   "deals": [
-    {
-      "id": "dining-ritzcarlton-cafe103-b2g2-20261209",
-      "category": "dining",
-      "title": "麗思卡爾頓 Café 103 快閃：自助午餐買二送二人均 HK$351 起",
-      "subtitle": "Klook 12/8 開搶 · 晚餐買二送二人均 HK$494 · 12/14 訂票截止",
-      "venue": "Café 103 · 尖沙咀柯士甸道西 1 號麗思卡爾頓酒店 118 樓（九龍站上蓋）",
-      "priceLabel": "【週末自助午餐買二送二】4 位 HK$1,404（人均 HK$351），用 12/9–2027/1/31。【自助晚餐買二送二】4 位 HK$1,976（人均 HK$494），用 2027/1/2–1/31；另設晚餐買二送一 3 位 HK$1,976（人均 HK$659），用 12/13–2027/1/31",
-      "priceValue": 351,
-      "originalLabel": "買二送二即 4 位只付 2 位價，折合 5 折；原價以 Klook 結帳頁即時報價為準",
-      "discountPct": 50,
-      "endsAt": "2026-12-14T23:59:00+08:00",
-      "period": "Klook 訂票期：2026-12-08 12:00 至 12-14 23:59；使用期按方案：午餐買二送二 12/9–2027/1/31（逢星期六、日）、晚餐買二送二 2027/1/2–1/31、晚餐買二送一 12/13–2027/1/31",
-      "summary": "香港麗思卡爾頓酒店 Café 103 於 12 月 8 日中午在 Klook 推出快閃買二送二：週末自助午餐 4 位 HK$1,404，人均 HK$351；自助晚餐 4 位 HK$1,976，人均 HK$494。晚餐另設買二送一 3 位 HK$1,976，人均 HK$659。節慶自助餐有生蠔、龍蝦、刺身、壽司、香烤牛扒及火雞，菜式輪流供應。預訂期至 12 月 14 日，使用期橫跨聖誕至 2027 年 1 月；價格與名額以 Klook 即時公佈為準。",
-      "highlights": [
-        "週末自助午餐買二送二：4 位 HK$1,404，人均 HK$351",
-        "自助晚餐買二送二：4 位 HK$1,976，人均 HK$494",
-        "晚餐買二送一：3 位 HK$1,976，人均 HK$659",
-        "生蠔、龍蝦、刺身、香烤牛扒及節慶火雞，菜式輪流供應",
-        "Klook 12/8 12:00 開搶、12/14 截止，使用期至 2027/1/31"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20103%20%E9%BA%97%E6%80%9D%E5%8D%A1%E7%88%BE%E9%A0%93%E9%85%92%E5%BA%97%20%E5%B0%96%E6%B2%99%E5%92%80%E6%9F%AF%E5%A3%AB%E7%94%B8%E9%81%93%E8%A5%BF%201%20%E8%99%9F",
-      "sourceLabel": "RunHotel 自助餐合集（2026-12-08 更新，Klook 快閃價目及適用期）· Big Fun Trip 自助餐總表（交叉核實 4 位價）",
-      "sourceUrl": "https://www.runhotel.hk/all-hotel-buffet",
-      "bookingUrl": "https://www.klook.com/zh-HK/activity/74928-the-ritz-carlton-hong-kong/",
-      "tags": [
-        "自助餐",
-        "酒店自助餐",
-        "麗思卡爾頓",
-        "買二送二",
-        "Klook快閃",
-        "聖誕"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-prudential-hungrywindow-flash1228-20261209",
-      "category": "dining",
-      "title": "恆豐酒店紅煙窗 12/8 快閃：自助午餐 58 折 HK$298 起、晚餐第 2 位 HK$12",
-      "subtitle": "KKday 12/8 15:00 開搶 · 自助晚餐 59 折 HK$448 起 · 12/14 截止",
-      "venue": "佐敦彌敦道 222 號恆豐酒店 2 樓 紅煙窗餐廳",
-      "priceLabel": "【自助午餐 58 折】星期一至五成人 HK$298 起（原價 HK$515／位）。【海鮮自助晚餐「第 2 位 HK$12」】星期一至四 2 位 HK$748（人均 HK$374）；五至日及假期前夕 2 位 HK$792（人均 HK$396）。【自助晚餐 59 折】星期一至四成人 HK$448 起（原價 HK$779／位）；另有買一送一 2 位 HK$802（人均 HK$401）",
-      "priceValue": 298,
-      "originalLabel": "自助午餐原價 HK$515／位、自助晚餐原價 HK$779／位起（U Food 引述 KKday 聖誕早鳥，本站 11/21 已核實）；已包加一服務費",
-      "discountPct": 42,
-      "endsAt": "2026-12-14T23:59:00+08:00",
-      "period": "KKday 訂票期：2026-12-08 15:00 至 12-14 23:59；用餐期：2026-12-28 至 2027-01-31（12/31 除外）；自助午餐 12:00–14:30、自助晚餐 18:00–21:00",
-      "summary": "尖沙咀恆豐酒店紅煙窗餐廳於 12 月 8 日下午 3 時在 KKday 推出新一輪快閃，用餐期為 12 月 28 日至 2027 年 1 月 31 日。自助午餐 58 折成人 HK$298 起（原價 HK$515）；海鮮自助晚餐設「第 2 位 HK$12」，星期一至四 2 位 HK$748、人均 HK$374，另有 59 折晚餐 HK$448 起（原價 HK$779）及買一送一 HK$802／2 位。節慶菜式有紐西蘭生蠔、法國麵包蟹、鱈場蟹腳、香煎鴨肝及薑蔥炒龍蝦球。以上已包加一，價格與可訂日子以 KKday 即時公佈為準。",
-      "highlights": [
-        "自助午餐 58 折：星期一至五成人 HK$298 起（原價 HK$515）",
-        "海鮮自助晚餐「第 2 位 HK$12」：2 位 HK$748 起，人均 HK$374",
-        "自助晚餐 59 折 HK$448 起（原價 HK$779／位）；買一送一 2 位 HK$802",
-        "生蠔、麵包蟹、鱈場蟹腳、香煎鴨肝、薑蔥炒龍蝦球",
-        "KKday 12/8 15:00 開搶、12/14 截止，用餐 12/28 起"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%81%86%E8%B1%90%E9%85%92%E5%BA%97%20%E7%B4%85%E7%85%99%E7%AA%97%E9%A4%90%E5%BB%B3%20%E4%BD%90%E6%95%A6%E5%BC%A5%E6%95%A6%E9%81%93222%E8%99%9F",
-      "sourceLabel": "Big Fun Trip 自助餐總表（2026-12-08，58／59 折、第 2 位 HK$12、訂票期）· RunHotel 合集（交叉核實）· U Food 20119730（原價 HK$515／$779）",
-      "sourceUrl": "https://bigfuntrip.com/buffet",
-      "bookingUrl": "https://www.kkday.com/zh-hk/product/284215",
-      "tags": [
-        "自助餐",
-        "酒店自助餐",
-        "恆豐",
-        "紅煙窗",
-        "58折",
-        "第2位12元",
-        "KKday快閃"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-harbourgrand-hongkong-cafe-second1-20261209",
-      "category": "dining",
-      "title": "港島海逸君綽 Harbour Grand Café 快閃：自助午餐第 2 位 HK$1、人均 HK$282",
-      "subtitle": "Klook 12/8 晚上開搶 · 晚餐人均 HK$468 · 12/14 截止",
-      "venue": "香港北角油街 23 號港島海逸君綽酒店 Harbour Grand Café（3 樓）",
-      "priceLabel": "【自助午餐買一位加第二位 HK$1】2 位 HK$564（人均 HK$282）。【自助晚餐買一位加第二位 HK$1】2 位 HK$936（人均 HK$468）",
-      "priceValue": 282,
-      "originalLabel": "買一位加第二位 HK$1，折合約 5 折；原價以 Klook 結帳頁即時報價為準",
-      "discountPct": 50,
-      "endsAt": "2026-12-14T23:59:00+08:00",
-      "period": "Klook 訂票期：2026-12-08 21:00 至 12-14 23:59；使用期：2026-12-09 至 2027-01-31（各方案適用日期不同）",
-      "summary": "北角港島海逸君綽酒店 Harbour Grand Café 於 12 月 8 日晚上 9 時在 Klook 推出快閃，自助午餐及晚餐均為「買一位加第二位 HK$1」：午餐 2 位 HK$564、人均 HK$282，晚餐 2 位 HK$936、人均 HK$468，折合約 5 折。節慶自助餐有波士頓龍蝦、雪蟹、焗生蠔、和牛威靈頓及 Mövenpick 雪糕；12 月另有「森林三重奏：和牛、松露、燕窩」主題，並免費暢飲生啤及汽水。聖誕熊貓 12/24–25 現身。預訂期至 12 月 14 日，價格與可訂日子以 Klook 即時公佈為準。",
-      "highlights": [
-        "自助午餐買一位加第二位 HK$1：2 位 HK$564，人均 HK$282",
-        "自助晚餐買一位加第二位 HK$1：2 位 HK$936，人均 HK$468",
-        "波士頓龍蝦、雪蟹、焗生蠔、和牛威靈頓及 Mövenpick 雪糕",
-        "12 月「森林三重奏」主題，免費暢飲生啤及汽水；12/24–25 聖誕熊貓現身",
-        "Klook 12/8 21:00 開搶、12/14 截止，使用期至 2027/1/31"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Harbour%20Grand%20Hong%20Kong%20%E5%8C%97%E8%A7%92%E6%B2%B9%E8%A1%9723%E8%99%9F",
-      "sourceLabel": "RunHotel 自助餐合集（2026-12-08 更新，Klook 快閃人均價及訂票期）· Big Fun Trip 自助餐總表（交叉核實 2 位價）",
-      "sourceUrl": "https://www.runhotel.hk/all-hotel-buffet",
-      "bookingUrl": "https://www.klook.com/zh-HK/activity/49149-harbour-grand-cafe-harbour-grand-hong-kong/",
-      "tags": [
-        "自助餐",
-        "酒店自助餐",
-        "港島海逸君綽",
-        "北角",
-        "第2位1元",
-        "Klook快閃"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-oceanpark-marriott-pier-bogo-20261209",
-      "category": "dining",
-      "title": "海洋公園萬豪海岸酒廊 Pier 快閃：泰式燒烤自助晚餐買一送一人均 HK$413",
-      "subtitle": "Klook 12/8 晚上開搶 · 買二送一人均 HK$527 · 12/14 截止",
-      "venue": "黃竹坑黃竹坑道 180 號香港海洋公園萬豪酒店 Pier Lounge & Pier Bar（戶外池畔）",
-      "priceLabel": "【泰式海鮮燒烤自助晚餐買一送一】2 位 HK$826（人均 HK$413），逢星期五至日。【買二送一】3 位 HK$1,582（人均 HK$527）",
-      "priceValue": 413,
-      "originalLabel": "買一送一即第二位免費，折合 5 折；本站 11/01 已核實該晚餐原價 HK$757／位（已包原價加一），原價以 Klook 即時報價為準",
-      "discountPct": 50,
-      "endsAt": "2026-12-14T23:59:00+08:00",
-      "period": "Klook 訂票期：2026-12-08 21:00 至 12-14 23:59；使用期：2026-12-13 至 2027-01-31（買一送一限星期五至日）",
-      "summary": "黃竹坑香港海洋公園萬豪酒店海岸酒廊 Pier 於 12 月 8 日晚上 9 時在 Klook 推出新一輪快閃，泰式海鮮燒烤自助晚餐買一送一 2 位 HK$826、人均 HK$413，折合 5 折；另設買二送一 3 位 HK$1,582、人均 HK$527。菜式有波士頓龍蝦、羅望子烤大蝦、泰式青木瓜蝦沙律、香辣參巴醬魔鬼魚、西班牙原隻乳豬及即煮泰式船麵；聖誕期間另有燒火雞及節日甜品。預訂期至 12 月 14 日，使用期至 2027 年 1 月 31 日；價格與名額以 Klook 即時公佈為準。",
-      "highlights": [
-        "泰式海鮮燒烤自助晚餐買一送一：2 位 HK$826，人均 HK$413（5 折）",
-        "買二送一：3 位 HK$1,582，人均 HK$527",
-        "波士頓龍蝦、泰式船麵、參巴醬魔鬼魚、西班牙原隻乳豬",
-        "聖誕加推魚海鮮忌廉湯、燒火雞及節日甜品",
-        "Klook 12/8 21:00 開搶、12/14 截止，使用期至 2027/1/31（買一送一限五至日）"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pier%20Lounge%20Bar%20%E9%A6%99%E6%B8%AF%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E8%90%AC%E8%B1%AA%E9%85%92%E5%BA%97%20%E9%BB%83%E7%AB%B9%E5%9D%AA%E9%81%93180%E8%99%9F",
-      "sourceLabel": "RunHotel 自助餐合集（2026-12-08 更新，Klook 快閃人均價及訂票期）· Big Fun Trip 自助餐總表（交叉核實 2 位／3 位價）",
-      "sourceUrl": "https://www.runhotel.hk/all-hotel-buffet",
-      "bookingUrl": "https://www.klook.com/zh-HK/activity/25577-pier-lounge-bar-hong-kong-ocean-park-marriott/",
-      "tags": [
-        "自助餐",
-        "酒店自助餐",
-        "海洋公園萬豪",
-        "Pier",
-        "買一送一",
-        "泰式燒烤",
-        "Klook快閃"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
     {
       "id": "dining-royalpark-palatial-first12-20261211",
       "category": "dining",
@@ -199,7 +53,7 @@
         "12月快閃"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -234,8 +88,8 @@
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-sunsetgrill-tungchung-xmas-bogo-20261107",
@@ -266,7 +120,7 @@
         "早午餐"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 5,
       "status": "active"
     },
     {
@@ -305,7 +159,151 @@
         "12月快閃"
       ],
       "sample": false,
-      "daysLeft": 7,
+      "daysLeft": 6,
+      "status": "active"
+    },
+    {
+      "id": "dining-chefzone-tst-koreanbuffet-flash-20261215",
+      "category": "dining",
+      "title": "尖沙咀 CHEF ZONE 韓式自助餐買一送一：午市人均 HK$129 起（原價 HK$258／位，約 5 折）",
+      "subtitle": "KKday 12/15 15:00 開賣 · 預訂至 12/21 · 聖誕除夕元旦都有優惠",
+      "venue": "尖沙咀加拿芬道 20 號加拿芬廣場 3 樓 CHEF ZONE",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CHEF%20ZONE%20%E5%B0%96%E6%B2%99%E5%92%80%E5%8A%A0%E6%8B%BF%E8%8A%AC%E9%81%9320%E8%99%9F%E5%8A%A0%E6%8B%BF%E8%8A%AC%E5%BB%A3%E5%A0%B43%E6%A8%93",
+      "priceLabel": "【買一送一】120 分鐘自助午餐（一至五）2 位 HK$258（人均 HK$129）；自助晚餐（一至四）2 位 HK$338（人均 HK$169）；90 分鐘晚餐 2 位 HK$318 起（人均 HK$159）",
+      "priceValue": 129,
+      "originalLabel": "午餐原價 HK$258／位，買一送一人均 HK$129＝約 5 折；晚餐／特別日子方案原價以 KKday 頁面即時公佈為準",
+      "discountPct": 50,
+      "endsAt": "2026-12-21T23:59:00+08:00",
+      "period": "KKday 預訂期：2026-12-15 15:00 至 12-21 23:59；使用日期由 2026-12-15 起，按各方案適用日子（聖誕、除夕及元旦 12/24–27、12/31、2027/1/1 設特別日子方案）。現場另收以原價計算之 10% 服務費；買一送一不適用於 12/24–27、12/31 及 1/1，該等日子須選特別日子方案。",
+      "summary": "尖沙咀 CHEF ZONE 韓式自助餐在 KKday 推出 12 月 15 日 15:00 開賣的買一送一快閃，預訂至 12 月 21 日。120 分鐘自助午餐星期一至五 2 位 HK$258、人均 HK$129，對照原價每位 HK$258 即約 5 折；晚餐 2 位 HK$338 起、人均 HK$169 起，90 分鐘晚餐人均 HK$159 起。12/24–27、12/31 及 2027/1/1 另設特別日子買一送一及低至 7 折方案。餐廳逾 10,000 平方呎、16 個美食專區、超過 100 款韓式料理，包括醬油醃蟹、醬燒牛小排、韓式炸雞、人參雞湯及逾 50 款壽司軍艦。",
+      "highlights": [
+        "12/15 15:00 KKday 開賣，預訂至 12/21 23:59",
+        "午市買一送一 2 位 HK$258（人均 HK$129），原價 HK$258／位＝約 5 折",
+        "晚市買一送一 2 位 HK$338 起（人均 HK$169 起）；90 分鐘晚市 2 位 HK$318 起",
+        "聖誕除夕元旦（12/24–27、12/31、1/1）設特別日子方案，人均 HK$129–216",
+        "現場另收以原價計算 10% 服務費；地址：尖沙咀加拿芬道 20 號加拿芬廣場 3 樓",
+        "實際價目、座位及條款以 CHEF ZONE 與 KKday 官方頁面即時公佈為準"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/579555",
+      "sourceLabel": "GroupBuya KKday 12/15 快閃合集 · KKday 產品頁",
+      "sourceUrl": "https://www.groupbuya.com/jetso/558595-KKday-12%E6%9C%8815%E6%97%A518",
+      "tags": [
+        "自助餐",
+        "買一送一",
+        "韓式",
+        "尖沙咀",
+        "聖誕"
+      ],
+      "sample": false,
+      "daysLeft": 6,
+      "status": "active"
+    },
+    {
+      "id": "dining-kimpton-tst-hillside-xmas-20261215",
+      "category": "dining",
+      "title": "尖沙咀金普頓酒店 Hillside 聖誕節日自助餐買一送一：人均 HK$593 起（原價 HK$1,087／位，約 55 折）",
+      "subtitle": "KKday 12/15 中午 12 時開賣 · 預訂至 12/21 · 早鳥半自助餐 6 折",
+      "venue": "尖沙咀中間道 11 號香港尖沙咀金普頓酒店 12 樓 Hillside",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A6%99%E6%B8%AF%E5%B0%96%E6%B2%99%E5%92%80%E9%87%91%E6%99%AE%E9%A0%93%E9%85%92%E5%BA%97%20Hillside%20%E5%B0%96%E6%B2%99%E5%92%80%E4%B8%AD%E9%96%93%E9%81%9311%E8%99%9F",
+      "priceLabel": "【買一送一】節日半自助晚餐 2 位 HK$1,186（人均 HK$593）；【早鳥 6 折】節日半自助晚餐 HK$692／位、午餐 HK$482／位；週末升級半自助午餐 6 折 HK$461／位",
+      "priceValue": 593,
+      "originalLabel": "晚餐原價 HK$1,087／位，買一送一人均 HK$593＝約 55 折；午市早鳥及週末方案官方標明 6 折",
+      "discountPct": 55,
+      "endsAt": "2026-12-21T23:59:00+08:00",
+      "period": "KKday 預訂期：2026-12-15 12:00 至 12-21 23:59。買一送一晚餐方案適用 12/22–23、12/26–27、12/31 及 2027/1/1（不適用 12/24、12/25）；早鳥及週末 6 折方案按 KKday 頁面所列日期使用。價錢已包括 10% 服務費。11/25 舊一輪預訂期已於 11/30 結束，本輪為聖誕新年新檔期。",
+      "summary": "尖沙咀金普頓酒店 Hillside 於 KKday 12 月 15 日中午 12 時開賣聖誕新年新一輪快閃，預訂至 12 月 21 日。節日半自助晚餐買一送一 2 位 HK$1,186、人均 HK$593，對照原價每位 HK$1,087 約 55 折；另有早鳥 6 折晚餐 HK$692／位、節日午餐 HK$482／位，以及週末升級半自助午餐（吞拿魚切割表演）6 折 HK$461／位。買一送一方案適用 12/22–23、12/26–27、12/31 及 2027/1/1，12/24、12/25 除外。所有價錢已包服務費。",
+      "highlights": [
+        "12/15 12:00 KKday 開賣，預訂至 12/21 23:59",
+        "節日半自助晚餐買一送一 2 位 HK$1,186（人均 HK$593，原價 HK$1,087／位＝約 55 折）",
+        "早鳥 6 折：節日晚餐 HK$692／位、節日午餐 HK$482／位",
+        "週末升級半自助午餐 6 折 HK$461／位，設吞拿魚切割表演",
+        "買一送一適用 12/22–23、12/26–27、12/31、2027/1/1；12/24–25 不適用",
+        "價錢已包 10% 服務費；條款與價目以酒店及 KKday 官方頁面即時公佈為準"
+      ],
+      "url": "https://www.kkday.com/zh-hk/freesearch?keyword=Hillside%20%E9%87%91%E6%99%AE%E9%A0%93",
+      "sourceLabel": "GroupBuya KKday 12/15 快閃合集（酒店官方價目轉載）",
+      "sourceUrl": "https://www.groupbuya.com/jetso/558595-KKday-12%E6%9C%8815%E6%97%A518",
+      "tags": [
+        "自助餐",
+        "買一送一",
+        "6 折",
+        "尖沙咀",
+        "聖誕"
+      ],
+      "sample": false,
+      "daysLeft": 6,
+      "status": "active"
+    },
+    {
+      "id": "dining-oceanpark-marriott-marinakitchen-b2g1-xmas-20261215",
+      "category": "dining",
+      "title": "海洋公園萬豪海灣餐廳買二送一：自助午餐人均 HK$398 起（原價 HK$570／位，約 7 折）",
+      "subtitle": "KKday 12/15 18:00 開搶 · 預訂至 12/21 · 蝦蟹主題及聖誕自助盛宴",
+      "venue": "海灣餐廳 Marina Kitchen（香港海洋公園萬豪酒店），香港黃竹坑黃竹坑道 180 號",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marina%20Kitchen%20%E9%A6%99%E6%B8%AF%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E8%90%AC%E8%B1%AA%E9%85%92%E5%BA%97%20%E9%BB%83%E7%AB%B9%E5%9D%91%E9%81%93180%E8%99%9F",
+      "priceLabel": "【買二送一】自助午餐 3 位 HK$1,194（人均 HK$398）；節慶自助午餐 3 位 HK$1,239（人均 HK$413）；自助晚餐 3 位 HK$1,836（人均 HK$612）",
+      "priceValue": 398,
+      "originalLabel": "自助午餐原價 HK$570／位、節慶午餐 HK$592／位、晚餐 HK$878／位；買二送一後人均約為原價 7 折",
+      "discountPct": 30,
+      "endsAt": "2026-12-21T23:59:00+08:00",
+      "period": "KKday 預訂期：2026-12-15 18:00 至 12-21 23:59；使用日期及各方案適用日子以 KKday 產品頁即時公佈為準。12/4 起供應全新「蝦蟹主題自助晚餐」，12/12–26 另有「歡聚聖誕自助盛宴」。套票連免費進入酒店兒童遊樂天地；0–2 歲小童免費。12/7 舊一輪預訂期已於 12/7 結束，本輪為 12/15 開搶的新一輪買二送一。",
+      "summary": "香港海洋公園萬豪酒店海灣餐廳 12 月 15 日晚上 6 時於 KKday 開搶新一輪快閃，預訂至 12 月 21 日。自助午餐買二送一 3 位 HK$1,194、人均 HK$398，對照原價 HK$570／位約 7 折；節慶自助午餐 3 位 HK$1,239（人均 HK$413，原價 HK$592）；自助晚餐 3 位 HK$1,836（人均 HK$612，原價 HK$878）。12 月 4 日起推出蝦蟹主題自助晚餐，冰鎮海鮮有瀨尿蝦、雪場蟹腳、麵包蟹及凍蝦，熱盤有胡椒薑蔥蟹、花雕醉蝦及清蒸波士頓龍蝦；12/12–26 的聖誕盛宴再有燒火雞、肉眼牛扒及德國聖誕麵包等。套票連免費進入酒店兒童遊樂天地。",
+      "highlights": [
+        "12/15 18:00 KKday 開搶，預訂至 12/21 23:59",
+        "自助午餐買二送一 3 位 HK$1,194，人均 HK$398（原價 HK$570／位＝約 7 折）",
+        "節慶午餐 3 位 HK$1,239（人均 HK$413）；晚餐 3 位 HK$1,836（人均 HK$612，原價 HK$878）",
+        "蝦蟹主題自助晚餐：瀨尿蝦、雪場蟹腳、麵包蟹、花雕醉蝦、清蒸波士頓龍蝦",
+        "12/12–26 歡聚聖誕自助盛宴：燒火雞、肉眼牛扒、聖誕樹頭蛋糕；連免費進入兒童遊樂天地",
+        "實際價目、適用日期及座位以酒店與 KKday 官方頁面即時公佈為準"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/141238",
+      "sourceLabel": "U Lifestyle 12/15 新文（KKday 套票價目表）· GroupBuya 快閃合集",
+      "sourceUrl": "https://hk.ulifestyle.com.hk/activity/detail/20124207/",
+      "tags": [
+        "自助餐",
+        "買二送一",
+        "7 折",
+        "黃竹坑",
+        "聖誕"
+      ],
+      "sample": false,
+      "daysLeft": 6,
+      "status": "active"
+    },
+    {
+      "id": "dining-whotel-woobar-festive-bogo-20261215",
+      "category": "dining",
+      "title": "香港 W 酒店 WOOBAR 節慶餐飲買一送一：午市套餐人均 HK$257 起（原價 HK$471／位，約 55 折）",
+      "subtitle": "KKday 12/15 18:00 開搶 · 預訂至 12/21 · 聖誕四道菜／除夕倒數派對",
+      "venue": "香港 W 酒店 WOOBAR，尖沙咀柯士甸道西 1 號",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=W%20Hong%20Kong%20WOOBAR%20%E5%B0%96%E6%B2%99%E5%92%80%E6%9F%AF%E5%A3%AB%E7%94%B8%E9%81%93%E8%A5%BF1%E8%99%9F",
+      "priceLabel": "【買一送一】WOOBAR 午市套餐 2 位 HK$514（人均 HK$257）；節慶四道菜午市套餐 2 位 HK$946（人均 HK$473）；Frosty Fantasy 半自助晚餐 2 位 HK$1,666（人均 HK$833）",
+      "priceValue": 257,
+      "originalLabel": "午市套餐原價 HK$471／位、節慶四道菜 HK$867／位、Frosty Fantasy HK$1,527／位；買一送一後人均約 55 折",
+      "discountPct": 55,
+      "endsAt": "2026-12-21T23:59:00+08:00",
+      "period": "KKday 預訂期：2026-12-15 18:00 至 12-21 23:59。節慶四道菜午市套餐配香檳適用 12/24–26；Frosty Fantasy 半自助晚餐連無限暢飲及 DJ 派對適用 12/24–25（只限成人）；除夕倒數派對 12/31 早鳥 7 折 HK$527／位；實際使用日期以 KKday 頁面為準。與已收錄的 W 酒店 KITCHEN 屬不同餐廳、不同 SKU。",
+      "summary": "香港 W 酒店 WOOBAR 同時加入 12 月 15 日晚上 6 時開搶的 KKday 節慶快閃，預訂至 12 月 21 日。WOOBAR 午市套餐買一送一 2 位 HK$514、人均 HK$257，對照原價 HK$471／位約 55 折；12/24–26 節慶四道菜午市套餐配指定香檳一杯，買一送一 2 位 HK$946（人均 HK$473，原價 HK$867／位）；12/24–25「Frosty Fantasy」半自助晚餐連無限暢飲及 DJ 派對，買一送一 2 位 HK$1,666（人均 HK$833，原價 HK$1,527／位）。另有除夕倒數派對早鳥 7 折 HK$527／位。酒精飲品只供 18 歲或以上人士。",
+      "highlights": [
+        "12/15 18:00 KKday 開搶，預訂至 12/21 23:59",
+        "WOOBAR 午市套餐買一送一 2 位 HK$514（人均 HK$257，原價 HK$471／位＝約 55 折）",
+        "12/24–26 節慶四道菜午市配香檳，2 位 HK$946（人均 HK$473，原價 HK$867）",
+        "12/24–25 Frosty Fantasy 半自助晚餐連暢飲及 DJ，2 位 HK$1,666（人均 HK$833，原價 HK$1,527）",
+        "除夕倒數派對早鳥 7 折 HK$527／位（原價 HK$724）",
+        "酒精飲品只限 18 歲以上；條款與價目以酒店及 KKday 官方頁面即時公佈為準"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/131045",
+      "sourceLabel": "U Lifestyle 12/15 新文（KKday 節慶套票價目表）· GroupBuya 快閃合集",
+      "sourceUrl": "https://hk.ulifestyle.com.hk/activity/detail/20124207/",
+      "tags": [
+        "自助餐",
+        "買一送一",
+        "聖誕",
+        "WOOBAR",
+        "尖沙咀"
+      ],
+      "sample": false,
+      "daysLeft": 6,
       "status": "active"
     },
     {
@@ -340,7 +338,7 @@
         "節日"
       ],
       "sample": false,
-      "daysLeft": 9,
+      "daysLeft": 8,
       "status": "active"
     },
     {
@@ -376,6 +374,41 @@
         "喜來登",
         "聖誕",
         "12月快閃"
+      ],
+      "sample": false,
+      "daysLeft": 8,
+      "status": "active"
+    },
+    {
+      "id": "flight-gba-christmas-8off-okinawa-20261215",
+      "category": "flight",
+      "title": "大灣區航空聖誕「飛」凡賞：香港飛沖繩來回連稅 HK$1,401 起（票價 8 折）",
+      "subtitle": "GBA 手機 App 限定優惠券 · 預訂至 12/24 · 2027 年 1–4 月出發",
+      "route": "香港出發 · 沖繩來回",
+      "priceLabel": "來回連稅 HK$1,401 起（7kg 手提行李）；包 20kg 寄艙版本約 HK$1,561 起",
+      "priceValue": 1401,
+      "originalLabel": "官方票價 8 折；只計票價，燃油附加費及稅項不打折",
+      "discountPct": 20,
+      "endsAt": "2026-12-24T23:59:00+08:00",
+      "period": "預訂期：2026-12-10 至 12-24（須在 GBA 手機 App「常用服務 → 優惠券中心」領取「聖誕飛凡賞」8 折券，於填寫個人資料頁點「添加優惠券」使用）；出發期：2027-01-04 至 2027-04-29；不適用 2027-01-29 至 02-14、2027-03-19 至 03-29；機票有效期 2–7 日。20kg 寄艙版的不同媒體實測約 HK$1,561–1,721，以 App 即時報價為準。",
+      "summary": "大灣區航空推出聖誕「飛」凡賞，即日起至 2026 年 12 月 24 日透過 GBA 手機 App 領取優惠券後預訂指定航點來回機票，票價享 8 折。官方覆蓋 13 個香港出發航點，其中沖繩來回連稅低至 HK$1,401 起（只包 7kg 手提行李），是今輪唯一低於 HK$1,600 門檻的熱門航線；想包 20kg 寄艙行李，來回連稅約 HK$1,561 起。平飛集中於 2027 年 1 月及 3 月，早機去午機返，其他航點如大阪、東京、台北等折後仍超標。須注意 8 折只適用於指定艙位及票價種類，燃油附加費、稅項及其他費用不作折扣，優惠機票數量有限售完即止。",
+      "highlights": [
+        "官方活動頁確認：訂票 12/10–12/24，出發 2027/1/4–4/29，13 個香港出發航點票價 8 折",
+        "沖繩來回連稅 HK$1,401 起（MeetHK／YauTravel 報道一致，只包 7kg 手提）",
+        "包 20kg 寄艙行李版本約 HK$1,561 起；Flyday 實測不同日期約 HK$1,721，以 App 即時報價為準",
+        "優惠券須在 App「常用服務 → 優惠券中心」領取，並在填寫個人資料頁「添加優惠券」，不是搜尋頁推廣碼",
+        "不適用日期：2027/1/29–2/14 及 3/19–3/29；機票有效期 2–7 日，售完即止",
+        "所有票價、艙位與行李額以大灣區航空官方 App 即時公佈為準"
+      ],
+      "url": "https://www.greaterbay-airlines.com/hk/zh_HK/offers/promotions/GBA-Christmas-Mega-Sales-Dec26.html",
+      "sourceLabel": "大灣區航空官方聖誕優惠頁 · MeetHK／YauTravel 連稅實測",
+      "sourceUrl": "https://greaterbay-airlines.com/hk/zh_HK/offers/promotions/GBA-Christmas-Mega-Sales-Dec26.html",
+      "tags": [
+        "聖誕",
+        "8 折",
+        "App 限定",
+        "沖繩",
+        "來回連稅"
       ],
       "sample": false,
       "daysLeft": 9,
@@ -414,7 +447,7 @@
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 12,
+      "daysLeft": 11,
       "status": "active"
     },
     {
@@ -448,7 +481,7 @@
         "酒店"
       ],
       "sample": false,
-      "daysLeft": 16,
+      "daysLeft": 15,
       "status": "active"
     },
     {
@@ -483,7 +516,7 @@
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 17,
+      "daysLeft": 16,
       "status": "active"
     },
     {
@@ -519,7 +552,7 @@
         "無限暢飲"
       ],
       "sample": false,
-      "daysLeft": 17,
+      "daysLeft": 16,
       "status": "active"
     },
     {
@@ -555,7 +588,7 @@
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 17,
+      "daysLeft": 16,
       "status": "active"
     },
     {
@@ -591,7 +624,7 @@
         "蟹粉"
       ],
       "sample": false,
-      "daysLeft": 17,
+      "daysLeft": 16,
       "status": "active"
     },
     {
@@ -627,7 +660,7 @@
         "5折"
       ],
       "sample": false,
-      "daysLeft": 18,
+      "daysLeft": 17,
       "status": "active"
     },
     {
@@ -663,7 +696,7 @@
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 20,
+      "daysLeft": 19,
       "status": "active"
     },
     {
@@ -700,7 +733,7 @@
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 20,
+      "daysLeft": 19,
       "status": "active"
     },
     {
@@ -736,7 +769,7 @@
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 48,
+      "daysLeft": 47,
       "status": "active"
     },
     {
@@ -6644,6 +6677,152 @@
         "尖沙咀",
         "優惠碼",
         "午餐"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-ritzcarlton-cafe103-b2g2-20261209",
+      "category": "dining",
+      "title": "麗思卡爾頓 Café 103 快閃：自助午餐買二送二人均 HK$351 起",
+      "subtitle": "Klook 12/8 開搶 · 晚餐買二送二人均 HK$494 · 12/14 訂票截止",
+      "venue": "Café 103 · 尖沙咀柯士甸道西 1 號麗思卡爾頓酒店 118 樓（九龍站上蓋）",
+      "priceLabel": "【週末自助午餐買二送二】4 位 HK$1,404（人均 HK$351），用 12/9–2027/1/31。【自助晚餐買二送二】4 位 HK$1,976（人均 HK$494），用 2027/1/2–1/31；另設晚餐買二送一 3 位 HK$1,976（人均 HK$659），用 12/13–2027/1/31",
+      "priceValue": 351,
+      "originalLabel": "買二送二即 4 位只付 2 位價，折合 5 折；原價以 Klook 結帳頁即時報價為準",
+      "discountPct": 50,
+      "endsAt": "2026-12-14T23:59:00+08:00",
+      "period": "Klook 訂票期：2026-12-08 12:00 至 12-14 23:59；使用期按方案：午餐買二送二 12/9–2027/1/31（逢星期六、日）、晚餐買二送二 2027/1/2–1/31、晚餐買二送一 12/13–2027/1/31",
+      "summary": "香港麗思卡爾頓酒店 Café 103 於 12 月 8 日中午在 Klook 推出快閃買二送二：週末自助午餐 4 位 HK$1,404，人均 HK$351；自助晚餐 4 位 HK$1,976，人均 HK$494。晚餐另設買二送一 3 位 HK$1,976，人均 HK$659。節慶自助餐有生蠔、龍蝦、刺身、壽司、香烤牛扒及火雞，菜式輪流供應。預訂期至 12 月 14 日，使用期橫跨聖誕至 2027 年 1 月；價格與名額以 Klook 即時公佈為準。",
+      "highlights": [
+        "週末自助午餐買二送二：4 位 HK$1,404，人均 HK$351",
+        "自助晚餐買二送二：4 位 HK$1,976，人均 HK$494",
+        "晚餐買二送一：3 位 HK$1,976，人均 HK$659",
+        "生蠔、龍蝦、刺身、香烤牛扒及節慶火雞，菜式輪流供應",
+        "Klook 12/8 12:00 開搶、12/14 截止，使用期至 2027/1/31"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20103%20%E9%BA%97%E6%80%9D%E5%8D%A1%E7%88%BE%E9%A0%93%E9%85%92%E5%BA%97%20%E5%B0%96%E6%B2%99%E5%92%80%E6%9F%AF%E5%A3%AB%E7%94%B8%E9%81%93%E8%A5%BF%201%20%E8%99%9F",
+      "sourceLabel": "RunHotel 自助餐合集（2026-12-08 更新，Klook 快閃價目及適用期）· Big Fun Trip 自助餐總表（交叉核實 4 位價）",
+      "sourceUrl": "https://www.runhotel.hk/all-hotel-buffet",
+      "bookingUrl": "https://www.klook.com/zh-HK/activity/74928-the-ritz-carlton-hong-kong/",
+      "tags": [
+        "自助餐",
+        "酒店自助餐",
+        "麗思卡爾頓",
+        "買二送二",
+        "Klook快閃",
+        "聖誕"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-prudential-hungrywindow-flash1228-20261209",
+      "category": "dining",
+      "title": "恆豐酒店紅煙窗 12/8 快閃：自助午餐 58 折 HK$298 起、晚餐第 2 位 HK$12",
+      "subtitle": "KKday 12/8 15:00 開搶 · 自助晚餐 59 折 HK$448 起 · 12/14 截止",
+      "venue": "佐敦彌敦道 222 號恆豐酒店 2 樓 紅煙窗餐廳",
+      "priceLabel": "【自助午餐 58 折】星期一至五成人 HK$298 起（原價 HK$515／位）。【海鮮自助晚餐「第 2 位 HK$12」】星期一至四 2 位 HK$748（人均 HK$374）；五至日及假期前夕 2 位 HK$792（人均 HK$396）。【自助晚餐 59 折】星期一至四成人 HK$448 起（原價 HK$779／位）；另有買一送一 2 位 HK$802（人均 HK$401）",
+      "priceValue": 298,
+      "originalLabel": "自助午餐原價 HK$515／位、自助晚餐原價 HK$779／位起（U Food 引述 KKday 聖誕早鳥，本站 11/21 已核實）；已包加一服務費",
+      "discountPct": 42,
+      "endsAt": "2026-12-14T23:59:00+08:00",
+      "period": "KKday 訂票期：2026-12-08 15:00 至 12-14 23:59；用餐期：2026-12-28 至 2027-01-31（12/31 除外）；自助午餐 12:00–14:30、自助晚餐 18:00–21:00",
+      "summary": "尖沙咀恆豐酒店紅煙窗餐廳於 12 月 8 日下午 3 時在 KKday 推出新一輪快閃，用餐期為 12 月 28 日至 2027 年 1 月 31 日。自助午餐 58 折成人 HK$298 起（原價 HK$515）；海鮮自助晚餐設「第 2 位 HK$12」，星期一至四 2 位 HK$748、人均 HK$374，另有 59 折晚餐 HK$448 起（原價 HK$779）及買一送一 HK$802／2 位。節慶菜式有紐西蘭生蠔、法國麵包蟹、鱈場蟹腳、香煎鴨肝及薑蔥炒龍蝦球。以上已包加一，價格與可訂日子以 KKday 即時公佈為準。",
+      "highlights": [
+        "自助午餐 58 折：星期一至五成人 HK$298 起（原價 HK$515）",
+        "海鮮自助晚餐「第 2 位 HK$12」：2 位 HK$748 起，人均 HK$374",
+        "自助晚餐 59 折 HK$448 起（原價 HK$779／位）；買一送一 2 位 HK$802",
+        "生蠔、麵包蟹、鱈場蟹腳、香煎鴨肝、薑蔥炒龍蝦球",
+        "KKday 12/8 15:00 開搶、12/14 截止，用餐 12/28 起"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%81%86%E8%B1%90%E9%85%92%E5%BA%97%20%E7%B4%85%E7%85%99%E7%AA%97%E9%A4%90%E5%BB%B3%20%E4%BD%90%E6%95%A6%E5%BC%A5%E6%95%A6%E9%81%93222%E8%99%9F",
+      "sourceLabel": "Big Fun Trip 自助餐總表（2026-12-08，58／59 折、第 2 位 HK$12、訂票期）· RunHotel 合集（交叉核實）· U Food 20119730（原價 HK$515／$779）",
+      "sourceUrl": "https://bigfuntrip.com/buffet",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/284215",
+      "tags": [
+        "自助餐",
+        "酒店自助餐",
+        "恆豐",
+        "紅煙窗",
+        "58折",
+        "第2位12元",
+        "KKday快閃"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-harbourgrand-hongkong-cafe-second1-20261209",
+      "category": "dining",
+      "title": "港島海逸君綽 Harbour Grand Café 快閃：自助午餐第 2 位 HK$1、人均 HK$282",
+      "subtitle": "Klook 12/8 晚上開搶 · 晚餐人均 HK$468 · 12/14 截止",
+      "venue": "香港北角油街 23 號港島海逸君綽酒店 Harbour Grand Café（3 樓）",
+      "priceLabel": "【自助午餐買一位加第二位 HK$1】2 位 HK$564（人均 HK$282）。【自助晚餐買一位加第二位 HK$1】2 位 HK$936（人均 HK$468）",
+      "priceValue": 282,
+      "originalLabel": "買一位加第二位 HK$1，折合約 5 折；原價以 Klook 結帳頁即時報價為準",
+      "discountPct": 50,
+      "endsAt": "2026-12-14T23:59:00+08:00",
+      "period": "Klook 訂票期：2026-12-08 21:00 至 12-14 23:59；使用期：2026-12-09 至 2027-01-31（各方案適用日期不同）",
+      "summary": "北角港島海逸君綽酒店 Harbour Grand Café 於 12 月 8 日晚上 9 時在 Klook 推出快閃，自助午餐及晚餐均為「買一位加第二位 HK$1」：午餐 2 位 HK$564、人均 HK$282，晚餐 2 位 HK$936、人均 HK$468，折合約 5 折。節慶自助餐有波士頓龍蝦、雪蟹、焗生蠔、和牛威靈頓及 Mövenpick 雪糕；12 月另有「森林三重奏：和牛、松露、燕窩」主題，並免費暢飲生啤及汽水。聖誕熊貓 12/24–25 現身。預訂期至 12 月 14 日，價格與可訂日子以 Klook 即時公佈為準。",
+      "highlights": [
+        "自助午餐買一位加第二位 HK$1：2 位 HK$564，人均 HK$282",
+        "自助晚餐買一位加第二位 HK$1：2 位 HK$936，人均 HK$468",
+        "波士頓龍蝦、雪蟹、焗生蠔、和牛威靈頓及 Mövenpick 雪糕",
+        "12 月「森林三重奏」主題，免費暢飲生啤及汽水；12/24–25 聖誕熊貓現身",
+        "Klook 12/8 21:00 開搶、12/14 截止，使用期至 2027/1/31"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Harbour%20Grand%20Hong%20Kong%20%E5%8C%97%E8%A7%92%E6%B2%B9%E8%A1%9723%E8%99%9F",
+      "sourceLabel": "RunHotel 自助餐合集（2026-12-08 更新，Klook 快閃人均價及訂票期）· Big Fun Trip 自助餐總表（交叉核實 2 位價）",
+      "sourceUrl": "https://www.runhotel.hk/all-hotel-buffet",
+      "bookingUrl": "https://www.klook.com/zh-HK/activity/49149-harbour-grand-cafe-harbour-grand-hong-kong/",
+      "tags": [
+        "自助餐",
+        "酒店自助餐",
+        "港島海逸君綽",
+        "北角",
+        "第2位1元",
+        "Klook快閃"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-oceanpark-marriott-pier-bogo-20261209",
+      "category": "dining",
+      "title": "海洋公園萬豪海岸酒廊 Pier 快閃：泰式燒烤自助晚餐買一送一人均 HK$413",
+      "subtitle": "Klook 12/8 晚上開搶 · 買二送一人均 HK$527 · 12/14 截止",
+      "venue": "黃竹坑黃竹坑道 180 號香港海洋公園萬豪酒店 Pier Lounge & Pier Bar（戶外池畔）",
+      "priceLabel": "【泰式海鮮燒烤自助晚餐買一送一】2 位 HK$826（人均 HK$413），逢星期五至日。【買二送一】3 位 HK$1,582（人均 HK$527）",
+      "priceValue": 413,
+      "originalLabel": "買一送一即第二位免費，折合 5 折；本站 11/01 已核實該晚餐原價 HK$757／位（已包原價加一），原價以 Klook 即時報價為準",
+      "discountPct": 50,
+      "endsAt": "2026-12-14T23:59:00+08:00",
+      "period": "Klook 訂票期：2026-12-08 21:00 至 12-14 23:59；使用期：2026-12-13 至 2027-01-31（買一送一限星期五至日）",
+      "summary": "黃竹坑香港海洋公園萬豪酒店海岸酒廊 Pier 於 12 月 8 日晚上 9 時在 Klook 推出新一輪快閃，泰式海鮮燒烤自助晚餐買一送一 2 位 HK$826、人均 HK$413，折合 5 折；另設買二送一 3 位 HK$1,582、人均 HK$527。菜式有波士頓龍蝦、羅望子烤大蝦、泰式青木瓜蝦沙律、香辣參巴醬魔鬼魚、西班牙原隻乳豬及即煮泰式船麵；聖誕期間另有燒火雞及節日甜品。預訂期至 12 月 14 日，使用期至 2027 年 1 月 31 日；價格與名額以 Klook 即時公佈為準。",
+      "highlights": [
+        "泰式海鮮燒烤自助晚餐買一送一：2 位 HK$826，人均 HK$413（5 折）",
+        "買二送一：3 位 HK$1,582，人均 HK$527",
+        "波士頓龍蝦、泰式船麵、參巴醬魔鬼魚、西班牙原隻乳豬",
+        "聖誕加推魚海鮮忌廉湯、燒火雞及節日甜品",
+        "Klook 12/8 21:00 開搶、12/14 截止，使用期至 2027/1/31（買一送一限五至日）"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pier%20Lounge%20Bar%20%E9%A6%99%E6%B8%AF%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E8%90%AC%E8%B1%AA%E9%85%92%E5%BA%97%20%E9%BB%83%E7%AB%B9%E5%9D%AA%E9%81%93180%E8%99%9F",
+      "sourceLabel": "RunHotel 自助餐合集（2026-12-08 更新，Klook 快閃人均價及訂票期）· Big Fun Trip 自助餐總表（交叉核實 2 位／3 位價）",
+      "sourceUrl": "https://www.runhotel.hk/all-hotel-buffet",
+      "bookingUrl": "https://www.klook.com/zh-HK/activity/25577-pier-lounge-bar-hong-kong-ocean-park-marriott/",
+      "tags": [
+        "自助餐",
+        "酒店自助餐",
+        "海洋公園萬豪",
+        "Pier",
+        "買一送一",
+        "泰式燒烤",
+        "Klook快閃"
       ],
       "sample": false,
       "daysLeft": 0,
