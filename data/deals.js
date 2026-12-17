@@ -4,7 +4,7 @@ window.DEAL_DATA = {
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-12-15T11:07:39+08:00",
+    "updated": "2026-12-17T10:42:18+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -14,7 +14,7 @@ window.DEAL_DATA = {
     "stats": {
       "total": 193,
       "active": 21,
-      "ending": 2,
+      "ending": 3,
       "expired": 172,
       "flight": 21,
       "dining": 172,
@@ -54,7 +54,7 @@ window.DEAL_DATA = {
         "12月快閃"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -89,7 +89,7 @@ window.DEAL_DATA = {
       "sample": false,
       "postedFacebook": true,
       "postedThreads": true,
-      "daysLeft": 3,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -121,8 +121,8 @@ window.DEAL_DATA = {
         "早午餐"
       ],
       "sample": false,
-      "daysLeft": 5,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-goldcoast-cafelagoon-xmas-bogo-20261213",
@@ -160,7 +160,7 @@ window.DEAL_DATA = {
         "12月快閃"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -196,7 +196,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -232,7 +232,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -268,7 +268,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -304,7 +304,7 @@ window.DEAL_DATA = {
         "尖沙咀"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -339,7 +339,7 @@ window.DEAL_DATA = {
         "節日"
       ],
       "sample": false,
-      "daysLeft": 8,
+      "daysLeft": 6,
       "status": "active"
     },
     {
@@ -377,7 +377,7 @@ window.DEAL_DATA = {
         "12月快閃"
       ],
       "sample": false,
-      "daysLeft": 8,
+      "daysLeft": 6,
       "status": "active"
     },
     {
@@ -412,7 +412,7 @@ window.DEAL_DATA = {
         "來回連稅"
       ],
       "sample": false,
-      "daysLeft": 9,
+      "daysLeft": 7,
       "status": "active"
     },
     {
@@ -448,7 +448,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 11,
+      "daysLeft": 9,
       "status": "active"
     },
     {
@@ -482,7 +482,7 @@ window.DEAL_DATA = {
         "酒店"
       ],
       "sample": false,
-      "daysLeft": 15,
+      "daysLeft": 13,
       "status": "active"
     },
     {
@@ -517,7 +517,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 16,
+      "daysLeft": 14,
       "status": "active"
     },
     {
@@ -553,7 +553,7 @@ window.DEAL_DATA = {
         "無限暢飲"
       ],
       "sample": false,
-      "daysLeft": 16,
+      "daysLeft": 14,
       "status": "active"
     },
     {
@@ -589,7 +589,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 16,
+      "daysLeft": 14,
       "status": "active"
     },
     {
@@ -625,7 +625,7 @@ window.DEAL_DATA = {
         "蟹粉"
       ],
       "sample": false,
-      "daysLeft": 16,
+      "daysLeft": 14,
       "status": "active"
     },
     {
@@ -661,7 +661,7 @@ window.DEAL_DATA = {
         "5折"
       ],
       "sample": false,
-      "daysLeft": 17,
+      "daysLeft": 15,
       "status": "active"
     },
     {
@@ -697,7 +697,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 19,
+      "daysLeft": 17,
       "status": "active"
     },
     {
@@ -734,7 +734,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 19,
+      "daysLeft": 17,
       "status": "active"
     },
     {
@@ -770,7 +770,7 @@ window.DEAL_DATA = {
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 47,
+      "daysLeft": 45,
       "status": "active"
     },
     {

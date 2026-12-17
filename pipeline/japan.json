@@ -1,10 +1,9 @@
 {
   "meta": {
     "note": "日本美食專欄資料庫。每筆須有可查證的 Google Maps 評分來源（第三方公開網站引用 Google 資料並附出處）、地址與城市。評分會浮動，ratingCheckedAt 記錄核對日期；出發前請以 Google Map 即時顯示為準。與 store.json（優惠）分開管理，由 build_pages.py 讀取產生 /japan/ 專欄。",
-    "updated": "2026-12-14",
+    "updated": "2026-12-17",
     "minRating": 4.2,
     "rotation": [
-      "神戶",
       "金澤",
       "福岡",
       "松山",
@@ -18,9 +17,10 @@
       "名古屋",
       "廣島",
       "東京",
-      "大阪"
+      "大阪",
+      "神戶"
     ],
-    "rotationNote": "2026-12-14：大阪新增 2 間（炭火燒鳥 Kibitaki 4.8／293、炸豬排 大喜 4.5／1,490），大阪 6→8、關西 11→13。兩間都有 bigfang＋Wanderlog＋mimitable／Google Maps 商家卡明確寫出 Google 評分，評分一致（評論數屬不同快照）。本輪原按上輪建議試神戶，但神戶 4.3+ 候選集中喺已收錄嘅神戶牛／鐵板燒，其餘查唔到兩個同分 Google 來源，故按「同區加深」改做 rotation 次位嘅大阪。現時美食各地區收錄：關東 13／關西 13／中部 9／九州 6／北海道 7／東北 6／中國 8／四國 5／沖繩 7（共 74 筆）。四國三市（高松／松山／高知）4.3+ 已多次證實極少，神戶亦證實死路；下輪首選大阪以外嘅低覆蓋區——九州福岡（6）或東北仙台（6）加深。"
+    "rotationNote": "2026-12-17：福岡新增 2 間（藥院燒肉 NIKUICHI 4.5／1,676、博多ごまさば屋 4.4／1,645），福岡 6→8、九州 6→8。NIKUICHI 用 Restaurant Guru（Google 4.5／1,676）＋Wanderlog（From Google 4.5／1,917）＋bobbytravel（4.5／1,695）三源同分；ごまさば屋用 LavieTaste（Google 4.4／1,645）＋zenDine（Google 4.4）＋komijian（GOOGLE 4.44）三源同分。本輪按上輪建議做九州加深（神戶已證死路）；博多弁天堂因 Restaurant Guru 兩個快照 4.6／4.7 矛盾，按鐵律跳過。現時美食各地區收錄：關東 13／關西 13／中部 9／九州 8／北海道 7／東北 6／中國 8／四國 5／沖繩 7（共 76 筆）。四國三市（高松／松山／高知）4.3+ 已多次證實極少，神戶亦證實死路；下輪首選東北仙台（6）或北海道札幌（7）加深。"
   },
   "eats": [
     {
@@ -1866,6 +1866,56 @@
       "sourceLabel": "bigfang 難波心齋橋肉食 Top10（Google 4.5／1,235，2025-07 快照）＋Wanderlog place 頁（Google 4.5／1,336）＋Google Maps 商家卡（4.5／1,490），評分三源一致；評論數差異屬不同快照",
       "sourceUrl": "https://www.bigfang.tw/blog/post/best-meat-namba-shinsaibashi",
       "addedAt": "2026-12-14"
+    },
+    {
+      "id": "jp-fukuoka-nikuichi-yakuin",
+      "name": "藥院燒肉 NIKUICHI（肉いち 薬院店）",
+      "nameEn": "Yakiniku Nikuichi (Yakuin)",
+      "city": "福岡",
+      "area": "中央區藥院（西鐵藥院站步行約 4 分鐘）",
+      "cuisine": "燒肉（九州黑毛和牛）",
+      "signature": "特選 7 種拼盤、牛舌、石鍋蒜拌飯",
+      "rating": 4.5,
+      "reviews": 1676,
+      "ratingCheckedAt": "2026-12-17",
+      "priceRange": "¥4,000–6,000（Restaurant Guru 標價位；實際以店家為準）",
+      "address": "福岡県福岡市中央区薬院3-16-34 ヤマトビル 1F",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%82%89%E3%81%84%E3%81%A1%20%E8%96%AC%E9%99%A2%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E8%96%AC%E9%99%A23-16-34",
+      "blurb": "福岡公認的神級燒肉名店，單點自己烤，主打 A4、A5 九州黑毛和牛，特選 7 種拼盤入口即化。平板有中文點餐，人手約台幣 1 千元就可以食得好滿足，CP 值高——所以長期穩坐 Google 4.5 分、過千則評論。",
+      "tips": [
+        "要事前網上訂位，現場一位難求；藥院店開放約 35 天前預約。",
+        "24 小時內取消純座位會收每人 4,000 日圓手續費，訂咗就要去。",
+        "牛舌同特選 7 種拼盤係最多人推薦；每個月均有不同部位的套餐。",
+        "波比提到同名嘅「肉屋肉一 博多店」係另一間炭火店，分數更高，唔好同藥院店搞亂。"
+      ],
+      "sourceLabel": "Restaurant Guru（Google 4.5／1,676 votes）＋Wanderlog（From Google 4.5／1,917 reviews）＋bobbytravel（Google 4.5／1,695）",
+      "sourceUrl": "https://t.restaurantguru.ru/Nikuichi-Yakuin-Store-Fukuoka",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "jp-fukuoka-gomasabaya",
+      "name": "博多ごまさば屋（博多芝麻鯖魚屋）",
+      "nameEn": "Hakata Gomasabaya",
+      "city": "福岡",
+      "area": "中央區舞鶴（地下鐵赤坂站步行約 5 分鐘）",
+      "cuisine": "芝麻鯖魚定食／海鮮",
+      "signature": "特級鯖魚丼（トロさば丼）、芝麻鯖魚丼定食",
+      "rating": 4.4,
+      "reviews": 1645,
+      "ratingCheckedAt": "2026-12-17",
+      "priceRange": "¥1,000–2,000（LavieTaste／zendine 標示；實際以店家為準）",
+      "address": "福岡県福岡市中央区舞鶴1-2-11 オガワビル 1F",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%81%94%E3%81%BE%E3%81%95%E3%81%B0%E5%B1%8B%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E8%88%9E%E9%B6%B41-2-11",
+      "blurb": "福岡鄉土料理「芝麻鯖魚」的排隊名店，2026 年入選 Tabelog 食堂百名店。靠住長濱鮮魚市場每日親自選魚，招牌特級鯖魚丼每日限量，可以「刺身、丼飯、茶泡飯」三段吃法；南蠻漬鯖魚自助吧同白飯味噌湯都可以免費續，CP 值極高。",
+      "tips": [
+        "門口食券機點餐，現金、信用卡、交通 IC 卡同 PayPay／LINE Pay 都收。",
+        "午餐同晚餐都大排長龍，避開正午同 18:00 時段會快好多。",
+        "特級鯖魚丼（トロさば丼）每日限量 ¥1,600，基本款芝麻鯖魚丼 ¥1,200。",
+        "星期日休店（部分資料指星期日只開午餐），出發前最好再確認。"
+      ],
+      "sourceLabel": "LavieTaste（Google Map 4.4／1,645 則）＋zenDine（Google 4.4）＋komijian 簡旅行（GOOGLE 4.44）",
+      "sourceUrl": "https://lavietaste.ai/zh/seafood-fukuoka-lunch",
+      "addedAt": "2026-12-17"
     }
   ]
 }

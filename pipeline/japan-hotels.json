@@ -1,10 +1,9 @@
 {
   "meta": {
     "note": "日本高性價比酒店推介資料庫。收錄鐵律：(1) 每間必須有可引用的來源網頁明確寫出 Google 評分（最好連評論數）；兩個來源評分矛盾即跳過；查不到評分不收錄，絕不自行評分或估算。(2) 地址須為門牌級。(3) 價位只寫來源有講的數字並標明查價日期；酒店房價浮動，頁面一律註明以訂房平台即時報價為準。(4)「性價比」以可量化硬指標判斷（Google 評分／距車站步行時間／評論數規模／房型與設施亮點），非編輯主觀評選。評分會浮動，ratingCheckedAt 記錄核對日期，出發前請以 Google Map 即時顯示為準。與 store.json（優惠）、japan.json（美食）分開管理，由 build_pages.py 讀取產生 /japan/hotels/ 專欄。",
-    "updated": "2026-12-14",
+    "updated": "2026-12-17",
     "minRating": 4.3,
     "rotation": [
-      "高松",
       "橫濱",
       "神戶",
       "大阪",
@@ -17,10 +16,11 @@
       "沖繩",
       "名古屋",
       "福岡",
-      "仙台"
+      "仙台",
+      "高松"
     ],
     "pricePolicy": "價格一律標示「參考價＋查價日期」，並註明以訂房平台即時報價為準；未見可靠公開參考價者，不列數字，只寫「以訂房平台即時報價為準」。",
-    "rotationNote": "2026-12-14：仙台新增 2 間（大和 Roynet 仙台西口 PREMIER 4.4／689、大和 Roynet 仙台一番町 PREMIER 4.4／447），仙台 4→6、東北 4→6。西口 PREMIER 用 travelplus.cc（明確標 Source: Google）＋Open桑 2026-12-10＋bigfang 2025-11 三源同分；一番町 PREMIER 用 Open桑＋bigfang 兩源同分（Wanderlog 舊館頁 4.4 佐證）。兩間 priceBand 只寫 Open桑 2026-12-10 查到嘅參考價，並註明以平台即時報價為準。上輪提及嘅仙台京阪今輪 Open桑 2026-12-10 已明寫 Google 4.4，但仍只得單一明確 Google 來源（bigfang 4.3 舊快照有分歧），按鐵律未收。現時酒店各地區收錄：關東 6／關西 8／中部 7／九州 6／北海道 5／東北 6／中國 5／四國 6／沖繩 5（共 54 間）。下輪首選仍為最低覆蓋嘅北海道札幌（5）／中國廣島（5）／沖繩（5）。"
+    "rotationNote": "2026-12-17：札幌新增 2 間（札幌京急EX酒店 4.5、東急STAY札幌大通 4.5／1,324），札幌 5→7、北海道 5→7。京急EX 用 Open桑（Google 4.5）＋joshuaworldtravel（Google 4.5）兩源同分；東急STAY大通用 Google 商家頁（4.5／1,325）＋Wanderlog（From Google 4.5／1,322）＋Open桑（4.5／1,324）三源同分。京急EX 房價只寫 joshuaworldtravel 2025-09 参考價 NT$3,700；東急STAY 查無可靠公開参考價 → priceBand 寫「以訂房平台即時報價為準」，不填數字。現時酒店各地區收錄：關東 6／關西 8／中部 7／九州 6／北海道 7／東北 6／中國 5／四國 6／沖繩 5（共 56 間）。下輪首選最低覆蓋嘅中國廣島（5）同沖繩（5）。"
   },
   "hotels": [
     {
@@ -1760,6 +1760,70 @@
       "sourceLabel": "Open桑 2026 仙台住宿（2026-12-10 查詢：Google 4.4、步行 1 分鐘、21㎡+、ReFa 配備、參考房價）＋bigfang 2025-11（Google 4.4／447），兩源同分；Wanderlog 舊館頁 4.4 佐證",
       "sourceUrl": "https://tahokkaido.com/sendai-hotels-review/",
       "addedAt": "2026-12-14"
+    },
+    {
+      "id": "jp-sapporo-keikyu-ex",
+      "name": "札幌京急EX酒店（Keikyu EX Hotel Sapporo）",
+      "nameEn": "Keikyu EX Hotel Sapporo",
+      "city": "札幌",
+      "area": "北區北6條西（JR 札幌站北口旁）",
+      "type": "商務酒店（2022 年開業）",
+      "highlight": "JR 札幌站北口步行 1 分鐘，對面 Yodobashi",
+      "rating": 4.5,
+      "reviews": 490,
+      "ratingCheckedAt": "2026-12-17",
+      "priceBand": "雙人房不含早餐約 NT$3,700（joshuaworldtravel 2025-09 查價）；以訂房平台即時報價為準",
+      "address": "北海道札幌市北區北6条西4-2-6",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E4%BA%AC%E6%80%A5EX%E3%83%9B%E3%83%86%E3%83%AB%20%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%8C%97%E5%8C%BA%E5%8C%976%E6%9D%A1%E8%A5%BF4-2-6",
+      "blurb": "2022 年開業，位置就係最大賣點——出站 1 分鐘到，拖行李、趕 JR 去小樽旭川或機場都方便。對面 Yodobashi Camera，樓下 Lawson，旁邊大丸百貨。全房型配京急同席夢思共同開發嘅加高床墊同浴缸；自助早餐用北海道食材，由 eight Ricefield cafe 提供。",
+      "valuePoints": [
+        "JR 札幌站北口步行 1 分鐘（Open桑記約 4 分鐘，兩個來源都係車站旁邊）。",
+        "Google 評分 4.5（Open桑與 joshuaworldtravel 兩個來源同分）。",
+        "全房型配備京急與席夢思共同開發、比一般加高 6cm 的床墊，且每間房間衛浴都有浴缸。",
+        "大堂有免費咖啡機、自助備品區，另設投幣式洗脫烘衣機，適合長住。",
+        "2022 年開業，雙人房不含早餐參考價約 NT$3,700（joshuaworldtravel 2025-09 查價），以訂房平台即時報價為準。"
+      ],
+      "tips": [
+        "中央空調通常不能自行調冷暖，怕熱或怕冷記得帶件薄外套。",
+        "沒有大浴場，亦沒有停車場，自駕要另外搵車位。",
+        "6 歲以下不佔床兒童每床可免费一位同住。",
+        "退房後行李可寄放到當晚 11 點，赶夜機前可以放心逛。"
+      ],
+      "sourceLabel": "北海道OPEN桑（Google 評分 4.5／5）＋joshuaworldtravel（Google 4.5）",
+      "sourceUrl": "https://tahokkaido.com/?p=3204",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "jp-sapporo-tokyu-stay-odori",
+      "name": "東急STAY札幌大通（Tokyu Stay Sapporo Odori）",
+      "nameEn": "Tokyu Stay Sapporo Odori",
+      "city": "札幌",
+      "area": "中央區南2條西5（大通站／狸小路之間）",
+      "type": "公寓式酒店",
+      "highlight": "全房間洗脫烘＋簡易廚房，行兩步到狸小路",
+      "rating": 4.5,
+      "reviews": 1324,
+      "ratingCheckedAt": "2026-12-17",
+      "priceBand": "以訂房平台即時報價為準（OPEN桑 2026-11-27 查證；Google 評分 2026-11-15 抄錄 4.5／1,324）",
+      "address": "北海道札幌市中央区南2条西5丁目26-2",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%80%A5%E3%82%B9%E3%83%86%E3%82%A4%E6%9C%AD%E5%B9%8C%E5%A4%A7%E9%80%9A%20%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E8%A5%BF5%E4%B8%81%E7%9B%AE26-2",
+      "blurb": "東急 STAY 嘅公寓式房間，每間都有洗脫烘洗衣機、微波爐同簡易廚房，長住或者帶細路要常常洗衣熱嘢食就最啱。位置喺大通站同狸小路中間，出門兩步就係商店街；大堂有免費咖啡同埋夜晚有免費雪糕。",
+      "valuePoints": [
+        "Google 評分 4.5／約 1,324 則評論（Google 商家頁 1,325、Wanderlog From Google 1,322、OPEN桑 1,324 三源同分）。",
+        "所有客房均設洗脫烘洗衣機、微波爐、簡易廚房同加濕空氣清新機，適合長住或親子。",
+        "步行約 3–4 分鐘到地鐵大通站或市電西 4 丁目站，行 2 分鐘到狸小路商店街。",
+        "大堂有免費咖啡；部分晚上提供免費軟雪糕，住客評價常提到。",
+        "全館禁煙、提供免費 Wi-Fi 同門卡鎖；官網 2026-11-27 查證，以訂房平台即時報價為準。"
+      ],
+      "tips": [
+        "洗加烘一個行程約 3 個幾鐘，唔好等到退房當日先洗。",
+        "標準雙人房空間偏緊，兩個大行李箱較難完全攤開，可以揀 26㎡ 以上房型。",
+        "部分房間浴室有排水味、冷氣聲稍大，淺眠可自備耳塞。",
+        "機械停車場 24 台、每晚 2,000 日圓（2025-07-01 起），不能預約，車高限 2.05m。"
+      ],
+      "sourceLabel": "Google 商家頁（4.5／1,325）＋Wanderlog（From Google 4.5／1,322）＋北海道OPEN桑（Google 4.5／1,324，2026-11-15 抄錄）",
+      "sourceUrl": "https://wanderlog.com/zh/place/details/1304884",
+      "addedAt": "2026-12-17"
     }
   ]
 }
