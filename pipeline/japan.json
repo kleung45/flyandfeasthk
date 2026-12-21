@@ -1,10 +1,9 @@
 {
   "meta": {
     "note": "日本美食專欄資料庫。每筆須有可查證的 Google Maps 評分來源（第三方公開網站引用 Google 資料並附出處）、地址與城市。評分會浮動，ratingCheckedAt 記錄核對日期；出發前請以 Google Map 即時顯示為準。與 store.json（優惠）分開管理，由 build_pages.py 讀取產生 /japan/ 專欄。",
-    "updated": "2026-12-17",
+    "updated": "2026-12-21",
     "minRating": 4.2,
     "rotation": [
-      "金澤",
       "福岡",
       "松山",
       "高知",
@@ -18,9 +17,10 @@
       "廣島",
       "東京",
       "大阪",
-      "神戶"
+      "神戶",
+      "金澤"
     ],
-    "rotationNote": "2026-12-17：福岡新增 2 間（藥院燒肉 NIKUICHI 4.5／1,676、博多ごまさば屋 4.4／1,645），福岡 6→8、九州 6→8。NIKUICHI 用 Restaurant Guru（Google 4.5／1,676）＋Wanderlog（From Google 4.5／1,917）＋bobbytravel（4.5／1,695）三源同分；ごまさば屋用 LavieTaste（Google 4.4／1,645）＋zenDine（Google 4.4）＋komijian（GOOGLE 4.44）三源同分。本輪按上輪建議做九州加深（神戶已證死路）；博多弁天堂因 Restaurant Guru 兩個快照 4.6／4.7 矛盾，按鐵律跳過。現時美食各地區收錄：關東 13／關西 13／中部 9／九州 8／北海道 7／東北 6／中國 8／四國 5／沖繩 7（共 76 筆）。四國三市（高松／松山／高知）4.3+ 已多次證實極少，神戶亦證實死路；下輪首選東北仙台（6）或北海道札幌（7）加深。"
+    "rotationNote": "2026-12-21：金澤新增 2 間（香りん寿司 4.7／1,540、本店加賀彌助 4.5／294），金澤 4→6、中部 9→11。光輪壽司用 Wanderlog（From Google 4.7／1,540）＋Restaurant Guru（Google 4.7／1,424）＋Wander Atlas（Google Places 4.7）＋Wanderlog 清單（4.7／1,521）四源同分，評論數快照各異可接受；加賀彌助用 SAVOR JAPAN（4.5／294）＋zenDine（Google 4.5）兩源同分。「小松弥助」係另一間店（本町2-17-21），沒混淆。跳過：Kanazawa Curry Laboratory（Wanderlog 4.5／1,063 但 Tabelog 同類實體 3.26、住址不清、實體混淆）；Fuwari（Wanderlog 清單 4.4／Restaurant Guru 4.4 但 zenDine 4.5，三源有矛盾）；Coil（查無明確第二個 Google 評分源）；Maimon Sushi（Google 4.0／1,247 未達門檻）；Iki-iki Tei（歷史 4.3 vs 4.1 矛盾）；Tahei Sushi（已結業）。rotation 已把金澤移到末位；九州／四國／東北／北海道仍偏少，下輪優先。"
   },
   "eats": [
     {
@@ -1916,6 +1916,56 @@
       "sourceLabel": "LavieTaste（Google Map 4.4／1,645 則）＋zenDine（Google 4.4）＋komijian 簡旅行（GOOGLE 4.44）",
       "sourceUrl": "https://lavietaste.ai/zh/seafood-fukuoka-lunch",
       "addedAt": "2026-12-17"
+    },
+    {
+      "id": "jp-kanazawa-kourin-sushi",
+      "name": "香りん寿司（光輪壽司）",
+      "nameEn": "Kourin Sushi",
+      "city": "金澤",
+      "area": "馬場町（近江町市場北側、金澤城公園之間）",
+      "cuisine": "迴轉壽司／江戶前壽司",
+      "signature": "大廚精選十貫握壽司、鰻魚握壽司、時令刺身",
+      "rating": 4.7,
+      "reviews": 1540,
+      "ratingCheckedAt": "2026-12-21",
+      "priceRange": "十貫握壽司約 ¥1,320、人均約 ¥2,000–3,000（Wanderlog／Restaurant Guru 評論；以店家為準）",
+      "address": "石川県金沢市馬場町79",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A6%99%E3%82%8A%E3%82%93%E5%AF%BF%E5%8F%B8%20%E9%87%91%E6%B2%A2%E5%B8%82",
+      "blurb": "金澤 CP 值極高的老字號壽司店，開業逾 70 年，魚貨每日由近江町市場直送。最大的賣點係 ¥1,320 就有十貫大廚精選，用料同味道遠超一般迴轉壽司；地方細、貼滿世界各地客人的留言便條，店員英文流利，對遊客非常友善。",
+      "tips": [
+        "極受歡迎，強烈建議提前預約；每一輪用餐約 90 分鐘。",
+        "設英文菜單，近江町市場步行數分鐘，行完市場可以直接過來。",
+        "週三、週日休息；避開 12:00 與 18:00 正餐時段會快好多。",
+        "素食者可以點蔬菜卷；想食高品质可加點鰻魚握壽司與時令刺身。"
+      ],
+      "sourceLabel": "Wanderlog place 頁（From Google 4.7／1,540）＋Restaurant Guru（Google 4.7／1,424 票）＋Wander Atlas（Google Places 4.7／約1,460）＋Wanderlog 清單（4.7／1,521）",
+      "sourceUrl": "https://wanderlog.com/place/details/1137145/kourin-sushi",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "jp-kanazawa-kaga-yasuke",
+      "name": "本店加賀彌助（加賀弥助）",
+      "nameEn": "Kaga Yasuke Honten",
+      "city": "金澤",
+      "area": "本町（JR 金澤站東口步行 2–3 分鐘）",
+      "cuisine": "江戶前壽司／日本料理",
+      "signature": "本日精選握壽司、甜蝦玉子燒壽司、汁醃鮭魚子",
+      "rating": 4.5,
+      "reviews": 294,
+      "ratingCheckedAt": "2026-12-21",
+      "priceRange": "omakase 可按預算調整（SAVOR JAPAN／zenDine；以店家即時報價為準）",
+      "address": "石川県金沢市本町2丁目19-15",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8A%A0%E8%B3%80%E5%BC%A5%E5%8A%A9%20%E9%87%91%E6%B2%A2%E5%B8%82",
+      "blurb": "1950 年創業嘅金澤老鋪壽司，店主西川正次由 21 歲做到而家，係縣外客都專程再來的一間。用北陸時令海鮮，最大特色係可以預先講預算，師傅按你的 budgets 配搭菜單；甜蝦玉子燒壽司同汁醃鮭魚子係招牌，用九谷燒器皿上菜，吧台只得十個座位。",
+      "tips": [
+        "必須預約，穩定客滿；可先同店家講預算，請其按價位配搭。",
+        "吧台約 10 席，週一休息；從金澤站東口（兼六園口）步行 2–3 分鐘。",
+        "可要求英文菜單；店員樂意向遊客解釋每道菜。",
+        "注意與「小松弥助」（本町2-17-21）係兩間不同店，唔好搞亂。"
+      ],
+      "sourceLabel": "SAVOR JAPAN（4.5／294 則）＋zenDine（Google 平均評分 4.5）＋SAVOR JAPAN 中文版（4.5／314 則快照）",
+      "sourceUrl": "https://tw.savorjapan.com/0006053729",
+      "addedAt": "2026-12-21"
     }
   ]
 }

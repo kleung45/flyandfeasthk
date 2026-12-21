@@ -1,10 +1,9 @@
 {
   "meta": {
     "note": "日本高性價比酒店推介資料庫。收錄鐵律：(1) 每間必須有可引用的來源網頁明確寫出 Google 評分（最好連評論數）；兩個來源評分矛盾即跳過；查不到評分不收錄，絕不自行評分或估算。(2) 地址須為門牌級。(3) 價位只寫來源有講的數字並標明查價日期；酒店房價浮動，頁面一律註明以訂房平台即時報價為準。(4)「性價比」以可量化硬指標判斷（Google 評分／距車站步行時間／評論數規模／房型與設施亮點），非編輯主觀評選。評分會浮動，ratingCheckedAt 記錄核對日期，出發前請以 Google Map 即時顯示為準。與 store.json（優惠）、japan.json（美食）分開管理，由 build_pages.py 讀取產生 /japan/hotels/ 專欄。",
-    "updated": "2026-12-17",
+    "updated": "2026-12-21",
     "minRating": 4.3,
     "rotation": [
-      "橫濱",
       "神戶",
       "大阪",
       "京都",
@@ -17,10 +16,11 @@
       "名古屋",
       "福岡",
       "仙台",
-      "高松"
+      "高松",
+      "橫濱"
     ],
     "pricePolicy": "價格一律標示「參考價＋查價日期」，並註明以訂房平台即時報價為準；未見可靠公開參考價者，不列數字，只寫「以訂房平台即時報價為準」。",
-    "rotationNote": "2026-12-17：札幌新增 2 間（札幌京急EX酒店 4.5、東急STAY札幌大通 4.5／1,324），札幌 5→7、北海道 5→7。京急EX 用 Open桑（Google 4.5）＋joshuaworldtravel（Google 4.5）兩源同分；東急STAY大通用 Google 商家頁（4.5／1,325）＋Wanderlog（From Google 4.5／1,322）＋Open桑（4.5／1,324）三源同分。京急EX 房價只寫 joshuaworldtravel 2025-09 参考價 NT$3,700；東急STAY 查無可靠公開参考價 → priceBand 寫「以訂房平台即時報價為準」，不填數字。現時酒店各地區收錄：關東 6／關西 8／中部 7／九州 6／北海道 7／東北 6／中國 5／四國 6／沖繩 5（共 56 間）。下輪首選最低覆蓋嘅中國廣島（5）同沖繩（5）。"
+    "rotationNote": "2026-12-21：橫濱新增 2 間（Citadines Harbour Front 4.6／811、JR-East Hotel Mets Premier 櫻木町 4.5／931），橫濱 3→5、關東 6→8。Citadines 用 Wanderlog（From Google 4.6／811）＋Google 旅遊實體頁（4.6／816）＋OPEN桑（4.6）三源同分；Mets Premier 用 Google 旅遊實體頁（4.5／931）＋Google Maps 卡（4.5／930）＋OPEN桑（4.5）三源同分。兩間 priceBand 都只寫 OPEN桑 2026-12 查證參考價＋「以訂房平台即時報價為準」，不寫死價格。跳過：Hotel Comento 關內（OPEN桑 4.5 vs Wanderlog From Google 4.6，兩源矛盾）；Hotel New Grand（Google 4.5／5,181 但屬高價老牌 5 星，偏離性價比主題）；APA 灣塔／Fresa 東口／Hilton 橫濱／Grand InterContinental（Google 4.1–4.2 未達門檻）；THE GATE HOTEL 橫濱（4.4，未達 4.5 優先門檻）。rotation 已把橫濱移到末位；中國廣島（5）與沖繩（5）仍屬最少，下輪優先。"
   },
   "hotels": [
     {
@@ -1824,6 +1824,67 @@
       "sourceLabel": "Google 商家頁（4.5／1,325）＋Wanderlog（From Google 4.5／1,322）＋北海道OPEN桑（Google 4.5／1,324，2026-11-15 抄錄）",
       "sourceUrl": "https://wanderlog.com/zh/place/details/1304884",
       "addedAt": "2026-12-17"
+    },
+    {
+      "id": "jp-yokohama-citadines-harbour-front",
+      "name": "馨樂庭橫濱港灣公寓酒店（Citadines Harbour Front Yokohama）",
+      "nameEn": "Citadines Harbour Front Yokohama",
+      "city": "橫濱",
+      "area": "中區日本大通（港未來線日本大通站 4 號出口直結）",
+      "type": "服務式公寓",
+      "highlight": "約半數客房附廚房＋洗脫烘，日本大通站出口直結",
+      "rating": 4.6,
+      "reviews": 811,
+      "ratingCheckedAt": "2026-12-21",
+      "priceBand": "以訂房平台即時報價為準（OPEN桑 2026-12 查證平日約 NT$3,500／2 位大人，僅供參考）",
+      "address": "神奈川県横浜市中区日本大通5-2",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%82%BF%E3%83%87%E3%82%A3%E3%83%BC%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E6%A8%AA%E6%B5%9C%20%E6%A8%AA%E6%B5%9C%E5%B8%82",
+      "blurb": "2023 年開業的服務式公寓，242 間房當中約一半設廚房同洗脫烘洗衣機，長住或親子尤其方便。日本大通站 4 號出口直通，雨天不用出站；行去中華街、山下公園、港未來都好近。住客酒廊有免費咖啡茶，亦有健身房同洗衣房。",
+      "valuePoints": [
+        "Google 評分 4.6／約 811–816 則評論（Wanderlog From Google 811、Google 旅遊實體頁 816、OPEN桑 4.6 三源同分）。",
+        "港未來線日本大通站 4 號出口直通（OPEN桑／Wanderlog 實測），步行 0–2 分鐘，雨天免出站。",
+        "242 間客房約一半配備廚房與洗衣烘乾機（Wanderlog／OPEN桑），適合長住自助。",
+        "住客酒廊提供免費咖啡、茶與微波爐，另設健身房（Wanderlog 住客評論）。"
+      ],
+      "tips": [
+        "廚房／洗脫烘並非全部房型都有，訂房時睇清楚房型描述。",
+        "部分住客反映夜間有電單車聲，淺眠者可以要求高樓層房。",
+        "近郵輪碼頭與中華街，適合以橫濱作兩日一夜基地。"
+      ],
+      "sourceLabel": "Wanderlog place 頁（From Google 4.6／811）＋Google 旅遊實體頁（4.6／816 reviews）＋北海道OPEN桑（Google 4.6／5，2026-12 查證）",
+      "sourceUrl": "https://wanderlog.com/place/details/6812879/citadines-harbour-front-yokohama",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "jp-yokohama-mets-premier-sakuragicho",
+      "name": "JR 東日本酒店 Mets Premier 橫濱櫻木町（JR-EAST HOTEL METS PREMIER YOKOHAMA SAKURAGICHO）",
+      "nameEn": "JR-East Hotel Mets Premier Yokohama Sakuragicho",
+      "city": "橫濱",
+      "area": "中區櫻木町（JR 櫻木町站新南口步行 1 分鐘／直結）",
+      "type": "商務酒店",
+      "highlight": "櫻木町站直結 1 分鐘，全房 Dyson 備品＋浴廁分離",
+      "rating": 4.5,
+      "reviews": 931,
+      "ratingCheckedAt": "2026-12-21",
+      "priceBand": "以訂房平台即時報價為準（OPEN桑 2026-12 查證平日約 NT$2,940／2 位大人，僅供參考）",
+      "address": "神奈川県横浜市中区桜木町1丁目1-93",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=JR%E6%9D%B1%E6%97%A5%E6%9C%AC%E3%83%9B%E3%83%86%E3%83%AB%E3%83%A1%E3%83%83%E3%83%84%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E6%A8%AA%E6%B5%9C%E6%A1%9C%E6%9C%A8%E7%94%BA%20%E6%A8%AA%E6%B5%9C%E5%B8%82",
+      "blurb": "JR 櫻木町站新南口出嚟 1 分鐘直達，落雨都唔使淋。1 樓有成城石井、2 樓有 Starbucks，大堂仲展示一部 110 形蒸汽機車（紀念鐵道發祥地）。備品可以喺櫃台自選，房內有 Dyson 空氣清新機同風筒，浴廁分離；早餐券仲可以當午餐／晚餐用，係呢個價位好少見嘅彈性。",
+      "valuePoints": [
+        "Google 評分 4.5／約 930–952 則評論（Google 旅遊實體頁 931、Google Maps 卡 930、OPEN桑 4.5 三源同分）。",
+        "JR 櫻木町站新南口步行 1 分鐘／直結（OPEN桑／Google 旅遊頁／官方 hotelmets.jp）。",
+        "房內配 Dyson 空氣清新機與風筒、浴廁分離（Wanderlog Google 住客評論）。",
+        "櫃台提供多款備品自選（入浴劑、茶、剃刀、綿棒等）（Wanderlog 住客評論）。",
+        "早餐券可用作午餐或晚餐（Wanderlog 住客評論）。"
+      ],
+      "tips": [
+        "近鐵路，對噪音敏感可要求高樓層／港景房或自備耳塞。",
+        "房間偏細但新淨，行李多可選雙床房；JRHM 會員可中午 12 時退房。",
+        "合作停車場 24 小時約 1,000 日圓、車高限 2.1m，不能預約。"
+      ],
+      "sourceLabel": "Google 旅遊實體頁（4.5／931 reviews）＋Google Maps 商家卡（4.5／930）＋北海道OPEN桑（Google 4.5，2026-12 查證）＋Wanderlog（Google 住客評論）",
+      "sourceUrl": "https://wanderlog.com/place/details/4800967/jr-east-hotel-mets-premier-yokohama-sakuragicho",
+      "addedAt": "2026-12-21"
     }
   ]
 }
