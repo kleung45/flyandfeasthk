@@ -1,10 +1,9 @@
 {
   "meta": {
     "note": "日本美食專欄資料庫。每筆須有可查證的 Google Maps 評分來源（第三方公開網站引用 Google 資料並附出處）、地址與城市。評分會浮動，ratingCheckedAt 記錄核對日期；出發前請以 Google Map 即時顯示為準。與 store.json（優惠）分開管理，由 build_pages.py 讀取產生 /japan/ 專欄。",
-    "updated": "2026-12-21",
+    "updated": "2026-12-24",
     "minRating": 4.2,
     "rotation": [
-      "福岡",
       "松山",
       "高知",
       "高松",
@@ -18,9 +17,10 @@
       "東京",
       "大阪",
       "神戶",
-      "金澤"
+      "金澤",
+      "福岡"
     ],
-    "rotationNote": "2026-12-21：金澤新增 2 間（香りん寿司 4.7／1,540、本店加賀彌助 4.5／294），金澤 4→6、中部 9→11。光輪壽司用 Wanderlog（From Google 4.7／1,540）＋Restaurant Guru（Google 4.7／1,424）＋Wander Atlas（Google Places 4.7）＋Wanderlog 清單（4.7／1,521）四源同分，評論數快照各異可接受；加賀彌助用 SAVOR JAPAN（4.5／294）＋zenDine（Google 4.5）兩源同分。「小松弥助」係另一間店（本町2-17-21），沒混淆。跳過：Kanazawa Curry Laboratory（Wanderlog 4.5／1,063 但 Tabelog 同類實體 3.26、住址不清、實體混淆）；Fuwari（Wanderlog 清單 4.4／Restaurant Guru 4.4 但 zenDine 4.5，三源有矛盾）；Coil（查無明確第二個 Google 評分源）；Maimon Sushi（Google 4.0／1,247 未達門檻）；Iki-iki Tei（歷史 4.3 vs 4.1 矛盾）；Tahei Sushi（已結業）。rotation 已把金澤移到末位；九州／四國／東北／北海道仍偏少，下輪優先。"
+    "rotationNote": "2026-12-24：福岡新增 2 間（もつ鍋 田しゅう 福岡大名本店 4.7／2,486、博多味処 水炊き いろは 本店 4.3／1,108），福岡 8→10、九州 8→10。田しゅう用 Google Maps 商家卡（4.7／2,486）＋Restaurant Guru（Google 4.7／2,223）＋Wanderlog（From Google 4.7／2,414）三源同分；いろは用 Google Maps 商家卡（4.3／1,108）＋Restaurant Guru（Google 4.3／1,065）＋FooTinder（4.3／1,076）三源同分。跳過：牛もつ鍋 おおいし 住吉店（Wanderlog From Google 4.4 vs mimitable 4.7，矛盾）；Denkosekka（只有 Restaurant Guru 單一 Google 4.3 源）；Sushi Murasaki（4.5／281 評論數偏細）；もつなべ虎福堂（單一源）。rotation 已把福岡移到末位；松山／高知／高松（四國）與京都仍屬最少，下輪可試京都或四國（四國多市已多次證 4.3+ 極少）。"
   },
   "eats": [
     {
@@ -1966,6 +1966,56 @@
       "sourceLabel": "SAVOR JAPAN（4.5／294 則）＋zenDine（Google 平均評分 4.5）＋SAVOR JAPAN 中文版（4.5／314 則快照）",
       "sourceUrl": "https://tw.savorjapan.com/0006053729",
       "addedAt": "2026-12-21"
+    },
+    {
+      "id": "jp-fukuoka-tashu-daimyo",
+      "name": "もつ鍋 田しゅう 福岡大名本店",
+      "nameEn": "Motsunabe Tashu Fukuoka Daimyo Honten",
+      "city": "福岡",
+      "area": "中央區大名（天神商圈、大名 1 丁目，天神站步行圈）",
+      "cuisine": "牛腸鍋（もつ鍋）",
+      "signature": "味噌もつ鍋、醬油もつ鍋、芝士燴飯收尾",
+      "rating": 4.7,
+      "reviews": 2486,
+      "ratingCheckedAt": "2026-12-24",
+      "priceRange": "¥3,000–4,000（Restaurant Guru 人均參考；實際以店家為準）",
+      "address": "福岡県福岡市中央区大名1-3-6 フラップスビル 1F",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%82%E3%81%A4%E9%8D%8B%20%E7%94%B0%E3%81%97%E3%82%85%E3%81%86%20%E7%A6%8F%E5%B2%A1%E5%A4%A7%E5%90%8D%E6%9C%AC%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E5%90%8D1-3-6",
+      "blurb": "福岡大名一帶的人氣牛腸鍋專門店，味噌與醬油兩大湯底，牛腸與韭菜、高麗菜、豆腐、牛蒡一鍋煮，最後可加麵或煮芝士燴飯。Google 4.7 分、近 2,500 則評論，是名單中分數最高的一間；周末及公眾假期更加開午市，平日只做晚市，訂位較穩陣。",
+      "tips": [
+        "周末及日本國定假日加開午市 11:00–16:00；平日只做晚市（約 17:00 起）。",
+        "湯底越煮越濃越鹹，食到一半可以收細火，臨尾再加麵或燴飯。",
+        "當地人都會預約，周五六晚建議提早訂位。",
+        "套餐含蔬菜與收尾麵／飯，唔使另外再加點。"
+      ],
+      "sourceLabel": "Google Maps 商家卡（4.7／2,486）＋Restaurant Guru（Google 4.7／2,223 votes）＋Wanderlog（From Google 4.7／2,414）",
+      "sourceUrl": "https://restaurantguru.com/Motsunabe-Tashu-Fukuoka",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "jp-fukuoka-iroha-honten",
+      "name": "博多味処 水炊き いろは 本店",
+      "nameEn": "Hakata Ajidokoro Mizutaki Iroha Honten",
+      "city": "福岡",
+      "area": "博多區上川端町（中洲川端站 7 號出口步行約 3 分鐘）",
+      "cuisine": "水炊き（博多雞肉鍋）・壽喜燒",
+      "signature": "地雞水炊き套餐、佐賀牛壽喜燒、雜炊／麵收尾",
+      "rating": 4.3,
+      "reviews": 1108,
+      "ratingCheckedAt": "2026-12-24",
+      "priceRange": "水炊き套餐約 ¥5,500 起（monster-gourmet 2023/12 所列含稅價；實際以店家及官網為準）",
+      "address": "福岡県福岡市博多区上川端町14-27 いろはビル",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E5%91%B3%E5%87%A6%20%E6%B0%B4%E7%82%8A%E3%81%8D%20%E3%81%84%E3%82%8D%E3%81%AF%20%E6%9C%AC%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%8A%E5%B7%9D%E7%AB%AF%E7%94%BA14-27",
+      "blurb": "1953 年創業的博多水炊き老字號，距中洲川端站 7 號出口約 3 分鐘。湯底用九州地雞熬到乳白濃稠，配雞肉丸、雞件、蔬菜與豆腐，只賣套餐；亦可選佐賀牛壽喜燒或涮涮鍋。Google 4.3 分、逾 1,100 則評論，名氣大，基本上要預約。",
+      "tips": [
+        "只做套餐（水炊き／壽喜燒／涮涮鍋），按人頭計，建議先電話或網上預約。",
+        "中洲川端站 7 號出口步行約 3 分鐘；大阪梅田、宗右衛門町等地嘅「いろは」屬分店，唔好搞亂。",
+        "湯底偏濃稠、似雞白湯，食到尾可選雜炊或麵。",
+        "價位屬中上，2023/12 所見水炊き套餐約 ¥5,500（含稅），以店內為準。"
+      ],
+      "sourceLabel": "Google Maps 商家卡（4.3／1,108）＋Restaurant Guru（Google 4.3／1,065 votes）＋FooTinder（Google 4.3／1,076）",
+      "sourceUrl": "https://it.restaurantguru.com/Iroha-Fukuoka-2",
+      "addedAt": "2026-12-24"
     }
   ]
 }

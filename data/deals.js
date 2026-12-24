@@ -4,7 +4,7 @@ window.DEAL_DATA = {
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-12-23T10:35:35+08:00",
+    "updated": "2026-12-24T11:19:50+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -13,160 +13,15 @@ window.DEAL_DATA = {
     "adsenseClientId": "ca-pub-1777376842974340",
     "stats": {
       "total": 208,
-      "active": 27,
-      "ending": 7,
-      "expired": 181,
+      "active": 23,
+      "ending": 6,
+      "expired": 185,
       "flight": 22,
       "dining": 186,
       "hotel": 0
     }
   },
   "deals": [
-    {
-      "id": "flight-hkexpress-vietnam-flashsale-20261221",
-      "category": "flight",
-      "title": "HK Express 越南限時快閃：單程 HK$68 起，來回連稅 HK$959 起（峴港），12/23 23:45 截",
-      "subtitle": "官方 promo 頁在線 · 訂票至 12/23 23:45 · 出發 2027/1/7–6/30",
-      "route": "香港出發 · 峴港／河內／富國島／芽莊",
-      "priceLabel": "來回連稅：峴港 HK$959 起、河內 HK$1,000 起、富國島 HK$1,051 起；單程 HK$68 起",
-      "priceValue": 959,
-      "originalLabel": "單程 HK$68 起（只包一件隨身物品）；「隨心飛」包 20kg 寄艙行李＋1 件隨身物品，每程貴 HK$100，單程 HK$168 起",
-      "endsAt": "2026-12-23T23:45:00+08:00",
-      "period": "訂票日期即日至 2026-12-23 23:45；旅行日期 2027-01-07 至 2027-06-30。以上連稅價只包一件隨身物品，若要手提行李每程另加 HK$30；「隨心飛」包 20kg 寄艙行李＋1 件隨身物品，每程另加 HK$100。所有票價、稅項及附加費以 HK Express 官方即時報價為準。",
-      "summary": "HK Express 於 12 月 21 日推出越南航線限時快閃，香港飛峴港、富國島、河內、芽莊單程 HK$68 起，來回連稅峴港 HK$959 起、河內 HK$1,000 起、富國島 HK$1,051 起，全部低於 HK$1,600 門檻。訂票期至 12 月 23 日晚上 11 時 45 分，出發期橫跨 2027 年 1 月 7 日至 6 月 30 日。留意基本票價只包一件隨身物品，需手提行李每程另加 HK$30，想包 20kg 寄艙行李選「隨心飛」每程另加 HK$100，單程 HK$168 起。官方 promo 頁仍線上，一切以 HK Express 官網即時報價為準。",
-      "highlights": [
-        "12/21 推出，訂票至 12/23 23:45，出發 2027/1/7–6/30",
-        "來回連稅：峴港 HK$959、河內 HK$1,000、富國島 HK$1,051 起，全部達標",
-        "單程 HK$68 起；只包一件隨身物品，手提行李每程加 HK$30",
-        "「隨心飛」包 20kg 寄艙行李＋隨身物品，每程加 HK$100，單程 HK$168 起",
-        "官方 promo 頁 vn_flashsale_20261221 仍在線，價格以官網即時報價為準"
-      ],
-      "url": "https://www.hkexpress.com/zh-hk/offers/promotions/vn_flashsale_20261221",
-      "sourceLabel": "HK Express 官方 promo 頁（vn_flashsale_20261221）＋MeetHK 12/21 報導",
-      "sourceUrl": "https://www.meethk.com/166789/",
-      "tags": [
-        "機票快閃",
-        "越南",
-        "峴港",
-        "河內",
-        "富國島",
-        "HK Express",
-        "12/23截"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-whotel-kitchen-bogo-20261211",
-      "category": "dining",
-      "title": "W 酒店 KITCHEN 節日自助餐買一送一：午餐人均 HK$335 起",
-      "subtitle": "KKday 12/10 開賣至 12/23 · 用餐 12/11–2027/1/31 · PayMe 碼再減 HK$80",
-      "venue": "尖沙咀柯士甸道西 1 號香港 W 酒店 6 樓 KITCHEN",
-      "priceLabel": "【買一送一】自助午餐 2 位 HK$670 起（人均 HK$335）；自助晚餐連無限暢飲 2 位 HK$1,042 起（人均 HK$521）。以 PayMe 付款並輸入碼 KK11PMWHB 再減 HK$80：午餐 2 位 HK$590 起（人均 HK$295）、晚餐 2 位 HK$962 起（人均 HK$481）",
-      "priceValue": 335,
-      "originalLabel": "原價（已包加一）：午餐星期一至五 HK$614／位、星期六及公眾假期 HK$757／位、星期日 HK$878／位；買一送一折合約 55 折",
-      "discountPct": 45,
-      "endsAt": "2026-12-23T23:59:00+08:00",
-      "period": "KKday 預訂期：2026-12-10 12:00 至 12-23；用餐期 2026-12-11 至 2027-01-31；每次須購買 2 位；PayMe 優惠碼 KK11PMWHB 名額有限",
-      "summary": "香港 W 酒店 KITCHEN 推出節日自助餐買一送一，12 月 10 日中午在 KKday 開賣、預訂至 12 月 23 日，用餐期由 12 月 11 日至 2027 年 1 月 31 日。自助午餐 2 位 HK$670 起、人均 HK$335（原價一至五 HK$614／位，約 55 折）；自助晚餐連無限暢飲 2 位 HK$1,042 起、人均 HK$521。以 PayMe 付款並輸入優惠碼 KK11PMWHB 可再減 HK$80，午餐人均低至 HK$295、晚餐 HK$481。12 月 1 日至 1 月 3 日主題為「a perfect SYMPHONY」，晚餐供應法式芝士焗新鮮龍蝦、麵包蟹、雪蟹腳及香烤火雞，星期五至日及假期前夕更有新鮮生蠔任食。",
-      "highlights": [
-        "買一送一：午餐 2 位 HK$670 起（人均 HK$335）、晚餐 2 位 HK$1,042 起（人均 HK$521）",
-        "PayMe 付款輸入碼 KK11PMWHB 再減 HK$80，午餐人均低至 HK$295",
-        "原價午餐 HK$614／位起（已包加一），折合约 55 折",
-        "用餐期 12/11–2027/1/31，涵蓋聖誕及新年",
-        "「a perfect SYMPHONY」主題：法式龍蝦、麵包蟹、雪蟹腳、香烤火雞，週末加開生蠔",
-        "每次須購買 2 位，名額有限"
-      ],
-      "url": "https://www.kkday.com/zh-hk/product/131045",
-      "sourceLabel": "Big Fun Trip 自助餐總表（W 酒店 12/10 開賣）· myTV SUPER 原價對照",
-      "sourceUrl": "https://www.bigfuntrip.com/buffet/",
-      "tags": [
-        "自助餐",
-        "買一送一",
-        "W酒店",
-        "九龍站",
-        "節日"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-sheratoncafe-tst-xmas-bogo-20261213",
-      "category": "dining",
-      "title": "尖沙咀喜來登酒店 The Café 聖誕新年買一送一：自助午餐人均 HK$341 起、晚餐人均 HK$479 起",
-      "subtitle": "Klook 12/17 晚上 9 時開賣 · 預訂至 12/23 · 節慶自助餐至 2027/1/1",
-      "venue": "九龍尖沙咀彌敦道 20 號香港喜來登酒店 2 樓咖啡廳 The Café",
-      "priceLabel": "【買一送一】自助午餐星期一至五 2 位 HK$682（人均 HK$341）、星期六日及公眾假期 2 位 HK$706（人均 HK$353）；【買一送一】自助晚餐星期一至四 2 位 HK$958 起（人均 HK$479 起）、星期五至日及公眾假期 2 位 HK$1,306（人均 HK$653）",
-      "priceValue": 341,
-      "originalLabel": "買一送一＝約 5 折（午餐 2 位 HK$682 人均 HK$341）；HKBuffetHunter 即用價顯示午餐 HK$320 起（原價 HK$515，約 62 折）；正價以酒店／Klook 頁面即時公佈為準",
-      "discountPct": 50,
-      "endsAt": "2026-12-23T23:59:00+08:00",
-      "period": "Klook 預訂期：2026-12-17 晚上 21:00 至 12-23（12/17 開賣的聖誕新年新一輪）；用餐期：2026-12-18 至 2027-01-31；價錢已包服務費；即日至 2027/1/1 為節慶自助餐，1/2 起轉「港韻尋鮮．地道海珍饗宴」",
-      "summary": "尖沙咀喜來登酒店咖啡廳 The Café 12 月 17 日晚上 9 時於 Klook 開賣聖誕新年新一輪買一送一快閃，自助午餐星期一至五 2 位 HK$682、人均 HK$341（買一送一約 5 折），星期六日及公眾假期 2 位 HK$706、人均 HK$353；自助晚餐星期一至四 2 位 HK$958 起、人均 HK$479 起，週末及公眾假期 2 位 HK$1,306、人均 HK$653。菜單主打經典聖誕金黃香烤原隻火雞、聖誕脆皮豬手、頂級戰斧扒、花咲蟹、即開時令生蠔及波士頓龍蝦，12/14–31 的節慶午晚餐更可免費無限量暢飲指定紅白酒、汽水及鮮橙汁。用餐期橫跨 2026/12/18 至 2027/1/31，所有價錢以酒店及 Klook 官方即時公佈為準。",
-      "highlights": [
-        "12/17 晚上 21:00 Klook 開賣，預訂至 12/23，用餐期 12/18 至 2027/1/31",
-        "午餐買一送一星期一至五 2 位 HK$682（人均 HK$341，約 5 折）、週末 HK$706（人均 HK$353）",
-        "晚餐買一送一星期一至四 2 位 HK$958 起（人均 HK$479 起）、週末 HK$1,306（人均 HK$653）",
-        "主打聖誕烤火雞、脆皮豬手、戰斧扒、花咲蟹、即開生蠔及波士頓龍蝦",
-        "12/14–31 節慶午晚餐免費暢飲指定紅白酒、汽水及鮮橙汁（以官網條款為準）",
-        "實際價目、座位與條款以喜來登酒店及 Klook 官方頁面即時公佈為準"
-      ],
-      "url": "https://www.klook.com/zh-HK/activity/87227-hotel-buffet-sheraton-hongkong-hotel-towers-thecafe/",
-      "sourceLabel": "Big Fun Trip 自助餐總表（12/17 開賣預告）· HKBuffetHunter 喜來登 The Café 價目 · Klook 產品頁",
-      "sourceUrl": "https://www.bigfuntrip.com/buffet/",
-      "ratingCheckedAt": "2026-12-13",
-      "googleRating": "4.0／5（HKBuffetHunter 摘錄 OpenRice 及 Google 綜合評分，350 則評價）",
-      "tags": [
-        "自助餐",
-        "買一送一",
-        "尖沙咀",
-        "喜來登",
-        "聖誕",
-        "12月快閃"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-fullerton-lighthouse-xmas199-20261217",
-      "category": "dining",
-      "title": "黃竹坑富麗敦星耀廳聖誕自助餐快閃：2027 年 1 月平日 HK$199／位（午原價 HK$537、晚 HK$922，低至約 22 折）；節日買一送一",
-      "subtitle": "KKday 12/17 12:00 開搶 · 預訂至 12/23 · 12/18–2027/1/31 適用，聖誕除夕元旦都有",
-      "venue": "香港仔海洋徑 3 號香港富麗敦海洋公園酒店星耀廳",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A6%99%E6%B8%AF%E5%AF%8C%E9%BA%97%E6%95%A6%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E9%85%92%E5%BA%97%20%E6%98%9F%E8%80%80%E5%BB%B3%20%E9%A6%99%E6%B8%AF%E4%BB%94%E6%B5%B7%E6%B4%8B%E5%BE%913%E8%99%9F",
-      "priceLabel": "【KKday 限定】2027 年 1 月指定平日自助午餐／晚餐 HK$199／位；節日自助午餐買一送一 2 位 HK$586（人均 HK$293）、晚餐買一送一 2 位 HK$1,006（人均 HK$503）；第 2 位 +$28、第 3 位 +$218",
-      "priceValue": 199,
-      "originalLabel": "午餐原價 HK$537／位、晚餐原價 HK$922／位（11/23 已核實）；HK$199／位＝午餐約 37 折、晚餐約 22 折；買一送一晚餐人均 HK$503＝約 55 折",
-      "discountPct": 78,
-      "endsAt": "2026-12-23T23:59:00+08:00",
-      "period": "KKday 預訂期：2026-12-17 12:00 至 12-23 23:59；使用日期：2026-12-18 至 2027-01-31。HK$199／位方案只適用 2027/1/4–28（一至四晚市、1/4–29 一至五午市，公眾假期除外）；買一送一及第 2 位 +$28／第 3 位 +$218 方案適用 12/18–2027/1/31，聖誕、除夕、元旦設特别場次時段。價格已包原價加一服務費；每張訂單送星耀廊蛋糕正價 8 折碼；恒生信用卡簽滿 $1,000 送 $250 KKday Points。酒店每日 08:00–23:00 提供海洋公園港鐵站 B 出口免費穿梭巴士。",
-      "summary": "香港富麗敦海洋公園酒店星耀廳在 KKday 推出 12 月 17 日中午 12:00 開搶的聖誕新年快閃，預訂至 12 月 23 日，使用期橫跨 12/18 至 2027/1/31，聖誕、除夕、元旦均適用。最抵是 2027 年 1 月指定平日的自助午餐及晚餐，限時 HK$199／位，對照已核實原價午餐 HK$537、晚餐 HK$922，相當於約 37 折及 22 折。節日期間則有買一送一（午餐 2 位 HK$586、晚餐 2 位 HK$1,006）、第 2 位 +$28、第 3 位 +$218 等方案。12 月供應原隻慢烤火雞、即燒脆皮乳豬及聖誕木頭蛋糕等節日美食。與 11 月黑五 HK$199 輪次屬不同開售期及使用期的新一輪。",
-      "highlights": [
-        "12/17 12:00 KKday 開搶，預訂至 12/23 23:59，使用至 2027/1/31",
-        "2027 年 1 月指定平日午／晚自助 HK$199／位，原價 $537／$922＝約 37／22 折",
-        "節日買一送一：午餐 2 位 $586（人均 $293）、晚餐 2 位 $1,006（人均 $503）",
-        "另有第 2 位 +$28、第 3 位 +$218 方案；價格已包原價加一服務費",
-        "每張訂單送星耀廊蛋糕 8 折碼；恒生卡簽滿 $1,000 送 $250 KKday Points",
-        "地址：香港仔海洋徑 3 號；海洋公園港鐵站 B 出口有免費穿梭巴士；以 KKday 官方頁面即時公佈為準"
-      ],
-      "url": "https://www.kkday.com/zh-hk/product/136602",
-      "sourceLabel": "U Lifestyle 12/16 新文 · Big Fun Trip 聖誕快閃總表（雙源）",
-      "sourceUrl": "https://hk.ulifestyle.com.hk/activity/detail/20124738",
-      "tags": [
-        "自助餐",
-        "買一送一",
-        "聖誕",
-        "黃竹坑",
-        "HK$199",
-        "富麗敦"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
     {
       "id": "flight-gba-christmas-8off-okinawa-20261215",
       "category": "flight",
@@ -199,7 +54,7 @@ window.DEAL_DATA = {
         "來回連稅"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -234,7 +89,7 @@ window.DEAL_DATA = {
         "12/18開賣"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -270,7 +125,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -305,8 +160,8 @@ window.DEAL_DATA = {
         "12/21開搶"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-harlan-tst-seafood-bogo-20261219",
@@ -340,8 +195,8 @@ window.DEAL_DATA = {
         "尖沙咀"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-lukkwok-lemenu-flash44-20261221",
@@ -376,8 +231,8 @@ window.DEAL_DATA = {
         "12/21開賣"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-cordis-theplace-bogo-20261222",
@@ -413,7 +268,7 @@ window.DEAL_DATA = {
         "12/22開賣"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -451,7 +306,7 @@ window.DEAL_DATA = {
         "12/22開賣"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -486,7 +341,7 @@ window.DEAL_DATA = {
         "12/22開賣"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -522,7 +377,7 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 5,
       "status": "active"
     },
     {
@@ -558,7 +413,7 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 5,
       "status": "active"
     },
     {
@@ -594,7 +449,7 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 5,
       "status": "active"
     },
     {
@@ -628,7 +483,7 @@ window.DEAL_DATA = {
         "酒店"
       ],
       "sample": false,
-      "daysLeft": 7,
+      "daysLeft": 6,
       "status": "active"
     },
     {
@@ -663,7 +518,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 8,
+      "daysLeft": 7,
       "status": "active"
     },
     {
@@ -699,7 +554,7 @@ window.DEAL_DATA = {
         "無限暢飲"
       ],
       "sample": false,
-      "daysLeft": 8,
+      "daysLeft": 7,
       "status": "active"
     },
     {
@@ -735,7 +590,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 8,
+      "daysLeft": 7,
       "status": "active"
     },
     {
@@ -771,7 +626,7 @@ window.DEAL_DATA = {
         "蟹粉"
       ],
       "sample": false,
-      "daysLeft": 8,
+      "daysLeft": 7,
       "status": "active"
     },
     {
@@ -807,7 +662,7 @@ window.DEAL_DATA = {
         "5折"
       ],
       "sample": false,
-      "daysLeft": 9,
+      "daysLeft": 8,
       "status": "active"
     },
     {
@@ -843,7 +698,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 11,
+      "daysLeft": 10,
       "status": "active"
     },
     {
@@ -880,7 +735,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 11,
+      "daysLeft": 10,
       "status": "active"
     },
     {
@@ -916,7 +771,7 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 13,
+      "daysLeft": 12,
       "status": "active"
     },
     {
@@ -952,7 +807,7 @@ window.DEAL_DATA = {
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 39,
+      "daysLeft": 38,
       "status": "active"
     },
     {
@@ -989,7 +844,7 @@ window.DEAL_DATA = {
         "東瀛の味"
       ],
       "sample": false,
-      "daysLeft": 98,
+      "daysLeft": 97,
       "status": "active"
     },
     {
@@ -7365,6 +7220,151 @@ window.DEAL_DATA = {
         "金鐘",
         "九龍灣",
         "四季悅"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "flight-hkexpress-vietnam-flashsale-20261221",
+      "category": "flight",
+      "title": "HK Express 越南限時快閃：單程 HK$68 起，來回連稅 HK$959 起（峴港），12/23 23:45 截",
+      "subtitle": "官方 promo 頁在線 · 訂票至 12/23 23:45 · 出發 2027/1/7–6/30",
+      "route": "香港出發 · 峴港／河內／富國島／芽莊",
+      "priceLabel": "來回連稅：峴港 HK$959 起、河內 HK$1,000 起、富國島 HK$1,051 起；單程 HK$68 起",
+      "priceValue": 959,
+      "originalLabel": "單程 HK$68 起（只包一件隨身物品）；「隨心飛」包 20kg 寄艙行李＋1 件隨身物品，每程貴 HK$100，單程 HK$168 起",
+      "endsAt": "2026-12-23T23:45:00+08:00",
+      "period": "訂票日期即日至 2026-12-23 23:45；旅行日期 2027-01-07 至 2027-06-30。以上連稅價只包一件隨身物品，若要手提行李每程另加 HK$30；「隨心飛」包 20kg 寄艙行李＋1 件隨身物品，每程另加 HK$100。所有票價、稅項及附加費以 HK Express 官方即時報價為準。",
+      "summary": "HK Express 於 12 月 21 日推出越南航線限時快閃，香港飛峴港、富國島、河內、芽莊單程 HK$68 起，來回連稅峴港 HK$959 起、河內 HK$1,000 起、富國島 HK$1,051 起，全部低於 HK$1,600 門檻。訂票期至 12 月 23 日晚上 11 時 45 分，出發期橫跨 2027 年 1 月 7 日至 6 月 30 日。留意基本票價只包一件隨身物品，需手提行李每程另加 HK$30，想包 20kg 寄艙行李選「隨心飛」每程另加 HK$100，單程 HK$168 起。官方 promo 頁仍線上，一切以 HK Express 官網即時報價為準。",
+      "highlights": [
+        "12/21 推出，訂票至 12/23 23:45，出發 2027/1/7–6/30",
+        "來回連稅：峴港 HK$959、河內 HK$1,000、富國島 HK$1,051 起，全部達標",
+        "單程 HK$68 起；只包一件隨身物品，手提行李每程加 HK$30",
+        "「隨心飛」包 20kg 寄艙行李＋隨身物品，每程加 HK$100，單程 HK$168 起",
+        "官方 promo 頁 vn_flashsale_20261221 仍在線，價格以官網即時報價為準"
+      ],
+      "url": "https://www.hkexpress.com/zh-hk/offers/promotions/vn_flashsale_20261221",
+      "sourceLabel": "HK Express 官方 promo 頁（vn_flashsale_20261221）＋MeetHK 12/21 報導",
+      "sourceUrl": "https://www.meethk.com/166789/",
+      "tags": [
+        "機票快閃",
+        "越南",
+        "峴港",
+        "河內",
+        "富國島",
+        "HK Express",
+        "12/23截"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-whotel-kitchen-bogo-20261211",
+      "category": "dining",
+      "title": "W 酒店 KITCHEN 節日自助餐買一送一：午餐人均 HK$335 起",
+      "subtitle": "KKday 12/10 開賣至 12/23 · 用餐 12/11–2027/1/31 · PayMe 碼再減 HK$80",
+      "venue": "尖沙咀柯士甸道西 1 號香港 W 酒店 6 樓 KITCHEN",
+      "priceLabel": "【買一送一】自助午餐 2 位 HK$670 起（人均 HK$335）；自助晚餐連無限暢飲 2 位 HK$1,042 起（人均 HK$521）。以 PayMe 付款並輸入碼 KK11PMWHB 再減 HK$80：午餐 2 位 HK$590 起（人均 HK$295）、晚餐 2 位 HK$962 起（人均 HK$481）",
+      "priceValue": 335,
+      "originalLabel": "原價（已包加一）：午餐星期一至五 HK$614／位、星期六及公眾假期 HK$757／位、星期日 HK$878／位；買一送一折合約 55 折",
+      "discountPct": 45,
+      "endsAt": "2026-12-23T23:59:00+08:00",
+      "period": "KKday 預訂期：2026-12-10 12:00 至 12-23；用餐期 2026-12-11 至 2027-01-31；每次須購買 2 位；PayMe 優惠碼 KK11PMWHB 名額有限",
+      "summary": "香港 W 酒店 KITCHEN 推出節日自助餐買一送一，12 月 10 日中午在 KKday 開賣、預訂至 12 月 23 日，用餐期由 12 月 11 日至 2027 年 1 月 31 日。自助午餐 2 位 HK$670 起、人均 HK$335（原價一至五 HK$614／位，約 55 折）；自助晚餐連無限暢飲 2 位 HK$1,042 起、人均 HK$521。以 PayMe 付款並輸入優惠碼 KK11PMWHB 可再減 HK$80，午餐人均低至 HK$295、晚餐 HK$481。12 月 1 日至 1 月 3 日主題為「a perfect SYMPHONY」，晚餐供應法式芝士焗新鮮龍蝦、麵包蟹、雪蟹腳及香烤火雞，星期五至日及假期前夕更有新鮮生蠔任食。",
+      "highlights": [
+        "買一送一：午餐 2 位 HK$670 起（人均 HK$335）、晚餐 2 位 HK$1,042 起（人均 HK$521）",
+        "PayMe 付款輸入碼 KK11PMWHB 再減 HK$80，午餐人均低至 HK$295",
+        "原價午餐 HK$614／位起（已包加一），折合约 55 折",
+        "用餐期 12/11–2027/1/31，涵蓋聖誕及新年",
+        "「a perfect SYMPHONY」主題：法式龍蝦、麵包蟹、雪蟹腳、香烤火雞，週末加開生蠔",
+        "每次須購買 2 位，名額有限"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/131045",
+      "sourceLabel": "Big Fun Trip 自助餐總表（W 酒店 12/10 開賣）· myTV SUPER 原價對照",
+      "sourceUrl": "https://www.bigfuntrip.com/buffet/",
+      "tags": [
+        "自助餐",
+        "買一送一",
+        "W酒店",
+        "九龍站",
+        "節日"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-sheratoncafe-tst-xmas-bogo-20261213",
+      "category": "dining",
+      "title": "尖沙咀喜來登酒店 The Café 聖誕新年買一送一：自助午餐人均 HK$341 起、晚餐人均 HK$479 起",
+      "subtitle": "Klook 12/17 晚上 9 時開賣 · 預訂至 12/23 · 節慶自助餐至 2027/1/1",
+      "venue": "九龍尖沙咀彌敦道 20 號香港喜來登酒店 2 樓咖啡廳 The Café",
+      "priceLabel": "【買一送一】自助午餐星期一至五 2 位 HK$682（人均 HK$341）、星期六日及公眾假期 2 位 HK$706（人均 HK$353）；【買一送一】自助晚餐星期一至四 2 位 HK$958 起（人均 HK$479 起）、星期五至日及公眾假期 2 位 HK$1,306（人均 HK$653）",
+      "priceValue": 341,
+      "originalLabel": "買一送一＝約 5 折（午餐 2 位 HK$682 人均 HK$341）；HKBuffetHunter 即用價顯示午餐 HK$320 起（原價 HK$515，約 62 折）；正價以酒店／Klook 頁面即時公佈為準",
+      "discountPct": 50,
+      "endsAt": "2026-12-23T23:59:00+08:00",
+      "period": "Klook 預訂期：2026-12-17 晚上 21:00 至 12-23（12/17 開賣的聖誕新年新一輪）；用餐期：2026-12-18 至 2027-01-31；價錢已包服務費；即日至 2027/1/1 為節慶自助餐，1/2 起轉「港韻尋鮮．地道海珍饗宴」",
+      "summary": "尖沙咀喜來登酒店咖啡廳 The Café 12 月 17 日晚上 9 時於 Klook 開賣聖誕新年新一輪買一送一快閃，自助午餐星期一至五 2 位 HK$682、人均 HK$341（買一送一約 5 折），星期六日及公眾假期 2 位 HK$706、人均 HK$353；自助晚餐星期一至四 2 位 HK$958 起、人均 HK$479 起，週末及公眾假期 2 位 HK$1,306、人均 HK$653。菜單主打經典聖誕金黃香烤原隻火雞、聖誕脆皮豬手、頂級戰斧扒、花咲蟹、即開時令生蠔及波士頓龍蝦，12/14–31 的節慶午晚餐更可免費無限量暢飲指定紅白酒、汽水及鮮橙汁。用餐期橫跨 2026/12/18 至 2027/1/31，所有價錢以酒店及 Klook 官方即時公佈為準。",
+      "highlights": [
+        "12/17 晚上 21:00 Klook 開賣，預訂至 12/23，用餐期 12/18 至 2027/1/31",
+        "午餐買一送一星期一至五 2 位 HK$682（人均 HK$341，約 5 折）、週末 HK$706（人均 HK$353）",
+        "晚餐買一送一星期一至四 2 位 HK$958 起（人均 HK$479 起）、週末 HK$1,306（人均 HK$653）",
+        "主打聖誕烤火雞、脆皮豬手、戰斧扒、花咲蟹、即開生蠔及波士頓龍蝦",
+        "12/14–31 節慶午晚餐免費暢飲指定紅白酒、汽水及鮮橙汁（以官網條款為準）",
+        "實際價目、座位與條款以喜來登酒店及 Klook 官方頁面即時公佈為準"
+      ],
+      "url": "https://www.klook.com/zh-HK/activity/87227-hotel-buffet-sheraton-hongkong-hotel-towers-thecafe/",
+      "sourceLabel": "Big Fun Trip 自助餐總表（12/17 開賣預告）· HKBuffetHunter 喜來登 The Café 價目 · Klook 產品頁",
+      "sourceUrl": "https://www.bigfuntrip.com/buffet/",
+      "ratingCheckedAt": "2026-12-13",
+      "googleRating": "4.0／5（HKBuffetHunter 摘錄 OpenRice 及 Google 綜合評分，350 則評價）",
+      "tags": [
+        "自助餐",
+        "買一送一",
+        "尖沙咀",
+        "喜來登",
+        "聖誕",
+        "12月快閃"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-fullerton-lighthouse-xmas199-20261217",
+      "category": "dining",
+      "title": "黃竹坑富麗敦星耀廳聖誕自助餐快閃：2027 年 1 月平日 HK$199／位（午原價 HK$537、晚 HK$922，低至約 22 折）；節日買一送一",
+      "subtitle": "KKday 12/17 12:00 開搶 · 預訂至 12/23 · 12/18–2027/1/31 適用，聖誕除夕元旦都有",
+      "venue": "香港仔海洋徑 3 號香港富麗敦海洋公園酒店星耀廳",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A6%99%E6%B8%AF%E5%AF%8C%E9%BA%97%E6%95%A6%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E9%85%92%E5%BA%97%20%E6%98%9F%E8%80%80%E5%BB%B3%20%E9%A6%99%E6%B8%AF%E4%BB%94%E6%B5%B7%E6%B4%8B%E5%BE%913%E8%99%9F",
+      "priceLabel": "【KKday 限定】2027 年 1 月指定平日自助午餐／晚餐 HK$199／位；節日自助午餐買一送一 2 位 HK$586（人均 HK$293）、晚餐買一送一 2 位 HK$1,006（人均 HK$503）；第 2 位 +$28、第 3 位 +$218",
+      "priceValue": 199,
+      "originalLabel": "午餐原價 HK$537／位、晚餐原價 HK$922／位（11/23 已核實）；HK$199／位＝午餐約 37 折、晚餐約 22 折；買一送一晚餐人均 HK$503＝約 55 折",
+      "discountPct": 78,
+      "endsAt": "2026-12-23T23:59:00+08:00",
+      "period": "KKday 預訂期：2026-12-17 12:00 至 12-23 23:59；使用日期：2026-12-18 至 2027-01-31。HK$199／位方案只適用 2027/1/4–28（一至四晚市、1/4–29 一至五午市，公眾假期除外）；買一送一及第 2 位 +$28／第 3 位 +$218 方案適用 12/18–2027/1/31，聖誕、除夕、元旦設特别場次時段。價格已包原價加一服務費；每張訂單送星耀廊蛋糕正價 8 折碼；恒生信用卡簽滿 $1,000 送 $250 KKday Points。酒店每日 08:00–23:00 提供海洋公園港鐵站 B 出口免費穿梭巴士。",
+      "summary": "香港富麗敦海洋公園酒店星耀廳在 KKday 推出 12 月 17 日中午 12:00 開搶的聖誕新年快閃，預訂至 12 月 23 日，使用期橫跨 12/18 至 2027/1/31，聖誕、除夕、元旦均適用。最抵是 2027 年 1 月指定平日的自助午餐及晚餐，限時 HK$199／位，對照已核實原價午餐 HK$537、晚餐 HK$922，相當於約 37 折及 22 折。節日期間則有買一送一（午餐 2 位 HK$586、晚餐 2 位 HK$1,006）、第 2 位 +$28、第 3 位 +$218 等方案。12 月供應原隻慢烤火雞、即燒脆皮乳豬及聖誕木頭蛋糕等節日美食。與 11 月黑五 HK$199 輪次屬不同開售期及使用期的新一輪。",
+      "highlights": [
+        "12/17 12:00 KKday 開搶，預訂至 12/23 23:59，使用至 2027/1/31",
+        "2027 年 1 月指定平日午／晚自助 HK$199／位，原價 $537／$922＝約 37／22 折",
+        "節日買一送一：午餐 2 位 $586（人均 $293）、晚餐 2 位 $1,006（人均 $503）",
+        "另有第 2 位 +$28、第 3 位 +$218 方案；價格已包原價加一服務費",
+        "每張訂單送星耀廊蛋糕 8 折碼；恒生卡簽滿 $1,000 送 $250 KKday Points",
+        "地址：香港仔海洋徑 3 號；海洋公園港鐵站 B 出口有免費穿梭巴士；以 KKday 官方頁面即時公佈為準"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/136602",
+      "sourceLabel": "U Lifestyle 12/16 新文 · Big Fun Trip 聖誕快閃總表（雙源）",
+      "sourceUrl": "https://hk.ulifestyle.com.hk/activity/detail/20124738",
+      "tags": [
+        "自助餐",
+        "買一送一",
+        "聖誕",
+        "黃竹坑",
+        "HK$199",
+        "富麗敦"
       ],
       "sample": false,
       "daysLeft": 0,

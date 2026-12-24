@@ -1,10 +1,9 @@
 {
   "meta": {
     "note": "日本高性價比酒店推介資料庫。收錄鐵律：(1) 每間必須有可引用的來源網頁明確寫出 Google 評分（最好連評論數）；兩個來源評分矛盾即跳過；查不到評分不收錄，絕不自行評分或估算。(2) 地址須為門牌級。(3) 價位只寫來源有講的數字並標明查價日期；酒店房價浮動，頁面一律註明以訂房平台即時報價為準。(4)「性價比」以可量化硬指標判斷（Google 評分／距車站步行時間／評論數規模／房型與設施亮點），非編輯主觀評選。評分會浮動，ratingCheckedAt 記錄核對日期，出發前請以 Google Map 即時顯示為準。與 store.json（優惠）、japan.json（美食）分開管理，由 build_pages.py 讀取產生 /japan/hotels/ 專欄。",
-    "updated": "2026-12-21",
+    "updated": "2026-12-24",
     "minRating": 4.3,
     "rotation": [
-      "神戶",
       "大阪",
       "京都",
       "東京",
@@ -17,10 +16,11 @@
       "福岡",
       "仙台",
       "高松",
-      "橫濱"
+      "橫濱",
+      "神戶"
     ],
     "pricePolicy": "價格一律標示「參考價＋查價日期」，並註明以訂房平台即時報價為準；未見可靠公開參考價者，不列數字，只寫「以訂房平台即時報價為準」。",
-    "rotationNote": "2026-12-21：橫濱新增 2 間（Citadines Harbour Front 4.6／811、JR-East Hotel Mets Premier 櫻木町 4.5／931），橫濱 3→5、關東 6→8。Citadines 用 Wanderlog（From Google 4.6／811）＋Google 旅遊實體頁（4.6／816）＋OPEN桑（4.6）三源同分；Mets Premier 用 Google 旅遊實體頁（4.5／931）＋Google Maps 卡（4.5／930）＋OPEN桑（4.5）三源同分。兩間 priceBand 都只寫 OPEN桑 2026-12 查證參考價＋「以訂房平台即時報價為準」，不寫死價格。跳過：Hotel Comento 關內（OPEN桑 4.5 vs Wanderlog From Google 4.6，兩源矛盾）；Hotel New Grand（Google 4.5／5,181 但屬高價老牌 5 星，偏離性價比主題）；APA 灣塔／Fresa 東口／Hilton 橫濱／Grand InterContinental（Google 4.1–4.2 未達門檻）；THE GATE HOTEL 橫濱（4.4，未達 4.5 優先門檻）。rotation 已把橫濱移到末位；中國廣島（5）與沖繩（5）仍屬最少，下輪優先。"
+    "rotationNote": "2026-12-24：神戶新增 2 間（多美迎神戶元町天然溫泉 4.4／1,239、雷姆普拉斯神戶三宮 4.4／860），神戶 2→4、關西 6→8。兩間均以多源同分核實：Dormy Inn 用 Wanderlog From Google（4.4／1,239）＋OPEN桑神戶表（Google 4.4）；remm Plus 用 Google Maps 商家卡（4.4／860）＋Wanderlog From Google（4.4／818）＋OPEN桑（4.4）＋bigfang（4.4）。跳過：大和 Roynet 神戶三宮 PREMIER（OPEN桑 4.3 vs dpmm 4.4，兩源矛盾）；神戶廣場 West／KOKO／Konigs-Krone／Royal Park Canvas（Google 4.2 未達門檻）；元町東急 REI（3.9）；東方飯店已收錄。rotation 已把神戶移到末位；廣島（5）與沖繩（5）仍屬最少，下輪優先。"
   },
   "hotels": [
     {
@@ -1885,6 +1885,70 @@
       "sourceLabel": "Google 旅遊實體頁（4.5／931 reviews）＋Google Maps 商家卡（4.5／930）＋北海道OPEN桑（Google 4.5，2026-12 查證）＋Wanderlog（Google 住客評論）",
       "sourceUrl": "https://wanderlog.com/place/details/4800967/jr-east-hotel-mets-premier-yokohama-sakuragicho",
       "addedAt": "2026-12-21"
+    },
+    {
+      "id": "jp-kobe-dormy-inn-motomachi",
+      "name": "天然溫泉 浪漫湯 多美迎神戶元町（Dormy Inn Kobe Motomachi）",
+      "nameEn": "Dormy Inn Kobe Motomachi Natural Hot Springs",
+      "city": "神戶",
+      "area": "中央區榮町通（南京町中華街旁，JR／阪神元町站步行約 7 分鐘）",
+      "type": "天然溫泉商務酒店",
+      "highlight": "頂樓天然溫泉大浴場＋露天風呂與桑拿，免費夜鳴拉麵、雪糕／乳酸飲品",
+      "rating": 4.4,
+      "reviews": 1239,
+      "ratingCheckedAt": "2026-12-24",
+      "priceBand": "以訂房平台即時報價為準（收錄時未見可靠公開參考價，故不列數字）",
+      "address": "兵庫県神戸市中央区栄町通2-5-1",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%89%E3%83%BC%E3%83%9F%E3%83%BC%E3%82%A4%E3%83%B3%E7%A5%9E%E6%88%B8%E5%85%83%E7%94%BA%20%E7%A5%9E%E6%88%B8%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%A0%84%E7%94%BA%E9%80%9A2-5-1",
+      "blurb": "多美迎（Dormy Inn）系列在神戶元町的天然溫泉分館，緊貼南京町中華街，行去元町商店街約 3 分鐘。頂樓有人工溫泉大浴場、露天風呂與桑拿，浴後有按摩椅、免費雪糕或乳酸飲品，夜晚還有免費夜鳴拉麵，係商務酒店房價都可以享受到溫泉同宵夜的實用型選擇。",
+      "valuePoints": [
+        "Google 評分 4.4（Wanderlog From Google 4.4／1,239 則，其他快照 1,065／1,028 則；OPEN桑神戶住宿表列 Google 4.4）——兩源同分。",
+        "頂樓天然溫泉大浴場、露天風呂與桑拿，浴後備免費按摩椅、雪糕與乳酸飲品（Wanderlog 設施與住客評論、OPEN桑）。",
+        "每晚免費供應夜鳴拉麵，入住時附迎賓飲品（Wanderlog 住客評論、OPEN桑）。",
+        "緊貼南京町中華街，步行約 3 分鐘到元町商店街、約 7 分鐘到元町站（JR／阪神）（Wanderlog 住客評論）。",
+        "設自助洗衣，洗衣免費、烘乾每 20 分鐘 100 日圓（Wanderlog 住客評論）。"
+      ],
+      "tips": [
+        "大浴場有刺青限制，出發前先向酒店確認。",
+        "雙人房偏細（住客形容似郵輪艙），行李多可考慮加大房型。",
+        "早餐時段人多要排隊，想食得從容就早啲落樓。",
+        "泊車費用偏高，自駕可先問酒店合作停車場。"
+      ],
+      "sourceLabel": "Wanderlog place 頁（From Google 4.4／1,239）＋OPEN桑《2026神戶住宿推薦》（Google 4.4；2026-12-24 查證）",
+      "sourceUrl": "https://wanderlog.com/place/details/2295284",
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "jp-kobe-remm-plus-sannomiya",
+      "name": "雷姆普拉斯神戶三宮（remm Plus Kobe Sannomiya）",
+      "nameEn": "remm Plus Kobe Sannomiya",
+      "city": "神戶",
+      "area": "中央區加納町（阪急神戶三宮站上蓋，2 樓連通車站及地下街）",
+      "type": "高層商務酒店",
+      "highlight": "阪急三宮站上蓋 17–29 樓，全房按摩椅＋雨淋花灑，29 樓餐廳山景／海景",
+      "rating": 4.4,
+      "reviews": 860,
+      "ratingCheckedAt": "2026-12-24",
+      "priceBand": "以訂房平台即時報價為準（收錄時未見可靠公開參考價，故不列數字）",
+      "address": "兵庫県神戸市中央区加納町4-2-1",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%AC%E3%83%A0%E3%83%97%E3%83%A9%E3%82%B9%E7%A5%9E%E6%88%B8%E4%B8%89%E5%AE%AE%20%E7%A5%9E%E6%88%B8%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8A%A0%E7%B4%8D%E7%94%BA4-2-1",
+      "blurb": "2021 年開幕、位於阪急神戶三宮站上蓋的高層酒店，大堂在 17 樓、客房分佈 17–29 樓，樓下就是阪急 OASIS 超市與三宮商店街。全客房配按摩椅與雨淋式花灑，頂樓餐廳可以揀山景或海景位食早餐；交通方便到落雨都唔使開遮。",
+      "valuePoints": [
+        "Google 評分 4.4（Google Maps 商家卡 4.4／860 則、Wanderlog From Google 4.4／818 則、OPEN桑《2026神戶住宿推薦》4.4、bigfang 4.4）——多源同分。",
+        "位於阪急神戶三宮站上蓋，2 樓可直接連通車站及地下街（OPEN桑）。",
+        "2021 年開幕，209 間房，大堂設於 17 樓、客房分佈 17–29 樓（OPEN桑、bigfang）。",
+        "全客房配按摩椅與雨淋式花灑，並用原創床墊與枕頭（Wanderlog、bigfang）。",
+        "29 樓餐廳供應早餐，可選面山或面海座位（OPEN桑）。"
+      ],
+      "tips": [
+        "房間偏細，雙人房只設淋浴間，要浴缸就要揀雙床房或指定房型。",
+        "部分房會聽到電車或周邊工程聲，怕吵可要求高層或較安靜一側。",
+        "落樓下即三宮商店街與阪急 OASIS 超市，宵夜補給方便。",
+        "早餐評價兩極，想慳可以只訂房。"
+      ],
+      "sourceLabel": "Google Maps 商家卡（4.4／860）＋Wanderlog place 頁（From Google 4.4／818）＋OPEN桑《2026神戶住宿推薦》（Google 4.4）＋bigfang",
+      "sourceUrl": "https://wanderlog.com/place/details/4428669",
+      "addedAt": "2026-12-24"
     }
   ]
 }
