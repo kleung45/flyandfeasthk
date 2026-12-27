@@ -4,7 +4,7 @@ window.DEAL_DATA = {
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-12-25T16:08:19+08:00",
+    "updated": "2026-12-27T10:51:00+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -12,52 +12,16 @@ window.DEAL_DATA = {
     "gtmContainerId": "GTM-KQVGKZTS",
     "adsenseClientId": "ca-pub-1777376842974340",
     "stats": {
-      "total": 212,
-      "active": 25,
-      "ending": 8,
-      "expired": 187,
+      "total": 216,
+      "active": 28,
+      "ending": 12,
+      "expired": 188,
       "flight": 23,
-      "dining": 189,
+      "dining": 193,
       "hotel": 0
     }
   },
   "deals": [
-    {
-      "id": "dining-prudential-hungrywindow-winterseafood-20261121",
-      "category": "dining",
-      "title": "佐敦恆豐酒店紅煙窗「冬之海鮮祭」聖誕自助晚餐：HK$448/位起（原價 HK$779，59 折）",
-      "subtitle": "12/24–26 限定 · 2 成人＋1 小童 HK$1,100/3 位（4 折）· 紐西蘭生蠔／麵包蟹／原條牛肋骨 · 巨型聖誕樹頭蛋糕切餅儀式",
-      "venue": "佐敦彌敦道 222 號恆豐酒店 2 樓 紅煙窗餐廳",
-      "priceLabel": "冬之海鮮祭海鮮自助晚餐 HK$448/位起（原價 HK$779/位起，約 59 折）；2 成人／長者＋1 小童套票 HK$1,100/3 位起（原價 HK$1,984，約 4 折，平均約 HK$367/位）；海鮮狂熱盛宴自助午餐 HK$278/位起（原價 HK$515，約 58 折）；加一及茶芥以 KKday 頁面及現場為準",
-      "priceValue": 448,
-      "originalLabel": "原價晚餐 HK$779/位起、午餐 HK$515/位起（KKday 聖誕早鳥，U Food 引述）",
-      "discountPct": 59,
-      "endsAt": "2026-12-26T22:00:00+08:00",
-      "period": "使用日期：2026-12-24 至 12-26（聖誕限定）；KKday 未列明預訂截止日，售完即止，本頁以最後使用日為界；須按訂購時所選日期及時段使用",
-      "summary": "佐敦恆豐酒店紅煙窗餐廳 12 月 24 至 26 日推出聖誕限定「冬之海鮮祭．紐西蘭生蠔．海鮮自助晚餐」，KKday 早鳥價 HK$448/位起，原價 HK$779，大約 59 折；兩位成人或長者加一位小童的套票 HK$1,100/3 位起，對比原價 HK$1,984 大約 4 折，平均每位約 HK$367，一家三口最抵。總廚推介紐西蘭生蠔、法國麵包蟹、鱈場蟹腳、傳統聖誕火雞、烤原條美國牛肋骨、蜜糖燒火腿及焗酥皮菠菜三文魚，另有薑蔥炒龍蝦球、香煎法國鴨肝伴多士；12 月 24 至 26 日更有原個巨型聖誕樹頭蛋糕切餅儀式。同場海鮮狂熱盛宴自助午餐 HK$278/位起，約 58 折。數量有限售完即止，加一及茶芥以 KKday 頁面及現場為準。",
-      "highlights": [
-        "聖誕自助晚餐 HK$448/位起（原價 HK$779，約 59 折）",
-        "2 成人／長者＋1 小童 HK$1,100/3 位（約 4 折，人均 $367）",
-        "紐西蘭生蠔、麵包蟹、鱈場蟹腳、原條美國牛肋骨",
-        "12/24–26 限定，設巨型聖誕樹頭蛋糕切餅儀式",
-        "自助午餐 HK$278/位起（約 58 折）"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%81%86%E8%B1%90%E9%85%92%E5%BA%97%20%E7%B4%85%E7%85%99%E7%AA%97%E9%A4%90%E5%BB%B3%20%E4%BD%90%E6%95%A6",
-      "sourceLabel": "U Food（2026-11-19）KKday 聖誕早鳥合集 · KKday 產品頁 284215",
-      "sourceUrl": "https://ufood.com.hk/restaurant/news/detail/20119730",
-      "bookingUrl": "https://www.kkday.com/zh-hk/product/284215",
-      "tags": [
-        "自助餐",
-        "聖誕",
-        "酒店餐飲",
-        "海鮮",
-        "佐敦",
-        "KKday"
-      ],
-      "sample": false,
-      "daysLeft": 1,
-      "status": "ending"
-    },
     {
       "id": "dining-leetung-dimsun-duck-buffet-20261219",
       "category": "dining",
@@ -90,7 +54,7 @@ window.DEAL_DATA = {
         "12/21開搶"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -125,7 +89,7 @@ window.DEAL_DATA = {
         "尖沙咀"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -161,7 +125,7 @@ window.DEAL_DATA = {
         "12/21開賣"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -195,7 +159,7 @@ window.DEAL_DATA = {
         "12/27截"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -232,7 +196,7 @@ window.DEAL_DATA = {
         "12/22開賣"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -270,7 +234,7 @@ window.DEAL_DATA = {
         "12/22開賣"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -305,7 +269,7 @@ window.DEAL_DATA = {
         "12/22開賣"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -341,8 +305,8 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 2,
+      "status": "ending"
     },
     {
       "id": "dining-promenade-metropolis-lunch-bogo-20261223",
@@ -377,8 +341,8 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 2,
+      "status": "ending"
     },
     {
       "id": "dining-mira-yamm-lunch-bogo-20261223",
@@ -413,8 +377,8 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 2,
+      "status": "ending"
     },
     {
       "id": "dining-sheraton-oysterbar-bogo-20261113",
@@ -447,8 +411,8 @@ window.DEAL_DATA = {
         "酒店"
       ],
       "sample": false,
-      "daysLeft": 5,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-ngoudaaisou-1stanniversary-1off-20261225",
@@ -484,8 +448,8 @@ window.DEAL_DATA = {
         "12/24開賣"
       ],
       "sample": false,
-      "daysLeft": 5,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-regal-kowloon-banyan-xmas-20261121",
@@ -519,7 +483,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -555,7 +519,7 @@ window.DEAL_DATA = {
         "無限暢飲"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -591,7 +555,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -627,7 +591,7 @@ window.DEAL_DATA = {
         "蟹粉"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -663,7 +627,44 @@ window.DEAL_DATA = {
         "5折"
       ],
       "sample": false,
-      "daysLeft": 7,
+      "daysLeft": 5,
+      "status": "active"
+    },
+    {
+      "id": "dining-hotelease-eatease-xmas-bogo-20261227",
+      "category": "dining",
+      "title": "旭逸酒店．荃灣 Eat@ease 聖誕佛跳牆海鮮自助晚餐買一送一：人均 HK$323（原價 HK$592／位）",
+      "subtitle": "KKday 快閃 · 2 位 HK$646／4 位 HK$1,292 · 每位奉送一品佛跳牆 · 任食即開生蠔及鱈場蟹腳",
+      "venue": "Eat@ease，旭逸酒店．荃灣 1 樓（葵涌圳邊街 15–19 號）",
+      "priceLabel": "【買一送一】HK$646／2 位（人均 HK$323，原價 HK$592／位，約 55 折）；【買二送二】HK$1,292／4 位（人均 HK$323）；另設 6 折 HK$350／位起",
+      "priceValue": 323,
+      "originalLabel": "KKday 標原價 HK$592／位（已包加一；酒店官網標成人 HK$538 另收加一）",
+      "discountPct": 45,
+      "endsAt": "2027-01-01T23:59:00+08:00",
+      "period": "適用日期：2026-12-19 至 12-23、12-31 及 2027-01-01，用餐時段 18:00–21:30；買一送一最少須購買 2 位、買二送二最少 4 位，大小同價。預訂一經確認不得取消或修改，不可與其他優惠同時使用。供應及價錢以 KKday 及酒店官方公佈為準。",
+      "summary": "旭逸酒店．荃灣 Eat@ease 聖誕推出佛跳牆「蠔華 生蠔、海鮮」自助晚餐，KKday 快閃買一送一 2 位 HK$646（人均 HK$323，原價 HK$592／位，約 55 折），另有買二送二 4 位 HK$1,292。每位奉送嚐味一品佛跳牆（鮑魚、海參、海鮮），任食即開生蠔、鱈場蟹腳、冰鎮海鮮、雜錦刺身、日式爐端燒、香燒澳洲肉眼扒、脆皮燒乳豬及太史五蛇羹。適用 12/19–23、12/31 及 2027/1/1，除夕及元旦仲有得食。一切以商戶官方公佈為準。",
+      "highlights": [
+        "買一送一 2 位 HK$646（人均 HK$323，原價 HK$592／位，約 55 折）",
+        "每位奉送一品佛跳牆（鮑魚、海參、海鮮）",
+        "任食即開生蠔、鱈場蟹腳、冰鎮海鮮、刺身、爐端燒、脆皮燒乳豬",
+        "適用 12/19–23、12/31 及 2027/1/1（18:00–21:30）；買二送二 4 位 HK$1,292",
+        "地址：葵涌圳邊街 15–19 號旭逸酒店．荃灣 1 樓；查詢 3958 8355"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/161232",
+      "sourceLabel": "KKday 161232 官方產品頁 · 旭逸酒店聖誕慶典官網 · Yahoo Food／HKBuffetHunter",
+      "sourceUrl": "https://www.kkday.com/zh-hk/product/161232",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/161232",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%97%AD%E9%80%B8%E9%85%92%E5%BA%97%20%E8%8D%83%E7%81%A3%20Eat%40ease%20%E8%91%B5%E6%B6%8C%E5%9C%B3%E9%82%8A%E8%A1%9715-19%E8%99%9F",
+      "tags": [
+        "酒店自助餐",
+        "買一送一",
+        "聖誕",
+        "除夕",
+        "荃灣",
+        "生蠔"
+      ],
+      "sample": false,
+      "daysLeft": 5,
       "status": "active"
     },
     {
@@ -699,7 +700,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 9,
+      "daysLeft": 7,
       "status": "active"
     },
     {
@@ -736,7 +737,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 9,
+      "daysLeft": 7,
       "status": "active"
     },
     {
@@ -773,7 +774,7 @@ window.DEAL_DATA = {
         "預告場"
       ],
       "sample": false,
-      "daysLeft": 9,
+      "daysLeft": 7,
       "status": "active"
     },
     {
@@ -809,7 +810,7 @@ window.DEAL_DATA = {
         "預告場"
       ],
       "sample": false,
-      "daysLeft": 9,
+      "daysLeft": 7,
       "status": "active"
     },
     {
@@ -845,7 +846,44 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 11,
+      "daysLeft": 9,
+      "status": "active"
+    },
+    {
+      "id": "dining-shnewdazhong-lambpot-buffet-20261227",
+      "category": "dining",
+      "title": "上海新大眾「雙冬羊腩煲放題」低至 HK$68／位（原價 HK$118，約 58 折），至 2027/1/20",
+      "subtitle": "KKday 冬日暖身團聚精選 · 紐西蘭羊腩無限追加 · 旺角／黃大仙飛鳳街兩店 · 2 位起",
+      "venue": "旺角分店：旺角彌敦道 726 號 9 樓全層｜黃大仙飛鳳街分店：黃大仙飛鳳街 46 號 A 地下",
+      "priceLabel": "75 分鐘雙冬羊腩煲放題：星期一至四 HK$68／位（原價 HK$118／位，約 58 折）；星期五至日、公眾假期及前夕 HK$88／位（原價 HK$138／位）；90 分鐘放題 HK$98／位起（原價 HK$168／位）；120 分鐘羊腩煲＋安格斯牛板腱＋海鮮火鍋放題 HK$158／位起（原價 HK$268／位）。現場另收服務費 HK$20／位（現金）",
+      "priceValue": 68,
+      "originalLabel": "原價 75 分鐘 HK$118／位（一至四）、HK$138／位（五六日及假期前夕）；90 分鐘 HK$168–188／位",
+      "discountPct": 42,
+      "endsAt": "2027-01-20T23:59:00+08:00",
+      "period": "KKday「冬日暖身團聚精選」12 月 22 日 10:00 起推出（KKday 931702 產品頁）；餐牌供應至 2027-01-20，入座時間 16:30–22:30，2 位起，須提前致電 3153 2585 或 WhatsApp 6612 4524 確認訂位。現場另收服務費 HK$20／位（現金支付），可另加 HK$18／位升級汽水果汁任飲，黃大仙飛鳳街店可加 HK$38／位啤酒任飲。預訂期及適用日子以 KKday 官方頁面為準。",
+      "summary": "上海新大眾大閘蟹專門店秋冬限定「雙冬羊腩煲放題」在 KKday 推出限量激搶價：75 分鐘 Double Winter 羊腩煲放題星期一至四 HK$68／位（原價 HK$118／位，約 58 折）、星期五至日及假期前夕 HK$88／位，嚴選紐西蘭羊腩配冬菇冬筍慢火炆煮、無限追加。另有 90 分鐘方案 HK$98／位起（包生炒臘味糯米飯、公仔麵、生菜及指定汽水任飲）及 120 分鐘羊腩煲＋安格斯牛板腱＋海鮮火鍋放題 HK$158／位起。旺角及黃大仙飛鳳街兩店適用，2 位起，現場另收現金服務費 HK$20／位。供應至 2027 年 1 月 20 日，一切以商戶及 KKday 官方公佈為準。",
+      "highlights": [
+        "75 分鐘羊腩煲放題：一至四 HK$68／位（原價 HK$118，約 58 折），五六日 HK$88／位",
+        "90 分鐘 HK$98／位起、120 分鐘羊腩煲＋安格斯牛＋海鮮火鍋放題 HK$158／位起",
+        "紐西蘭羊腩無限追加，配冬菇冬筍；旺角及黃大仙飛鳳街兩店",
+        "2 位起；現場另收服務費 HK$20／位（現金），須 pre-call 確認訂位",
+        "KKday 12/22 10:00 起推出，餐牌供應至 2027-01-20（16:30–22:30）"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/931702",
+      "sourceLabel": "KKday 931702 官方產品頁 · GroupBuya 558881（12/26 更新）· men's Reads／Yahoo Food",
+      "sourceUrl": "https://www.groupbuya.com/jetso/558881-KKday-12%E6%9C%8822%E6%97%A5%E5%86%AC%E6%97%A5%E6%9A%96%E8%BA%AB",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/931702",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E6%B5%B7%E6%96%B0%E5%A4%A7%E7%9C%BE%E5%A4%A7%E9%96%98%E8%9F%B9%E5%B0%88%E9%96%80%E5%BA%97%20%E6%97%BA%E8%A7%92%E5%BD%8C%E6%95%A6%E9%81%93726%E8%99%9F9%E6%A8%93",
+      "tags": [
+        "放題",
+        "羊腩煲",
+        "火鍋",
+        "旺角",
+        "黃大仙",
+        "冬日暖身"
+      ],
+      "sample": false,
+      "daysLeft": 24,
       "status": "active"
     },
     {
@@ -881,7 +919,79 @@ window.DEAL_DATA = {
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 37,
+      "daysLeft": 35,
+      "status": "active"
+    },
+    {
+      "id": "dining-lungyatkeun-lungyixuan-snake-set-20261227",
+      "category": "dining",
+      "title": "尖沙咀九龍酒店龍逸軒「寒露凝香・金秋蛇饌」套餐：HK$388／位（原價 HK$628＋10%，約 56 折）",
+      "subtitle": "KKday 冬日暖身團聚精選 · 太史燴蛇羹＋百花煎釀龍躉球＋自選古法羊腩煲／紅酒燴牛尾 · 2 位起",
+      "venue": "龍逸軒，尖沙咀九龍酒店 2 樓（尖沙咀彌敦道 19–21 號）",
+      "priceLabel": "HK$388／位（原價 HK$628＋10%／位，約 56 折），最少 2 位起",
+      "priceValue": 388,
+      "originalLabel": "原價 HK$628＋10%／位（即 HK$690.8／位）",
+      "discountPct": 44,
+      "endsAt": "2027-01-31T23:59:00+08:00",
+      "period": "KKday「冬日暖身團聚精選」12 月 22 日 10:00 起推出；供應至 2027-01-31，晚市 18:00–22:30；最少 2 位起。套餐含 10% 服務費，菜式隨季節及供應而定。一切以 KKday 及酒店官方公佈為準。",
+      "summary": "尖沙咀九龍酒店中菜廳龍逸軒推出「寒露凝香・金秋蛇饌」套餐，KKday 冬日暖身團聚精選價 HK$388／位，原價 HK$628 另收加一（約 56 折），最少 2 位起。菜式包括太史燴蛇羹、蜜汁西班牙黑毛豬叉燒皇拼香辣脆金磚、百花煎釀龍躉球、薑蔥炆龍躉斑頭腩，每席自選古法羊腩煲配唐生菜或紅酒燴牛尾，最後以生炒臘味糯米飯及紅棗蓮子燉桃膠作結。供應至 2027 年 1 月 31 日晚上 10 時 30 分，價格以商戶官方公佈為準。",
+      "highlights": [
+        "HK$388／位，原價 HK$628＋10%／位（約 56 折），2 位起",
+        "太史燴蛇羹＋百花煎釀龍躉球＋薑蔥炆龍躉斑頭腩",
+        "每席自選古法羊腩煲或紅酒燴牛尾，配生炒臘味糯米飯及桃膠糖水",
+        "KKday 12/22 10:00 起推出；供應至 2027-01-31（18:00–22:30）",
+        "地址：尖沙咀彌敦道 19–21 號九龍酒店 2 樓；查詢 2734 3722"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/120716",
+      "sourceLabel": "GroupBuya 558881 · men's Reads／Yahoo Food 12/21 報導 · KKday 120716",
+      "sourceUrl": "https://portal.sina.com.hk/lifestyle/mensreads/2026/12/21/2022481/",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/120716",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E9%BE%8D%E9%85%92%E5%BA%97%20%E9%BE%8D%E9%80%B8%E8%BB%92%20%E5%B0%96%E6%B2%99%E5%92%80%E5%BD%8C%E6%95%A6%E9%81%9319-21%E8%99%9F2%E6%A8%93",
+      "tags": [
+        "粵菜",
+        "蛇羹",
+        "放題套餐",
+        "尖沙咀",
+        "冬日暖身"
+      ],
+      "sample": false,
+      "daysLeft": 35,
+      "status": "active"
+    },
+    {
+      "id": "dining-cafekool-tst-jyoung-bogo-20261227",
+      "category": "dining",
+      "title": "九龍香格里拉 Café Kool「吉羊獻瑞」自助餐買一送一：人均 HK$299 起，2027 年 1 月 4 日起適用",
+      "subtitle": "KKday 快閃 · 午餐 2 位 HK$598 起／晚餐 2 位 HK$1,042 起 · 已包加一 · 晚市每位送蛇王芬太史蛇羹",
+      "venue": "Café Kool，九龍香格里拉大酒店閣樓（尖沙咀東麼地道 64 號）",
+      "priceLabel": "【買一送一】「吉羊獻瑞」自助午餐：星期一至五 HK$598／2 位（人均 HK$299，原價 HK$548／位，約 55 折）；週末及公眾假期 HK$754／2 位（人均 HK$377）；自助晚餐：星期一至四 HK$1,042／2 位（人均 HK$521，原價 HK$956／位）；星期五至日及公眾假期 HK$1,078／2 位（人均 HK$539）；已包括加一服務費",
+      "priceValue": 299,
+      "originalLabel": "原價午餐 HK$548／位、晚餐 HK$956／位（已包加一）",
+      "discountPct": 45,
+      "endsAt": "2027-02-07T23:59:00+08:00",
+      "period": "KKday「吉羊獻瑞」買一送一：2027-01-04 起適用（2027-02-02 至 02-09 不適用；「吉羊獻瑞」焦點菜式供應期至 2027-02-07），須於用餐日期 12 小時前購買，只限堂食、名額有限訂滿即止。午餐 12:00–14:30、晚餐 18:00–21:30。另設 2027-01-02 起買二送一；2026-12-28 起另有 75 折方案（午餐 HK$424／位起、晚餐 HK$739／位起）。價格與條款以 KKday 及酒店官方公佈為準。",
+      "summary": "九龍香格里拉 Café Kool 換上 2027 年新春主題「吉羊獻瑞」，KKday 推出買一送一快閃：自助午餐平日 2 位 HK$598（人均 HK$299，原價 HK$548／位），自助晚餐平日 2 位 HK$1,042（人均 HK$521，原價 HK$956／位），全部已包加一服務費。晚市聯乘蛇王芬，每位奉送太史蛇羹，另有冰鎮龍蝦、日本宮崎和牛鐵板燒、香煎鴨肝、黃金松露填鴨及每位一份日本麝香蜜瓜芭菲；午市有古法支竹羊腩煲、軟殼蟹叻沙及週末限定冰鎮龍蝦。2027 年 1 月 4 日起適用至 2 月 7 日焦點菜式期（2 月 2 至 9 日不適用），須用餐前 12 小時購買。一切以商戶官方公佈為準。",
+      "highlights": [
+        "新春「吉羊獻瑞」自助午餐買一送一：2 位 HK$598 起，人均 HK$299（原價 HK$548／位）",
+        "自助晚餐買一送一：2 位 HK$1,042 起，人均 HK$521（原價 HK$956／位），已包加一",
+        "晚市每位送蛇王芬太史蛇羹，任食冰鎮龍蝦、宮崎和牛鐵板燒、黃金松露填鴨",
+        "2027-01-04 起適用至 02-07（02-02 至 02-09 除外）；須用餐前 12 小時購買",
+        "地址：尖沙咀東麼地道 64 號九龍香格里拉閣樓；查詢 2733 8753"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/133283-shangri-la-cafe-kool-buffet-brunch-lunch-afternoon-tea-dinner-kowloon",
+      "sourceLabel": "GroupBuya 558881（12/26 更新）· nyxen 12/21 報導 · KKday 133283",
+      "sourceUrl": "https://www.groupbuya.com/jetso/558881-KKday-12%E6%9C%8822%E6%97%A5%E5%86%AC%E6%97%A5%E6%9A%96%E8%BA%AB",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/133283",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E9%BE%8D%E9%A6%99%E6%A0%BC%E9%87%8C%E6%8B%89%E5%A4%A7%E9%85%92%E5%BA%97%20Caf%C3%A9%20Kool%20%E5%B0%96%E6%B2%99%E5%92%80%E6%9D%B1%E9%BA%BC%E5%9C%B0%E9%81%9364%E8%99%9F",
+      "tags": [
+        "酒店自助餐",
+        "買一送一",
+        "尖沙咀",
+        "新春",
+        "蛇王芬"
+      ],
+      "sample": false,
+      "daysLeft": 42,
       "status": "active"
     },
     {
@@ -918,7 +1028,7 @@ window.DEAL_DATA = {
         "東瀛の味"
       ],
       "sample": false,
-      "daysLeft": 96,
+      "daysLeft": 94,
       "status": "active"
     },
     {
@@ -7509,6 +7619,42 @@ window.DEAL_DATA = {
         "會展",
         "KKday快閃",
         "12/18開賣"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-prudential-hungrywindow-winterseafood-20261121",
+      "category": "dining",
+      "title": "佐敦恆豐酒店紅煙窗「冬之海鮮祭」聖誕自助晚餐：HK$448/位起（原價 HK$779，59 折）",
+      "subtitle": "12/24–26 限定 · 2 成人＋1 小童 HK$1,100/3 位（4 折）· 紐西蘭生蠔／麵包蟹／原條牛肋骨 · 巨型聖誕樹頭蛋糕切餅儀式",
+      "venue": "佐敦彌敦道 222 號恆豐酒店 2 樓 紅煙窗餐廳",
+      "priceLabel": "冬之海鮮祭海鮮自助晚餐 HK$448/位起（原價 HK$779/位起，約 59 折）；2 成人／長者＋1 小童套票 HK$1,100/3 位起（原價 HK$1,984，約 4 折，平均約 HK$367/位）；海鮮狂熱盛宴自助午餐 HK$278/位起（原價 HK$515，約 58 折）；加一及茶芥以 KKday 頁面及現場為準",
+      "priceValue": 448,
+      "originalLabel": "原價晚餐 HK$779/位起、午餐 HK$515/位起（KKday 聖誕早鳥，U Food 引述）",
+      "discountPct": 59,
+      "endsAt": "2026-12-26T22:00:00+08:00",
+      "period": "使用日期：2026-12-24 至 12-26（聖誕限定）；KKday 未列明預訂截止日，售完即止，本頁以最後使用日為界；須按訂購時所選日期及時段使用",
+      "summary": "佐敦恆豐酒店紅煙窗餐廳 12 月 24 至 26 日推出聖誕限定「冬之海鮮祭．紐西蘭生蠔．海鮮自助晚餐」，KKday 早鳥價 HK$448/位起，原價 HK$779，大約 59 折；兩位成人或長者加一位小童的套票 HK$1,100/3 位起，對比原價 HK$1,984 大約 4 折，平均每位約 HK$367，一家三口最抵。總廚推介紐西蘭生蠔、法國麵包蟹、鱈場蟹腳、傳統聖誕火雞、烤原條美國牛肋骨、蜜糖燒火腿及焗酥皮菠菜三文魚，另有薑蔥炒龍蝦球、香煎法國鴨肝伴多士；12 月 24 至 26 日更有原個巨型聖誕樹頭蛋糕切餅儀式。同場海鮮狂熱盛宴自助午餐 HK$278/位起，約 58 折。數量有限售完即止，加一及茶芥以 KKday 頁面及現場為準。",
+      "highlights": [
+        "聖誕自助晚餐 HK$448/位起（原價 HK$779，約 59 折）",
+        "2 成人／長者＋1 小童 HK$1,100/3 位（約 4 折，人均 $367）",
+        "紐西蘭生蠔、麵包蟹、鱈場蟹腳、原條美國牛肋骨",
+        "12/24–26 限定，設巨型聖誕樹頭蛋糕切餅儀式",
+        "自助午餐 HK$278/位起（約 58 折）"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%81%86%E8%B1%90%E9%85%92%E5%BA%97%20%E7%B4%85%E7%85%99%E7%AA%97%E9%A4%90%E5%BB%B3%20%E4%BD%90%E6%95%A6",
+      "sourceLabel": "U Food（2026-11-19）KKday 聖誕早鳥合集 · KKday 產品頁 284215",
+      "sourceUrl": "https://ufood.com.hk/restaurant/news/detail/20119730",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/284215",
+      "tags": [
+        "自助餐",
+        "聖誕",
+        "酒店餐飲",
+        "海鮮",
+        "佐敦",
+        "KKday"
       ],
       "sample": false,
       "daysLeft": 0,
