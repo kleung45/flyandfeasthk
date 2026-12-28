@@ -4,7 +4,7 @@ window.DEAL_DATA = {
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-12-27T10:51:00+08:00",
+    "updated": "2026-12-28T10:55:06+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -13,155 +13,15 @@ window.DEAL_DATA = {
     "adsenseClientId": "ca-pub-1777376842974340",
     "stats": {
       "total": 216,
-      "active": 28,
+      "active": 24,
       "ending": 12,
-      "expired": 188,
+      "expired": 192,
       "flight": 23,
       "dining": 193,
       "hotel": 0
     }
   },
   "deals": [
-    {
-      "id": "dining-leetung-dimsun-duck-buffet-20261219",
-      "category": "dining",
-      "title": "利東集團 180 分鐘懷舊點心片皮鴨放題 HK$99／位（原價 HK$198，5 折），每位送原隻鮑魚灌湯餃或大閘蟹",
-      "subtitle": "KKday 12/21 15:00 開搶 · 預訂至 12/27 · 12/23 起適用 · 利東軒／利榮軒／利龍軒多店",
-      "venue": "利東集團旗下酒樓（利東軒、利榮軒、利龍軒等全港多間分店）",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%88%A9%E6%9D%B1%E8%BB%92%20%E9%A6%99%E6%B8%AF%20%E9%85%92%E6%A8%93",
-      "priceLabel": "懷舊點心片皮鴨放題 HK$99／位（原價 HK$198）；雞煲火鍋點心放題午市 HK$128／位（原價 HK$256，5 折）；送約三兩大閘蟹放題 HK$148／位（原價 HK$248）",
-      "priceValue": 99,
-      "originalLabel": "點心片皮鴨放題原價 HK$198／位、小童 HK$108／位；HK$99／位＝5 折；雞煲火鍋放題原價 HK$256／位，HK$128／位＝5 折",
-      "discountPct": 50,
-      "endsAt": "2026-12-27T23:59:00+08:00",
-      "period": "KKday 預訂期 2026-12-21 15:00 至 2026-12-27 23:59；使用日期 2026-12-23 起（12/19–22 不適用），須最少提前 2 天預訂。點心片皮鴨放題另收每位加一 HK$12.8 及茶芥 HK$15；雞煲火鍋放題另收每位醬油費 HK$15 及加一，均於餐廳現場支付。利龍軒分店不設自助吧台。",
-      "summary": "利東集團旗下多間酒樓在 KKday 推出新一輪 180 分鐘放題快閃，12 月 21 日下午 3 時開搶，預訂至 12 月 27 日，12 月 23 日起可使用。最抵是懷舊點心片皮鴨放題，成人 HK$99／位（原價 HK$198，5 折），數十款即叫即蒸手工點心配金陵片皮鴨無限任食，每位另送原隻鮑魚灌湯餃一盅；另設送大閘蟹版本 HK$148／位。雞煲火鍋點心放題午市 5 折 HK$128／位，每檯送京典片皮鴨，晚市及宵夜升級送海鮮拼盤、走地雞任食及飲品任飲。與 10 月已收錄的利榮軒 HK$88 輪次屬不同開售期及產品的新一輪，一切以 KKday 官方頁面為準。",
-      "highlights": [
-        "12/21 15:00 KKday 開搶，預訂至 12/27 23:59，12/23 起適用（12/19–22 不適用）",
-        "點心片皮鴨放題 HK$99／位＝5 折（原價 HK$198），每位送鮑魚灌湯餃；送大閘蟹版 HK$148／位",
-        "雞煲火鍋點心放題午市 HK$128／位＝5 折（原價 HK$256），晚市／宵夜送海鮮拼盤及飲品任飲",
-        "180 分鐘任食，須最少提前 2 天預訂；現場另收加一及茶芥／醬油費"
-      ],
-      "url": "https://www.kkday.com/zh-hk/product/547080",
-      "sourceLabel": "U Lifestyle 港生活（12/18 新文）＋KKday 官方產品頁 547080",
-      "sourceUrl": "https://hk.ulifestyle.com.hk/activity/detail/20125290",
-      "tags": [
-        "5折",
-        "點心放題",
-        "片皮鴨",
-        "大閘蟹",
-        "KKday快閃",
-        "12/21開搶"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-harlan-tst-seafood-bogo-20261219",
-      "category": "dining",
-      "title": "尖沙咀 The ONE 高空海景 Harlan's 海鮮半自助午餐買一送一 HK$318／2 位（人均 HK$159，5 折），270 度維港景色",
-      "subtitle": "KKday 12/21 15:00 開搶 · 預訂至 12/27 · 2027/1/4–1/31 適用 · 四式晚市套餐同時買一送一",
-      "venue": "尖沙咀彌敦道 100 號 The ONE 19 樓 Harlan's",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Harlan%27s%20The%20ONE%20%E5%B0%96%E6%B2%99%E5%92%80%20%E5%BD%8C%E6%95%A6%E9%81%93100%E8%99%9F",
-      "priceLabel": "海鮮半自助午餐買一送一 HK$318／2 位（人均 HK$159）；高空海景四式晚市套餐買一送一 HK$888／2 位（人均 HK$444）",
-      "priceValue": 159,
-      "originalLabel": "半自助午餐原價 HK$318／位、四式晚市套餐原價 HK$888／位；HK$159／位及 HK$444／位均為 5 折",
-      "discountPct": 50,
-      "endsAt": "2026-12-27T23:59:00+08:00",
-      "period": "KKday 預訂期 2026-12-21 15:00 至 2026-12-27 23:59；半自助午餐適用 2027-01-04 至 2027-01-31，每次最少預訂 2 位；四式晚市套餐每位送飲品一杯（原價 HK$108）。另須於現場支付每位原價加一服務費（午餐 HK$31.8／晚市 HK$88.8）。",
-      "summary": "尖沙咀 The ONE 19 樓高空海景餐廳 Harlan's 首次納入本站，在 KKday 推出新一輪買一送一快閃，12 月 21 日下午 3 時開搶，預訂至 12 月 27 日。海鮮半自助午餐買一送一 HK$318／2 位（人均 HK$159，原價 HK$318／位，5 折），海鮮頭盤任食配主菜及自助沙律甜品吧；高空海景四式晚市套餐買一送一 HK$888／2 位（人均 HK$444，5 折），每位送飲品一杯。餐廳位處 19 樓，可享 270 度維港夜景。2027 年 1 月 4 日至 31 日適用。現場另收原價加一服務費，一切以 KKday 官方頁面為準。",
-      "highlights": [
-        "12/21 15:00 KKday 開搶，預訂至 12/27 23:59，2027/1/4–1/31 適用",
-        "海鮮半自助午餐買一送一 HK$318／2 位＝人均 HK$159（原價 HK$318／位，5 折）",
-        "四式晚市套餐買一送一 HK$888／2 位＝人均 HK$444（5 折），每位送飲品一杯",
-        "The ONE 19 樓 270 度維港高空海景；現場另收每位原價加一服務費"
-      ],
-      "url": "https://www.kkday.com/zh-hk/product/286402",
-      "sourceLabel": "U Lifestyle 港生活（12/18 新文）＋KKday 官方產品頁 286402",
-      "sourceUrl": "https://hk.ulifestyle.com.hk/activity/detail/20125290",
-      "tags": [
-        "買一送一",
-        "5折",
-        "高空海景",
-        "自助午餐",
-        "KKday快閃",
-        "尖沙咀"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-lukkwok-lemenu-flash44-20261221",
-      "category": "dining",
-      "title": "灣仔六國酒店 Le Menu Klook 快閃低至 44 折：4 小時自助晚餐 HK$488 起（原價 HK$1,096），連無限暢飲",
-      "subtitle": "Klook 12/21 18:00 開賣 · 預訂至 12/27 · 即日至 2027/3/31 適用 · 冬日盛宴龍蝦／扣鮑魚／佛跳牆",
-      "venue": "灣仔告士打道 72 號六國酒店 1 樓 Le Menu 西餐廳",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%85%AD%E5%9C%8B%E9%85%92%E5%BA%97%20Le%20Menu%20%E7%81%A3%E4%BB%94%E5%91%8A%E5%A3%AB%E6%89%93%E9%81%9372%E8%99%9F",
-      "priceLabel": "【低至 44 折】4 小時自助晚餐（2 小時＋額外多送 2 小時）連無限暢飲：成人 HK$488 起、長者 HK$388 起、小童 HK$298 起",
-      "priceValue": 488,
-      "originalLabel": "自助晚餐原價 HK$1,096／位（comparetiger 12/15 按 Klook 方案頁核實）；HK$488 起約為 44 折。comparetiger 同次核實：2027/1/2–3 為 HK$618，12/19–21、23、27 為 HK$668，12/24、25、31 為 HK$828",
-      "discountPct": 56,
-      "endsAt": "2026-12-27T23:59:00+08:00",
-      "period": "Klook 12/21 18:00 開賣至 12/27 23:59；用餐日期即日至 2027/3/31，按各方案適用日子。小童為 3–11 歲、長者為 60 歲或以上；生日月份惠顧送迷你蛋糕（須最少提前 3 天預訂）；惠顧自助晚餐可享免費泊車（18:00–22:00，受條款約束）。價錢已包括原價加一服務費。實際價格、供應日子及名額以 Klook 官方頁面即時顯示為準。",
-      "summary": "灣仔六國酒店 Le Menu 西餐廳在 Klook 推出 12 月 21 日新一輪快閃，12/21 傍晚 6 時開賣至 12/27，用餐期延至 2027 年 3 月 31 日。冬日盛宴 4 小時自助晚餐（2 小時加額外多送 2 小時）連無限暢飲，成人 HK$488 起、長者 HK$388 起、小童 HK$298 起，低至 44 折（comparetiger 12/15 按 Klook 方案頁核實原價 HK$1,096）。菜式包括波士頓龍蝦、加拿大雪花蟹腳、扣鮑魚、佛跳牆、威靈頓牛柳。與 11 月已收錄的 54 折聖誕輪次屬不同開售期及使用期的新一輪，實際價格與供應以 Klook 官方頁面為準。",
-      "highlights": [
-        "12/21 18:00 Klook 開賣至 12/27，用餐即日至 2027/3/31",
-        "4 小時自助晚餐連無限暢飲，低至 44 折，成人 HK$488 起（原價 HK$1,096）",
-        "長者 HK$388 起、小童 HK$298 起；已包原價加一服務費",
-        "冬日盛宴：龍蝦、扣鮑魚、佛跳牆、雪花蟹腳、威靈頓牛柳",
-        "comparetiger 12/15 核實：節慶日期（12/24、25、31）為 HK$828，以 Klook 即時報價為準"
-      ],
-      "url": "https://www.klook.com/zh-HK/activity/54415-the-place-cordis-hong-kong",
-      "sourceLabel": "Big Fun Trip 香港自助餐總表（12/21 更新）＋comparetiger 12/15 核實原價",
-      "sourceUrl": "https://www.bigfuntrip.com/buffet",
-      "tags": [
-        "44折",
-        "自助晚餐",
-        "六國酒店",
-        "冬日盛宴",
-        "Klook快閃",
-        "12/21開賣"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "flight-peach-osaka-specialsale-20261225",
-      "category": "flight",
-      "title": "樂桃 Peach 大阪聖誕 Special Sale：單程 HK$300 起，來回連稅 HK$1,438 起，12/27 23:59 截",
-      "subtitle": "官方 Sale 頁在線 · 發售 12/24 12:00–12/27 23:59 · 出發 2026/12/29–2027/3/18 · 不收燃油附加費",
-      "route": "香港出發 · 大阪關西（MM064／MM063 指定航班 HK$300 起）",
-      "priceLabel": "來回連稅 HK$1,438 起；單程 Minimum Promo HK$300 起／Standard Promo HK$780 起",
-      "priceValue": 1438,
-      "originalLabel": "一般航班單程 HK$550 起（來回連稅 HK$1,688 起）；Standard Promo 包 1 件 20kg 寄艙行李，單程 HK$780 起",
-      "endsAt": "2026-12-27T23:59:00+08:00",
-      "period": "發售期間 2026-12-24 12:00 至 12-27 23:59（HKT）；有效出發日期 2026-12-29 至 2027-03-18。HK$300 優惠票價去程限 2027-02-10 至 02-19 MM064、回程限 2027-02-01 至 02-09 MM063，來回其中一程為 HK$550；其他航班單程 HK$550 起（2027-01-05 至 03-18）。官方列明不另收燃油特別附加費，但須另繳機場服務费等費用，且票價依機位浮動、售完即止。一切以樂桃航空官方即時報價為準。",
-      "summary": "樂桃航空香港站推出「Peach Special Sale」，12 月 24 日中午 12 時開賣至 12 月 27 日晚上 11 時 59 分，香港飛大阪關西單程 Minimum Promo 低至 HK$300，MeetHK 實測來回連稅 HK$1,438 起，低於 HK$1,600 門檻。HK$300 票價只適用於指定去程 MM064（2/10–2/19）或回程 MM063（2/1–2/9），另一程為 HK$550；其餘航班單程 HK$550 起。想包 1 件 20kg 寄艙行李可選 Standard Promo，單程 HK$780 起。官方明確不收燃油附加費，但機場服務費另計，票價及適用日子以樂桃官網即時報價為準。",
-      "highlights": [
-        "官方 Sale 頁發售 12/24 12:00–12/27 23:59（HKT），出發 2026/12/29–2027/3/18",
-        "來回連稅 HK$1,438 起（MeetHK 引官方 Sale 價；單程 HK$300＋HK$550）",
-        "HK$300 限去程 MM064（2/10–2/19）或回程 MM063（2/1–2/9），另一程 HK$550",
-        "不另收燃油特別附加費；機場服務費另計，Minimum 票價不包寄艙行李及選位",
-        "Standard Promo 單程 HK$780 起，包 1 件 20kg 寄艙行李及揀位"
-      ],
-      "url": "https://www.flypeach.com/hk/um/specials/sale/sale",
-      "sourceLabel": "樂桃航空香港官方 Peach Special Sale 頁＋MeetHK 12/23 報導",
-      "sourceUrl": "https://www.meethk.com/166908/",
-      "tags": [
-        "機票快閃",
-        "大阪",
-        "日本",
-        "Peach",
-        "樂桃",
-        "12/27截"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
     {
       "id": "dining-cordis-theplace-bogo-20261222",
       "category": "dining",
@@ -196,7 +56,7 @@ window.DEAL_DATA = {
         "12/22開賣"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -234,7 +94,7 @@ window.DEAL_DATA = {
         "12/22開賣"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -269,7 +129,7 @@ window.DEAL_DATA = {
         "12/22開賣"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -305,7 +165,7 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -341,7 +201,7 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -377,7 +237,7 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -411,7 +271,7 @@ window.DEAL_DATA = {
         "酒店"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -448,7 +308,7 @@ window.DEAL_DATA = {
         "12/24開賣"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -483,8 +343,8 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-lukkwok-lemenu-xmas-20261122",
@@ -519,8 +379,8 @@ window.DEAL_DATA = {
         "無限暢飲"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-kowloonhotel-harbourview-xmas-20261121",
@@ -555,8 +415,8 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-shnewdazhong-whitecrab-20261122",
@@ -591,8 +451,8 @@ window.DEAL_DATA = {
         "蟹粉"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-harbourplaza8degrees-xmas-buffet-20261122",
@@ -627,7 +487,7 @@ window.DEAL_DATA = {
         "5折"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -664,7 +524,7 @@ window.DEAL_DATA = {
         "生蠔"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -700,7 +560,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 7,
+      "daysLeft": 6,
       "status": "active"
     },
     {
@@ -737,7 +597,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 7,
+      "daysLeft": 6,
       "status": "active"
     },
     {
@@ -774,7 +634,7 @@ window.DEAL_DATA = {
         "預告場"
       ],
       "sample": false,
-      "daysLeft": 7,
+      "daysLeft": 6,
       "status": "active"
     },
     {
@@ -810,7 +670,7 @@ window.DEAL_DATA = {
         "預告場"
       ],
       "sample": false,
-      "daysLeft": 7,
+      "daysLeft": 6,
       "status": "active"
     },
     {
@@ -846,7 +706,7 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 9,
+      "daysLeft": 8,
       "status": "active"
     },
     {
@@ -883,7 +743,7 @@ window.DEAL_DATA = {
         "冬日暖身"
       ],
       "sample": false,
-      "daysLeft": 24,
+      "daysLeft": 23,
       "status": "active"
     },
     {
@@ -919,7 +779,7 @@ window.DEAL_DATA = {
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 35,
+      "daysLeft": 34,
       "status": "active"
     },
     {
@@ -955,7 +815,7 @@ window.DEAL_DATA = {
         "冬日暖身"
       ],
       "sample": false,
-      "daysLeft": 35,
+      "daysLeft": 34,
       "status": "active"
     },
     {
@@ -991,7 +851,7 @@ window.DEAL_DATA = {
         "蛇王芬"
       ],
       "sample": false,
-      "daysLeft": 42,
+      "daysLeft": 41,
       "status": "active"
     },
     {
@@ -1028,7 +888,7 @@ window.DEAL_DATA = {
         "東瀛の味"
       ],
       "sample": false,
-      "daysLeft": 94,
+      "daysLeft": 93,
       "status": "active"
     },
     {
@@ -7655,6 +7515,146 @@ window.DEAL_DATA = {
         "海鮮",
         "佐敦",
         "KKday"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-leetung-dimsun-duck-buffet-20261219",
+      "category": "dining",
+      "title": "利東集團 180 分鐘懷舊點心片皮鴨放題 HK$99／位（原價 HK$198，5 折），每位送原隻鮑魚灌湯餃或大閘蟹",
+      "subtitle": "KKday 12/21 15:00 開搶 · 預訂至 12/27 · 12/23 起適用 · 利東軒／利榮軒／利龍軒多店",
+      "venue": "利東集團旗下酒樓（利東軒、利榮軒、利龍軒等全港多間分店）",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%88%A9%E6%9D%B1%E8%BB%92%20%E9%A6%99%E6%B8%AF%20%E9%85%92%E6%A8%93",
+      "priceLabel": "懷舊點心片皮鴨放題 HK$99／位（原價 HK$198）；雞煲火鍋點心放題午市 HK$128／位（原價 HK$256，5 折）；送約三兩大閘蟹放題 HK$148／位（原價 HK$248）",
+      "priceValue": 99,
+      "originalLabel": "點心片皮鴨放題原價 HK$198／位、小童 HK$108／位；HK$99／位＝5 折；雞煲火鍋放題原價 HK$256／位，HK$128／位＝5 折",
+      "discountPct": 50,
+      "endsAt": "2026-12-27T23:59:00+08:00",
+      "period": "KKday 預訂期 2026-12-21 15:00 至 2026-12-27 23:59；使用日期 2026-12-23 起（12/19–22 不適用），須最少提前 2 天預訂。點心片皮鴨放題另收每位加一 HK$12.8 及茶芥 HK$15；雞煲火鍋放題另收每位醬油費 HK$15 及加一，均於餐廳現場支付。利龍軒分店不設自助吧台。",
+      "summary": "利東集團旗下多間酒樓在 KKday 推出新一輪 180 分鐘放題快閃，12 月 21 日下午 3 時開搶，預訂至 12 月 27 日，12 月 23 日起可使用。最抵是懷舊點心片皮鴨放題，成人 HK$99／位（原價 HK$198，5 折），數十款即叫即蒸手工點心配金陵片皮鴨無限任食，每位另送原隻鮑魚灌湯餃一盅；另設送大閘蟹版本 HK$148／位。雞煲火鍋點心放題午市 5 折 HK$128／位，每檯送京典片皮鴨，晚市及宵夜升級送海鮮拼盤、走地雞任食及飲品任飲。與 10 月已收錄的利榮軒 HK$88 輪次屬不同開售期及產品的新一輪，一切以 KKday 官方頁面為準。",
+      "highlights": [
+        "12/21 15:00 KKday 開搶，預訂至 12/27 23:59，12/23 起適用（12/19–22 不適用）",
+        "點心片皮鴨放題 HK$99／位＝5 折（原價 HK$198），每位送鮑魚灌湯餃；送大閘蟹版 HK$148／位",
+        "雞煲火鍋點心放題午市 HK$128／位＝5 折（原價 HK$256），晚市／宵夜送海鮮拼盤及飲品任飲",
+        "180 分鐘任食，須最少提前 2 天預訂；現場另收加一及茶芥／醬油費"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/547080",
+      "sourceLabel": "U Lifestyle 港生活（12/18 新文）＋KKday 官方產品頁 547080",
+      "sourceUrl": "https://hk.ulifestyle.com.hk/activity/detail/20125290",
+      "tags": [
+        "5折",
+        "點心放題",
+        "片皮鴨",
+        "大閘蟹",
+        "KKday快閃",
+        "12/21開搶"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-harlan-tst-seafood-bogo-20261219",
+      "category": "dining",
+      "title": "尖沙咀 The ONE 高空海景 Harlan's 海鮮半自助午餐買一送一 HK$318／2 位（人均 HK$159，5 折），270 度維港景色",
+      "subtitle": "KKday 12/21 15:00 開搶 · 預訂至 12/27 · 2027/1/4–1/31 適用 · 四式晚市套餐同時買一送一",
+      "venue": "尖沙咀彌敦道 100 號 The ONE 19 樓 Harlan's",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Harlan%27s%20The%20ONE%20%E5%B0%96%E6%B2%99%E5%92%80%20%E5%BD%8C%E6%95%A6%E9%81%93100%E8%99%9F",
+      "priceLabel": "海鮮半自助午餐買一送一 HK$318／2 位（人均 HK$159）；高空海景四式晚市套餐買一送一 HK$888／2 位（人均 HK$444）",
+      "priceValue": 159,
+      "originalLabel": "半自助午餐原價 HK$318／位、四式晚市套餐原價 HK$888／位；HK$159／位及 HK$444／位均為 5 折",
+      "discountPct": 50,
+      "endsAt": "2026-12-27T23:59:00+08:00",
+      "period": "KKday 預訂期 2026-12-21 15:00 至 2026-12-27 23:59；半自助午餐適用 2027-01-04 至 2027-01-31，每次最少預訂 2 位；四式晚市套餐每位送飲品一杯（原價 HK$108）。另須於現場支付每位原價加一服務費（午餐 HK$31.8／晚市 HK$88.8）。",
+      "summary": "尖沙咀 The ONE 19 樓高空海景餐廳 Harlan's 首次納入本站，在 KKday 推出新一輪買一送一快閃，12 月 21 日下午 3 時開搶，預訂至 12 月 27 日。海鮮半自助午餐買一送一 HK$318／2 位（人均 HK$159，原價 HK$318／位，5 折），海鮮頭盤任食配主菜及自助沙律甜品吧；高空海景四式晚市套餐買一送一 HK$888／2 位（人均 HK$444，5 折），每位送飲品一杯。餐廳位處 19 樓，可享 270 度維港夜景。2027 年 1 月 4 日至 31 日適用。現場另收原價加一服務費，一切以 KKday 官方頁面為準。",
+      "highlights": [
+        "12/21 15:00 KKday 開搶，預訂至 12/27 23:59，2027/1/4–1/31 適用",
+        "海鮮半自助午餐買一送一 HK$318／2 位＝人均 HK$159（原價 HK$318／位，5 折）",
+        "四式晚市套餐買一送一 HK$888／2 位＝人均 HK$444（5 折），每位送飲品一杯",
+        "The ONE 19 樓 270 度維港高空海景；現場另收每位原價加一服務費"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/286402",
+      "sourceLabel": "U Lifestyle 港生活（12/18 新文）＋KKday 官方產品頁 286402",
+      "sourceUrl": "https://hk.ulifestyle.com.hk/activity/detail/20125290",
+      "tags": [
+        "買一送一",
+        "5折",
+        "高空海景",
+        "自助午餐",
+        "KKday快閃",
+        "尖沙咀"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-lukkwok-lemenu-flash44-20261221",
+      "category": "dining",
+      "title": "灣仔六國酒店 Le Menu Klook 快閃低至 44 折：4 小時自助晚餐 HK$488 起（原價 HK$1,096），連無限暢飲",
+      "subtitle": "Klook 12/21 18:00 開賣 · 預訂至 12/27 · 即日至 2027/3/31 適用 · 冬日盛宴龍蝦／扣鮑魚／佛跳牆",
+      "venue": "灣仔告士打道 72 號六國酒店 1 樓 Le Menu 西餐廳",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%85%AD%E5%9C%8B%E9%85%92%E5%BA%97%20Le%20Menu%20%E7%81%A3%E4%BB%94%E5%91%8A%E5%A3%AB%E6%89%93%E9%81%9372%E8%99%9F",
+      "priceLabel": "【低至 44 折】4 小時自助晚餐（2 小時＋額外多送 2 小時）連無限暢飲：成人 HK$488 起、長者 HK$388 起、小童 HK$298 起",
+      "priceValue": 488,
+      "originalLabel": "自助晚餐原價 HK$1,096／位（comparetiger 12/15 按 Klook 方案頁核實）；HK$488 起約為 44 折。comparetiger 同次核實：2027/1/2–3 為 HK$618，12/19–21、23、27 為 HK$668，12/24、25、31 為 HK$828",
+      "discountPct": 56,
+      "endsAt": "2026-12-27T23:59:00+08:00",
+      "period": "Klook 12/21 18:00 開賣至 12/27 23:59；用餐日期即日至 2027/3/31，按各方案適用日子。小童為 3–11 歲、長者為 60 歲或以上；生日月份惠顧送迷你蛋糕（須最少提前 3 天預訂）；惠顧自助晚餐可享免費泊車（18:00–22:00，受條款約束）。價錢已包括原價加一服務費。實際價格、供應日子及名額以 Klook 官方頁面即時顯示為準。",
+      "summary": "灣仔六國酒店 Le Menu 西餐廳在 Klook 推出 12 月 21 日新一輪快閃，12/21 傍晚 6 時開賣至 12/27，用餐期延至 2027 年 3 月 31 日。冬日盛宴 4 小時自助晚餐（2 小時加額外多送 2 小時）連無限暢飲，成人 HK$488 起、長者 HK$388 起、小童 HK$298 起，低至 44 折（comparetiger 12/15 按 Klook 方案頁核實原價 HK$1,096）。菜式包括波士頓龍蝦、加拿大雪花蟹腳、扣鮑魚、佛跳牆、威靈頓牛柳。與 11 月已收錄的 54 折聖誕輪次屬不同開售期及使用期的新一輪，實際價格與供應以 Klook 官方頁面為準。",
+      "highlights": [
+        "12/21 18:00 Klook 開賣至 12/27，用餐即日至 2027/3/31",
+        "4 小時自助晚餐連無限暢飲，低至 44 折，成人 HK$488 起（原價 HK$1,096）",
+        "長者 HK$388 起、小童 HK$298 起；已包原價加一服務費",
+        "冬日盛宴：龍蝦、扣鮑魚、佛跳牆、雪花蟹腳、威靈頓牛柳",
+        "comparetiger 12/15 核實：節慶日期（12/24、25、31）為 HK$828，以 Klook 即時報價為準"
+      ],
+      "url": "https://www.klook.com/zh-HK/activity/54415-the-place-cordis-hong-kong",
+      "sourceLabel": "Big Fun Trip 香港自助餐總表（12/21 更新）＋comparetiger 12/15 核實原價",
+      "sourceUrl": "https://www.bigfuntrip.com/buffet",
+      "tags": [
+        "44折",
+        "自助晚餐",
+        "六國酒店",
+        "冬日盛宴",
+        "Klook快閃",
+        "12/21開賣"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "flight-peach-osaka-specialsale-20261225",
+      "category": "flight",
+      "title": "樂桃 Peach 大阪聖誕 Special Sale：單程 HK$300 起，來回連稅 HK$1,438 起，12/27 23:59 截",
+      "subtitle": "官方 Sale 頁在線 · 發售 12/24 12:00–12/27 23:59 · 出發 2026/12/29–2027/3/18 · 不收燃油附加費",
+      "route": "香港出發 · 大阪關西（MM064／MM063 指定航班 HK$300 起）",
+      "priceLabel": "來回連稅 HK$1,438 起；單程 Minimum Promo HK$300 起／Standard Promo HK$780 起",
+      "priceValue": 1438,
+      "originalLabel": "一般航班單程 HK$550 起（來回連稅 HK$1,688 起）；Standard Promo 包 1 件 20kg 寄艙行李，單程 HK$780 起",
+      "endsAt": "2026-12-27T23:59:00+08:00",
+      "period": "發售期間 2026-12-24 12:00 至 12-27 23:59（HKT）；有效出發日期 2026-12-29 至 2027-03-18。HK$300 優惠票價去程限 2027-02-10 至 02-19 MM064、回程限 2027-02-01 至 02-09 MM063，來回其中一程為 HK$550；其他航班單程 HK$550 起（2027-01-05 至 03-18）。官方列明不另收燃油特別附加費，但須另繳機場服務费等費用，且票價依機位浮動、售完即止。一切以樂桃航空官方即時報價為準。",
+      "summary": "樂桃航空香港站推出「Peach Special Sale」，12 月 24 日中午 12 時開賣至 12 月 27 日晚上 11 時 59 分，香港飛大阪關西單程 Minimum Promo 低至 HK$300，MeetHK 實測來回連稅 HK$1,438 起，低於 HK$1,600 門檻。HK$300 票價只適用於指定去程 MM064（2/10–2/19）或回程 MM063（2/1–2/9），另一程為 HK$550；其餘航班單程 HK$550 起。想包 1 件 20kg 寄艙行李可選 Standard Promo，單程 HK$780 起。官方明確不收燃油附加費，但機場服務費另計，票價及適用日子以樂桃官網即時報價為準。",
+      "highlights": [
+        "官方 Sale 頁發售 12/24 12:00–12/27 23:59（HKT），出發 2026/12/29–2027/3/18",
+        "來回連稅 HK$1,438 起（MeetHK 引官方 Sale 價；單程 HK$300＋HK$550）",
+        "HK$300 限去程 MM064（2/10–2/19）或回程 MM063（2/1–2/9），另一程 HK$550",
+        "不另收燃油特別附加費；機場服務費另計，Minimum 票價不包寄艙行李及選位",
+        "Standard Promo 單程 HK$780 起，包 1 件 20kg 寄艙行李及揀位"
+      ],
+      "url": "https://www.flypeach.com/hk/um/specials/sale/sale",
+      "sourceLabel": "樂桃航空香港官方 Peach Special Sale 頁＋MeetHK 12/23 報導",
+      "sourceUrl": "https://www.meethk.com/166908/",
+      "tags": [
+        "機票快閃",
+        "大阪",
+        "日本",
+        "Peach",
+        "樂桃",
+        "12/27截"
       ],
       "sample": false,
       "daysLeft": 0,

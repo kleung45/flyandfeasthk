@@ -1,7 +1,7 @@
 {
   "meta": {
     "note": "日本高性價比酒店推介資料庫。收錄鐵律：(1) 每間必須有可引用的來源網頁明確寫出 Google 評分（最好連評論數）；兩個來源評分矛盾即跳過；查不到評分不收錄，絕不自行評分或估算。(2) 地址須為門牌級。(3) 價位只寫來源有講的數字並標明查價日期；酒店房價浮動，頁面一律註明以訂房平台即時報價為準。(4)「性價比」以可量化硬指標判斷（Google 評分／距車站步行時間／評論數規模／房型與設施亮點），非編輯主觀評選。評分會浮動，ratingCheckedAt 記錄核對日期，出發前請以 Google Map 即時顯示為準。與 store.json（優惠）、japan.json（美食）分開管理，由 build_pages.py 讀取產生 /japan/hotels/ 專欄。",
-    "updated": "2026-12-24",
+    "updated": "2026-12-28",
     "minRating": 4.3,
     "rotation": [
       "大阪",
@@ -9,18 +9,18 @@
       "東京",
       "金澤",
       "札幌",
-      "廣島",
       "松山",
-      "沖繩",
       "名古屋",
       "福岡",
       "仙台",
       "高松",
       "橫濱",
-      "神戶"
+      "神戶",
+      "廣島",
+      "沖繩"
     ],
     "pricePolicy": "價格一律標示「參考價＋查價日期」，並註明以訂房平台即時報價為準；未見可靠公開參考價者，不列數字，只寫「以訂房平台即時報價為準」。",
-    "rotationNote": "2026-12-24：神戶新增 2 間（多美迎神戶元町天然溫泉 4.4／1,239、雷姆普拉斯神戶三宮 4.4／860），神戶 2→4、關西 6→8。兩間均以多源同分核實：Dormy Inn 用 Wanderlog From Google（4.4／1,239）＋OPEN桑神戶表（Google 4.4）；remm Plus 用 Google Maps 商家卡（4.4／860）＋Wanderlog From Google（4.4／818）＋OPEN桑（4.4）＋bigfang（4.4）。跳過：大和 Roynet 神戶三宮 PREMIER（OPEN桑 4.3 vs dpmm 4.4，兩源矛盾）；神戶廣場 West／KOKO／Konigs-Krone／Royal Park Canvas（Google 4.2 未達門檻）；元町東急 REI（3.9）；東方飯店已收錄。rotation 已把神戶移到末位；廣島（5）與沖繩（5）仍屬最少，下輪優先。"
+    "rotationNote": "2026-12-28：廣島新增 1 間（廣島 Granvia South Gate 4.6／195，Open桑 2026-12-10 查價 TWD 3,560／2 位大人），廣島 5→6；沖繩新增 1 間（那霸格蘭康索爾飯店 4.5／438），沖繩 5→6。Granvia South Gate 三源同分：Google Maps 商家卡 4.6／195＋StayVersus From Google 4.6／371＋OPEN桑 Google 4.6，車站直結 1 分鐘、30㎡ 雙床房、連通房最多 6 人、14:00 入住；格蘭康索爾三源同分：bigfang Google 表 4.5／438＋travelpark Google 4.5＋mimigo Google 4.5，縣廳前站約 5 分鐘、全室浴廁分離、46㎡ 四床連通房、1 樓洗烘衣機。跳過：HOTEL COLLECTIVE 嘉新酒店（bigfang／愛旅誌 Google 4.5 vs travelruru 專文 Google 4.6，矛盾）；JR Kyushu Blossom 那霸（bigfang 4.4 vs travelpark／travelruru 4.5，矛盾）；沖繩逸之彩（dannypingu 4.6 vs travelruru 4.5／4.3，矛盾）；西南大飯店（bigfang 4.7 vs dannypingu 4.6，矛盾）；WeBase 廣島（OPEN桑 4.4 vs Google Maps 4.3，矛盾）；Dormy Inn 廣島（Klook／Ctrip 4.4 無明確 Google 標示）；宮島菊乃家（宮島棧橋步行 17 分鐘，車站硬指標偏弱）。rotation 已把廣島／沖繩移到末位；京都（2）、東京（3）、金澤（2）仍為最少，下輪優先。"
   },
   "hotels": [
     {
@@ -1949,6 +1949,66 @@
       "sourceLabel": "Google Maps 商家卡（4.4／860）＋Wanderlog place 頁（From Google 4.4／818）＋OPEN桑《2026神戶住宿推薦》（Google 4.4）＋bigfang",
       "sourceUrl": "https://wanderlog.com/place/details/4428669",
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "jp-hiroshima-granvia-south-gate",
+      "name": "廣島 Granvia South Gate（Hotel Granvia Hiroshima South Gate／グランビア広島 南ゲート）",
+      "nameEn": "Hotel Granvia Hiroshima South Gate",
+      "city": "廣島",
+      "area": "南區松原町（JR 廣島站直結約 1 分鐘，路面電車月台直結）",
+      "type": "車站直結高層酒店",
+      "highlight": "廣島站與路面電車月台雙直結，30㎡ 高級雙床房、連通房最多住 6 人，下午 2 時入住",
+      "rating": 4.6,
+      "reviews": 195,
+      "ratingCheckedAt": "2026-12-28",
+      "priceBand": "Open桑 2026-12-10 查詢：平日一晚約 TWD 3,560（2 位大人、12–5 月參考），以訂房平台即時報價為準",
+      "address": "広島県広島市南区松原町2-37",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%93%E3%82%A2%E5%BA%83%E5%B3%B6%20%E5%8D%97%E3%82%B2%E3%83%BC%E3%83%88%20%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%BA%83%E5%B3%B6%E5%B8%82%E5%8D%97%E5%8C%BA%E6%9D%BE%E5%8E%9F%E7%94%BA2-37",
+      "blurb": "與 JR 廣島站同路面電車月台直接連通，落雨唔使出站就到。高級雙床房 30㎡、兩張 110cm 床，連通房最多 6 人，入住時間下午 2 時比一般酒店早；7 樓自助早餐 6:30 開始。Google 評分、評論規模、車站 1 分鐘同房型設施四項硬指標全部撳得住。",
+      "valuePoints": [
+        "Google 評分 4.6（Google Maps 商家卡 4.6／195 則、StayVersus From Google 4.6／371 則、OPEN桑廣島住宿表 Google 4.6——三源同分；評論數為不同快照）。",
+        "與 JR 廣島站直結步行約 1 分鐘，並直結路面電車月台（OPEN桑；StayVersus 記最近車站 110 m、步行 2 分鐘）。",
+        "高級雙床房 30㎡，配兩張 110cm 床、可住 2–3 人；連通房最多住 6 人（OPEN桑）。",
+        "下午 2 時入住，比一般飯店早 1 小時；7 樓自助早餐 6:30 開始、9:30 前進場（OPEN桑）。"
+      ],
+      "tips": [
+        "館內沒有投幣洗衣機，亦無自家停車場，需使用合作停車場。",
+        "7 樓早餐大人 4,700 日圓，OPEN桑評為偏貴，可考慮外出食。",
+        "房間沒有瓶裝水，每層製冰機旁可裝飲用水；房間空調偏敏感，OPEN桑建議設 24 度以下。"
+      ],
+      "sourceLabel": "OPEN桑《2027廣島住宿推薦》（Google 4.6／5、地址、車站、房型、2026-12-10 查價）＋Google Maps 商家卡（4.6／195）＋StayVersus（From Google 4.6／371、110 m／2 min walk）",
+      "sourceUrl": "https://tahokkaido.com/hiroshima-hotels-review#h1",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "jp-naha-grand-consort",
+      "name": "那霸格蘭康索爾飯店（Hotel GrandConsort Naha／ﾎﾃﾙ グﾗﾝ ｺﾝｿﾙﾄ 那覇）",
+      "nameEn": "Hotel GrandConsort Naha",
+      "city": "沖繩",
+      "area": "那霸市松尾（單軌縣廳前站步行約 5–6 分鐘，國際通入口約 3–5 分鐘）",
+      "type": "市區商務／連通房酒店",
+      "highlight": "縣廳前站約 5 分鐘，全室浴廁分離，46㎡ 四床連通房，1 樓投幣洗烘衣機",
+      "rating": 4.5,
+      "reviews": 438,
+      "ratingCheckedAt": "2026-12-28",
+      "priceBand": "以訂房平台即時報價為準（收錄時未見標明查價日期的可靠公開參考價，故不列數字）",
+      "address": "沖縄県那覇市松尾1丁目18-25",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20GrandConsort%20Naha%20%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E6%9D%BE%E5%B0%BE1%E4%B8%81%E7%9B%AE18-25",
+      "blurb": "2022 年開業，行去單軌縣廳前站約 5 分鐘、國際通入口約 3–5 分鐘，鬧中取靜。全室浴廁分離、浴缸有獨立淋浴區；四人同行可揀 46㎡ 兩間相連嘅四床連通房。1 樓有投幣洗烘衣機（房內電視可睇空機），Club 房型包雞尾酒時光，櫃台有會講中文嘅人員。",
+      "valuePoints": [
+        "Google 評分 4.5／438 則評論（bigfang《2026那霸住宿》Google＋Agoda 表，評論截自 2026/01；travelpark 與 mimigo 亦列 Google 4.5——三源同分）。",
+        "單軌縣廳前站步行約 5 分鐘（bigfang 記 350 m；okinawatrip／travelpark 記 5–6 分鐘），國際通入口步行約 3–5 分鐘。",
+        "全室浴廁分離、浴缸旁設獨立淋浴空間；標準雙人房 16–18㎡、雙床房 23㎡，另有 46㎡ 四床連通房（travelpark／okinawatrip）。",
+        "1 樓設 3 台投幣洗烘衣機，房間電視可查空機狀態；Club 樓層設雞尾酒時光，另有公共休息室免費飲品（okinawatrip／bigfang）。"
+      ],
+      "tips": [
+        "由縣廳前站過嚟有一段緩坡，拖大型行李或帶長輩可搭車到門口。",
+        "標準雙人房偏細，兩件大行李箱未必攤得開；四人同行直接揀 46㎡ 連通房。",
+        "機械式停車塔一晚 1,650 日圓，大車可能入不到；自駕要預留取車時間。"
+      ],
+      "sourceLabel": "bigfang《2026那霸住宿》Google 評分表（Google 4.5／438，截自 2026/01）＋travelpark（Google 4.5）＋mimigo（Google 4.5／5.0）＋okinawatrip 實勘頁（地址、設施、交通）",
+      "sourceUrl": "https://www.bigfang.tw/?p=242030",
+      "addedAt": "2026-12-28"
     }
   ]
 }

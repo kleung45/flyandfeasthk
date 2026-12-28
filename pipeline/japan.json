@@ -1,13 +1,11 @@
 {
   "meta": {
     "note": "日本美食專欄資料庫。每筆須有可查證的 Google Maps 評分來源（第三方公開網站引用 Google 資料並附出處）、地址與城市。評分會浮動，ratingCheckedAt 記錄核對日期；出發前請以 Google Map 即時顯示為準。與 store.json（優惠）分開管理，由 build_pages.py 讀取產生 /japan/ 專欄。",
-    "updated": "2026-12-24",
+    "updated": "2026-12-28",
     "minRating": 4.2,
     "rotation": [
-      "松山",
       "高知",
       "高松",
-      "京都",
       "仙台",
       "橫濱",
       "札幌",
@@ -18,9 +16,11 @@
       "大阪",
       "神戶",
       "金澤",
-      "福岡"
+      "福岡",
+      "松山",
+      "京都"
     ],
-    "rotationNote": "2026-12-24：福岡新增 2 間（もつ鍋 田しゅう 福岡大名本店 4.7／2,486、博多味処 水炊き いろは 本店 4.3／1,108），福岡 8→10、九州 8→10。田しゅう用 Google Maps 商家卡（4.7／2,486）＋Restaurant Guru（Google 4.7／2,223）＋Wanderlog（From Google 4.7／2,414）三源同分；いろは用 Google Maps 商家卡（4.3／1,108）＋Restaurant Guru（Google 4.3／1,065）＋FooTinder（4.3／1,076）三源同分。跳過：牛もつ鍋 おおいし 住吉店（Wanderlog From Google 4.4 vs mimitable 4.7，矛盾）；Denkosekka（只有 Restaurant Guru 單一 Google 4.3 源）；Sushi Murasaki（4.5／281 評論數偏細）；もつなべ虎福堂（單一源）。rotation 已把福岡移到末位；松山／高知／高松（四國）與京都仍屬最少，下輪可試京都或四國（四國多市已多次證 4.3+ 極少）。"
+    "rotationNote": "2026-12-28：松山新增 2 間（天ぷら ご天 4.9／5,138、からあげ食堂 ごいち まつちか店 4.7／1,480），松山 2→4、四國 7→9；京都新增 2 間（麺屋 猪一 離れ 4.4／2,617、和牛牛排 はふう 本店 4.5／1,172），京都 2→4、關西 13→15。四間均多源同分核實：ご天用 Restaurant Guru（明示 Google 4.9／5,138）＋rockpin（4.9／6,172）；ごいち まつちか用 Restaurant Guru（明示 Google 4.7／1,480）＋rockpin（4.7／1,795），並與大街道本店分開；猪一 離れ用 Google Maps 商家卡（4.4／2,617 等多個快照）＋bigfang Google 表（4.4／2,311）；はふう 本店用 Wanderlog From Google（4.5／1,172）＋Restaurant Guru（明示 Google 4.5／1,145）＋KyotoGetaways（4.5／1,157）。跳過：三味洪庵 京都本店（mimitable 4.8 vs Wanderlog Google 4.5，矛盾）；餃子處 高辻亮昌 本店（bigfang Google 4.4 vs mimitable 4.5，矛盾）；お好み焼 喜樂 清水五條坂店（分支資料不一致，未同分店交叉確認）。rotation 已把松山／京都移到末位；高知（2）與高松（1）仍為最少，下輪優先四國餘下城市。"
   },
   "eats": [
     {
@@ -2016,6 +2016,102 @@
       "sourceLabel": "Google Maps 商家卡（4.3／1,108）＋Restaurant Guru（Google 4.3／1,065 votes）＋FooTinder（Google 4.3／1,076）",
       "sourceUrl": "https://it.restaurantguru.com/Iroha-Fukuoka-2",
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "jp-matsuyama-tempura-goten",
+      "name": "天ぷら ご天（松山天婦羅御天）",
+      "nameEn": "Tempura Goten",
+      "city": "松山",
+      "area": "湊町（伊予鐵松山市站共構・まつちかタウン地下街 B1F，步行約 1–3 分鐘）",
+      "cuisine": "天婦羅定食",
+      "signature": "現炸蝦、魷魚、茄子、蓮藕天婦羅；ご天定食配久萬高原米飯、明太子與漬物無限續",
+      "rating": 4.9,
+      "reviews": 5138,
+      "ratingCheckedAt": "2026-12-28",
+      "priceRange": "每人約 JPY 1,000–1,999（Restaurant Guru／Tabelog 標示）",
+      "address": "愛媛県松山市湊町5丁目1-1 まつちかタウン内 B1F",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E3%81%B7%E3%82%89%20%E3%81%94%E5%A4%A9%20%E6%84%9B%E5%AA%9B%E7%9C%8C%E6%9D%BE%E5%B1%B1%E5%B8%82%E6%B9%8A%E7%94%BA5%E4%B8%81%E7%9B%AE1-1%20%E3%81%BE%E3%81%A4%E3%81%A1%E3%81%8B%E3%82%BF%E3%82%A6%E3%83%B3%E5%86%85%20B1F",
+      "blurb": "喺伊予鐵松山市站共構嘅まつちかタウン地下街 B1F，全店 18 席吧檯，師傅喺你面前現點現炸，蝦、魷魚、時蔬逐件上枱；配埋久萬高原米、明太子同漬物任添，千円左右食到高水準天婦羅，難怪 Google 累積逾五千則評價仍保 4.9。",
+      "tips": [
+        "只設 18 個吧檯座位、不設預約，假日同正餐時段要攞整理券排隊；平日下午 14:00 後或 17:30 前通常較少人。",
+        "每日 11:00–21:00（L.O. 約 20:30–20:45），不定期休息，出發前睇官網或 IG 公告。",
+        "天婦羅可配天汁，亦可揀橘子鹽、抹茶鹽、烤鹽三種鹽。"
+      ],
+      "sourceLabel": "Restaurant Guru place 頁（明示「Google users awarded the rating of 4.9 to this spot」；Google 4.9／5,138）＋rockpin（4.9／6,172）＋Tabelog（地址、營業時間、預算）",
+      "sourceUrl": "https://de.restaurantguru.com/%E5%A4%A9%E3%81%B7%E3%82%89-%E3%81%94%E5%A4%A9-Matsuyama",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "jp-matsuyama-goichi-matsuchika",
+      "name": "からあげ食堂 ごいち まつちか店（唐揚食堂 Goichi 松地下街店）",
+      "nameEn": "Karaage Shokudo Goichi Matsuchika",
+      "city": "松山",
+      "area": "湊町（伊予鐵松山市站・まつちかタウン地下街 B1F；與大街道本店為不同分店）",
+      "cuisine": "唐揚炸雞・雞南蠻定食",
+      "signature": "雞南蠻定食、醬油／鹽味活力唐揚、半半（Half & Half）拼盤，白飯與味噌湯可續",
+      "rating": 4.7,
+      "reviews": 1480,
+      "ratingCheckedAt": "2026-12-28",
+      "priceRange": "每人約 JPY 1–1,000（Restaurant Guru 標示；實際以店內餐牌為準）",
+      "address": "愛媛県松山市湊町5丁目1-1 まつちかタウン内 B1F",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%82%89%E3%81%82%E3%81%92%E9%A3%9F%E5%A0%82%20%E3%81%94%E3%81%84%E3%81%A1%20%E3%81%BE%E3%81%A4%E3%81%A1%E3%81%8B%20%E6%84%9B%E5%AA%9B%E7%9C%8C%E6%9D%BE%E5%B1%B1%E5%B8%82%E6%B9%8A%E7%94%BA5%E4%B8%81%E7%9B%AE1-1",
+      "blurb": "松山市站地下街嘅炸雞定食名店，同大街道本店分開經營；雞南蠻配塔塔醬、醬油唐揚鹹香脆身，可以揀「半半」一次試兩款，白飯同味噌湯任添，千円有找，係松山站周邊最抵食嘅一餐。",
+      "tips": [
+        "呢間係まつちか（松山市站）分店，唔好同大街道 3-1-2 本店撈亂；兩者地址同評分不同。",
+        "每日 11:00–21:00，現炸需等約 20–25 分鐘，趕車要預留時間。",
+        "店內座位偏少且尖峰較嘈，Restaurant Guru 標明支援外帶。"
+      ],
+      "sourceLabel": "Restaurant Guru place 頁（明示「As for the Google rating, this spot received 4.7」；Google 4.7／1,480）＋rockpin（4.7／1,795）",
+      "sourceUrl": "https://restaurantguru.com/amp/Goichi-Fried-Chicken-Matsuchika-Matsuyama-2",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "jp-kyoto-menya-inoichi-hanare",
+      "name": "麺屋 猪一 離れ（Men-ya Inoichi Hanare）",
+      "nameEn": "Men-ya Inoichi Hanare",
+      "city": "京都",
+      "area": "下京區泉正寺町（地下鉄四条站 5 號出口步行約 4 分鐘）",
+      "cuisine": "拉麵（和牛／海鮮高湯）",
+      "signature": "白醬油魚介高湯配炙烤 A5 和牛薄片與現刨鰹節；豬肉燒賣、蝦肉雲吞",
+      "rating": 4.4,
+      "reviews": 2617,
+      "ratingCheckedAt": "2026-12-28",
+      "priceRange": "每人約 JPY 1,000–1,999（日本拉麵指南／Meiten Gourmet 標示）",
+      "address": "京都府京都市下京区泉正寺町463 ルネ丸高 1F",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%BA%BA%E5%B1%8B%20%E7%8C%AA%E4%B8%80%20%E9%9B%A2%E3%82%8C%20%E4%BA%AC%E9%83%BD%E5%BA%9C%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%8B%E4%BA%AC%E5%8C%BA%E6%B3%89%E6%AD%A3%E5%AF%BA%E7%94%BA463",
+      "blurb": "京都人氣拉麵「豬一」嘅姐妹店，落喺四条站附近嘅細巷，全店 16 席吧檯。用魚介高湯配炙烤 A5 和牛薄片同現刨鰹節，層次比一般醬油拉麵更豐富；曾入選米其林指南推介，亦連續入選 Tabelog 拉麵百名店。",
+      "tips": [
+        "每天早上開始發放整理券，熱門時段可能要等 1 小時以上；避開 12:00–13:00 同 18:00–19:00 會慳時間。",
+        "每日 11:00–14:30、17:30–21:00；湯底賣完會提早收工，出發前睇官方 X @inoichi_kyoto。",
+        "座位只得 16 席，不設預約，只得吧檯。"
+      ],
+      "sourceLabel": "Google Maps 商家卡（4.4／2,617，另快照 2,641／2,666／2,607）＋bigfang《京都美食》Google 表（4.4／2,311，2026/03）＋日本拉麵指南（地址、交通）",
+      "sourceUrl": "https://maps.app.goo.gl/rCSh9TGpuzUMYWzo6",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "jp-kyoto-hafuu-honten",
+      "name": "和牛牛排 はふう 本店（Wagyu Steak Hafuu Honten）",
+      "nameEn": "Wagyu Steak Hafuu Honten",
+      "city": "京都",
+      "area": "中京區笹屋町（京都御苑一帶，近烏丸丸太町／丸太町）",
+      "cuisine": "和牛牛排・洋食",
+      "signature": "和牛牛排套餐、和牛炸肉三文治（Cutlet Sandwich）、時令前菜與甜點",
+      "rating": 4.5,
+      "reviews": 1172,
+      "ratingCheckedAt": "2026-12-28",
+      "priceRange": "每人約 JPY 10,000（Restaurant Guru 標示；屬中高價，實際以官網／餐牌為準）",
+      "address": "京都府京都市中京区笹屋町471-1",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wagyu%20Steak%20Hafuu%20Honten%20%E4%BA%AC%E9%83%BD%E5%BA%9C%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%AD%E4%BA%AC%E5%8C%BA%E7%AC%B9%E5%B1%8B%E7%94%BA471-1",
+      "blurb": "老字號肉舖轉型嘅和牛牛排本店，藏喺京都御苑旁嘅安靜住宅區，離熱門觀光街一段距離。開放式廚房即煎即上，和牛炸肉三文治亦係網民常推；以呢個質素嚟講，午餐時段嘅性價比尤其突出，逢星期三休息。",
+      "tips": [
+        "逢星期三固定休息；午餐 11:30–13:30 L.O.、晚餐 17:30–21:30 L.O.（官網標示），建議提前預約 075-257-1581。",
+        "另有「はふう 翔鸛園」分店（左京区），菜式與價格相同，本店偏日式安靜氛圍。",
+        "屬中高價和牛餐廳，預算有限可揀午餐套餐。"
+      ],
+      "sourceLabel": "Wanderlog place 頁（From Google 4.5／1,172；Tripadvisor 4.5／780）＋Restaurant Guru（明示「Google users ... 4.5」；Google 4.5／1,145）＋KyotoGetaways（4.5／1,157 Google reviews）＋官網 hafuu.com",
+      "sourceUrl": "https://wanderlog.com/zh/place/details/114921",
+      "addedAt": "2026-12-28"
     }
   ]
 }
