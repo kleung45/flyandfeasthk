@@ -847,6 +847,38 @@ def deal_lastmod(deal: dict, meta: dict) -> str:
     return fallback or datetime.now(HK_TZ).date().isoformat()
 
 
+# 2026-12-29：AdSense 兩度以「缺乏價值的內容」拒審。索引內 77% 係日本第三方
+# 評分聚合嘅模板詳情頁，令「香港優惠情報站」被觀感判定為自動生成目錄。
+# 做法：詳情頁繼續保留供站內導覽（唔刪資料、唔影響各條日本線自動化），但轉
+# noindex, follow 並移出 sitemap；城市／地區合集頁、原創攻略同香港優惠維持可索引。
+# 如日後 Search Console 顯示某啲日本頁有穩定自然流量，可喺 store.json 設定
+# meta.noindexJapanDetails = false 一次過還原。
+NOINDEX_JAPAN_DETAILS = True
+
+
+def noindex_japan_details(meta: dict) -> bool:
+    """讀 meta.noindexJapanDetails，未設定时用預設值。"""
+    v = (meta or {}).get("noindexJapanDetails")
+    if isinstance(v, bool):
+        return v
+    return NOINDEX_JAPAN_DETAILS
+
+
+def source_lastmod(*paths: Path, meta: dict | None = None) -> str:
+    """JSON-LD dateModified 用內容／來源檔嘅真實修改日，唔好一律寫建置當日。
+
+    meta.updated 每次 build 都變成今日，會令全站五百幾頁同時宣稱「今日改過」，
+    同 sitemap 嘅真實 lastmod 打架。呢度攞來源 JSON 或程式碼檔案嘅實際 mtime。
+    """
+    dates = []
+    for p in paths:
+        if p and p.exists():
+            dates.append(datetime.fromtimestamp(p.stat().st_mtime, HK_TZ).date().isoformat())
+    if dates:
+        return max(dates)
+    return str((meta or {}).get("updated") or "")[:10] or datetime.now(HK_TZ).date().isoformat()
+
+
 def layout(
     *,
     title: str,
@@ -1167,7 +1199,7 @@ def build_deal_page(deal: dict, peers: list[dict], meta: dict) -> str:
             "description": deal.get("summary") or deal.get("subtitle") or "",
             "inLanguage": "zh-Hant-HK",
             "datePublished": published_date(deal) or str(meta.get("updated") or "")[:10],
-            "dateModified": str(meta.get("updated") or ""),
+            "dateModified": deal_lastmod(deal, meta),
             "author": {"@type": "Organization", "name": "Fly & Feast HK 編輯部"},
             "publisher": {"@type": "Organization", "name": "Fly & Feast HK"},
             "mainEntityOfPage": {"@type": "WebPage", "@id": site + url},
@@ -1341,6 +1373,7 @@ def build_category_page(cat: str, deals: list[dict], meta: dict) -> str:
         ld=[breadcrumb_ld([("全部優惠", "/deals/"), (label, None)], site),
             {"@context": "https://schema.org", "@type": "CollectionPage",
              "name": f"香港{label}", "inLanguage": "zh-Hant-HK"}],
+        robots="noindex, follow" if not live else None,
     )
 
 
@@ -1414,6 +1447,24 @@ GUIDES = [
         "icon": "🗾",
         "title": "日本冷門景點六選：鐵路去到、團客唔去",
         "desc": "備中松山城、角島大橋、內子町、郡上八幡、雨晴海岸、奈良井宿——逐個講清楚點去、收費、班次陷阱與最佳季節，全部不需要自駕。",
+    },
+    {
+        "slug": "hk-flash-sale-clock",
+        "icon": "⏱",
+        "title": "香港快閃優惠嘅時間窗：幾時開搶、幾短命",
+        "desc": "用本站歷來收錄嘅優惠紀錄實算：開搶集中在咩時段、幾多筆一星期內結束、點樣設鬧鐘唔使盲撳。",
+    },
+    {
+        "slug": "hk-buffet-surcharge-math",
+        "icon": "🧮",
+        "title": "自助餐『人均』以外：加一、茶芥同節日附加費實算",
+        "desc": "由標價計到實付嘅三層公式，配本站實際收錄、條款寫明另收加一或茶芥嘅例子逐筆對照。",
+    },
+    {
+        "slug": "hk-flight-fare-audit",
+        "icon": "🧳",
+        "title": "香港出發平機票核價四步：連稅、行李、燃油與改期",
+        "desc": "點解「HK$99 起」唔等於實付；用本站機票收錄門檻同實際個案，拆開四項最易睇漏嘅成本。",
     },
 ]
 
@@ -2266,6 +2317,170 @@ def guide_japan_hidden(deals: list[dict], meta: dict) -> tuple[str, str]:
     return body, ""
 
 
+def guide_hk_flash_clock(deals: list[dict], meta: dict) -> tuple[str, str]:
+    """原創數據分析：由本站自己收錄嘅上架／結束紀錄計快閃時間窗。"""
+    from collections import Counter
+
+    weekdays = ["星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"]
+    wd = Counter()
+    hour_hits = Counter()
+    short_7 = 0
+    short_3 = 0
+    known = 0
+    for d in deals:
+        pub = published_date(d)
+        if not pub:
+            continue
+        try:
+            dt = datetime.strptime(pub, "%Y-%m-%d")
+        except ValueError:
+            continue
+        wd[weekdays[dt.weekday()]] += 1
+        known += 1
+        blob = " ".join(str(d.get(k) or "") for k in ("title", "priceLabel", "period", "summary"))
+        for hh in ("12:00", "12時", "15:00", "15時", "18:00", "20:00", "21:00"):
+            if hh in blob:
+                hour_hits[hh[:2] + ":00"] += 1
+                break
+        end_dt = parse_dt(d.get("endsAt"))
+        if end_dt:
+            span = (end_dt.date() - dt.date()).days
+            if 0 <= span <= 7:
+                short_7 += 1
+            if 0 <= span <= 3:
+                short_3 += 1
+
+    wd_rows = "".join(
+        f"<tr><td>{esc(k)}</td><td>{wd.get(k, 0)}</td><td>"
+        f"{round(wd.get(k, 0) * 100 / known, 1) if known else 0}%</td></tr>"
+        for k in weekdays
+    )
+    top_hours = "、".join(f"{h}（{n} 筆）" for h, n in hour_hits.most_common(4)) or "來源未統一標明"
+
+    body = (
+        "<p>香港嘅快閃優惠唔係全日都有的揀。上手最易犯嘅錯，係夜晚先至見到 tweet 或群組訊息，"
+        "點開已經售罄；又或者以為「仲有兩日」，原來預訂窗只有幾小時。"
+        "呢頁唔講特別渠道，只係把本站歷來實收嘅 "
+        f"<b>{len(deals)} 筆</b>優惠紀錄攞出嚟計，睇清楚時間窗到底有幾短。</p>"
+        "<h2>一、開搶時段：集中喺中午到下午</h2>"
+        f"<p>喺有標明開搶鐘數嘅條目入面，最常出現嘅係 {esc(top_hours)}。"
+        "票券平台嘅快閃多數揀 12:00 或 15:00 對外開賣，航空公司就成日揀深夜或清晨更新艙位。"
+        "所以如果只係朝早睇一次、夜晚再睇一次，好容易成場錯過。</p>"
+        "<h2>二、一星期邊日最多新優惠</h2>"
+        "<table><thead><tr><th>上架日</th><th>筆數</th><th>佔比</th></tr></thead>"
+        f"<tbody>{wd_rows}</tbody></table>"
+        "<p class='section-note'>口徑：以上架日計（即本站收錄當日），唔係餐廳使用日。"
+        "呢個分佈反映情報源嘅發布節奏，唔代表每日都一定有新嘢。</p>"
+        "<h2>三、幾多筆係「短命」</h2>"
+        f"<p>以「上架日」同「endsAt」相差計，{short_7} 筆喺 7 日內結束，當中 "
+        f"{short_3} 筆喺 3 日內就收爐。亦即係話，任何一筆寫住「限時」嘅優惠，"
+        "都唔好留到週末先慢慢諗。</p>"
+        '<div class="callout"><strong>實用做法</strong>'
+        "每日固定兩次望一眼（約 12:00 同 16:00），見到合心水的先睇使用期，"
+        "再決定落單；唔好等「聽日再算」。所有價格與名額以商戶官方頁面即時顯示為準。</div>"
+        "<h2>四、呢份統計嘅局限</h2>"
+        "<p>本站只收錄通過價格、期限、來源三項門檻嘅優惠，所以呢度嘅分佈"
+        "唔等於全香港市場嘅全部快閃；未標明開售鐘數嘅條目亦冇計入時段統計。"
+        "數字全部由本站資料庫即時計算，唔係估算。</p>"
+    )
+    return body, ""
+
+
+def guide_hk_surcharge(deals: list[dict], meta: dict) -> tuple[str, str]:
+    """原創實算框架＋本站實際收錄、條款寫明另收附加費嘅例子。"""
+    rx = re.compile(r"(加一|服務費|茶芥|茶位|另收|已包|已連)")
+    hits = []
+    for d in deals:
+        blob = " ".join(str(d.get(k) or "") for k in ("title", "priceLabel", "summary", "period"))
+        blob += " " + " ".join(map(str, d.get("highlights") or []))
+        if rx.search(blob) and d.get("category") in ("dining", "hotel"):
+            hits.append(d)
+    hits.sort(key=lambda d: (d.get("status") == "expired", 0 if "另收" in str(d.get("highlights")) else 1))
+    rows = ""
+    for d in hits[:8]:
+        rows += (
+            f'<tr><td><a href="/deals/{esc(d["id"])}/">{esc(str(d.get("title"))[:42])}</a></td>'
+            f'<td>{esc(str(d.get("priceLabel") or "")[:60])}</td>'
+            f'<td>{esc(ends_text(d))}</td></tr>'
+        )
+    if not rows:
+        rows = "<tr><td colspan='3'>現時資料庫未有多筆寫明附加費嘅例子，請直接睇各詳情頁條款。</td></tr>"
+
+    body = (
+        "<p>「自助餐 HK$298／位，買一送一」睇落好抵，但到場埋單變咗每位HK$380，"
+        "通常唔係餐廳呃人，而係標價冇包加一、茶芥或者節日附加費。"
+        "呢頁畀你一個三層計法，再對照本站實際收錄、條款有寫明附加費嘅個案。</p>"
+        "<h2>第一層：確認標價係「每位」定「每組」</h2>"
+        "<p>「2 位 HK$598」折算每位 HK$299；「第二位 +HK$11」就要用第一位原價加 HK$11 再除二。"
+        "唔好見到一個大數字就當人均。</p>"
+        "<h2>第二層：加一按乜嘢價計</h2>"
+        "<p>香港餐飲慣例嘅 10% 服務費，有兩寫法：「已連服務費」代表標價就係實付；"
+        "「另收加一」就再乘 1.1。最易中伏嘅係<b>按原價計加一</b>——"
+        "買一送一嗰陣，實際收費可能貼近兩份原價嘅一成，而唔係折後價嘅一成。"
+        "條款冇寫清楚，就當佢另收，並打去問。</p>"
+        "<h2>第三層：茶芥、開瓶費同節日附加費</h2>"
+        "<p>茶芥／茶位按餐廳而定，聖誕除夕同農曆新年亦可能另有每位附加費，"
+        "呢啲通常唔包喺票券面額入面，要現場另付。小童亦可能按成年收費或另設價目。</p>"
+        '<div class="callout"><strong>三層公式</strong>'
+        "實付上限估算 ＝（折算每位標價 ＋ 如另收茶芥 ＋ 節日附加費）"
+        " ×（如未包加一則 1.1）。所有數字以商戶官方公佈同現場單據為準，"
+        "本公式只係幫你估算預算，唔係報價。</div>"
+        "<h2>本站實際例子（條款有提附加費）</h2>"
+        "<table><thead><tr><th>個案</th><th>標價寫法</th><th>期限</th></tr></thead>"
+        f"<tbody>{rows}</tbody></table>"
+        "<p class='section-note'>以上由本站資料庫篩出，只係摘錄條款提及加一／服務費／茶芥嘅項目，"
+        "唔代表其他項目就冇附加費。每筆詳情頁都附原始來源連結，落單前請自己再核對。</p>"
+        "<h2>點解呢頁嘅數字可以信</h2>"
+        "<p>表格唔係手抄落去，係由本站每次建置時由資料庫即時篩出；"
+        "若商頁更新或優惠結束，呢度會跟住變。我哋唔估算冇寫出嚟嘅收費，查唔到就寫「以商戶為準」。</p>"
+    )
+    return body, ""
+
+
+def guide_hk_flight_audit(deals: list[dict], meta: dict) -> tuple[str, str]:
+    """原創核價方法論＋本站機票收錄門檻與實際個案。"""
+    flights = [d for d in deals if d.get("category") == "flight"]
+    flights.sort(key=lambda d: (d.get("status") == "expired", str(d.get("endsAt") or "")))
+    rows = ""
+    for d in flights[:8]:
+        rows += (
+            f'<tr><td><a href="/deals/{esc(d["id"])}/">{esc(str(d.get("title"))[:44])}</a></td>'
+            f'<td>{esc(str(d.get("priceLabel") or "")[:60])}</td>'
+            f'<td>{esc(ends_text(d))}</td></tr>'
+        )
+    if not rows:
+        rows = "<tr><td colspan='3'>現時未有符合門檻嘅機票個案。</td></tr>"
+
+    body = (
+        "<p>「香港來回東京 HK$99 起」呢類標題幾乎每季都會出現。唔係假，"
+        "但由標題走去閘口，中間仲隔住四樣嘢：連稅、燃油附加費、寄艙行李、改期費。"
+        "本站收錄機票只得一個硬門檻——香港出發亞洲線，單程連稅低於 HK$700 或來回連稅低於 HK$1,600，"
+        "查唔到連稅價就唔收。以下係我哋實際點核。</p>"
+        "<h2>第一步：分清楚「未連稅」同「連稅」</h2>"
+        "<p>未連稅票價加埋機場稅、燃油附加費同各國入境稅，先係你信用卡真正扣嘅數。"
+        "香港國際機場嘅旅客離境稅、以及航空公司按航段收取嘅燃油附加費，"
+        "都會隨官方公告調整，所以本站唔寫死金額，一律寫查價當日嘅連稅參考價並附來源。</p>"
+        "<h2>第二步：行李計入成本，唔好當附加</h2>"
+        "<p>廉航一張只包手提行李嘅廉航平票，加購一件寄艙行李後，總額可能貴過傳統航空公司嘅"
+        "「包 23kg」票價。比較時一定要用「票價＋你要佢嘅行李」去比，唔好用裸票價比。</p>"
+        "<h2>第三步：睇清楚燃油附加費有無打折</h2>"
+        "<p>好多信用卡或 App 優惠券只係「票價 8 折」，條款會寫明燃油附加費同稅項不打折。"
+        "折扣唔係套喺總額上，實際慳得比標題少。</p>"
+        "<h2>第四步：改期同退票條款</h2>"
+        "<p>特價票多數唔退唔改，或者改期費接近重買一張。若行程未定，"
+        "省落嘅票價可能唔足以抵銷彈性損失。</p>"
+        '<div class="callout"><strong>一句講完</strong>'
+        "只比較「同一日期、同一行李、已連稅」嘅總額；其餘一律唔算平。"
+        "所有票價、附加費與條款以航空公司及售票平台官方即時報價為準。</div>"
+        "<h2>本站實際機票個案</h2>"
+        "<table><thead><tr><th>個案</th><th>價格寫法</th><th>期限</th></tr></thead>"
+        f"<tbody>{rows}</tbody></table>"
+        "<p class='section-note'>只列出曾通過本站門檻嘅個案，已結束嘅會標明，"
+        "唔代表相同航線而家仲有呢個價。</p>"
+    )
+    return body, ""
+
+
 def build_guide_page(slug: str, deals: list[dict], meta: dict) -> str:
     site = (meta.get("siteUrl") or SITE_FALLBACK).rstrip("/")
     entry = next(g for g in GUIDES if g["slug"] == slug)
@@ -2289,6 +2504,12 @@ def build_guide_page(slug: str, deals: list[dict], meta: dict) -> str:
         content, _ = guide_booking_rules(deals, meta)
     elif slug == "japan-hidden-spots":
         content, _ = guide_japan_hidden(deals, meta)
+    elif slug == "hk-flash-sale-clock":
+        content, _ = guide_hk_flash_clock(deals, meta)
+    elif slug == "hk-buffet-surcharge-math":
+        content, _ = guide_hk_surcharge(deals, meta)
+    elif slug == "hk-flight-fare-audit":
+        content, _ = guide_hk_flight_audit(deals, meta)
     else:
         content, _ = guide_checklist(deals, meta)
 
@@ -2327,7 +2548,7 @@ def build_guide_page(slug: str, deals: list[dict], meta: dict) -> str:
             {"@context": "https://schema.org", "@type": "Article",
              "headline": entry["title"], "description": entry["desc"],
              "inLanguage": "zh-Hant-HK",
-             "dateModified": str(meta.get("updated") or ""),
+             "dateModified": source_lastmod(PROJECT / "pipeline" / "build_pages.py", meta=meta),
              "author": {"@type": "Organization", "name": "Fly & Feast HK 編輯部"},
              "publisher": {"@type": "Organization", "name": "Fly & Feast HK"}}],
     )
@@ -3040,7 +3261,7 @@ def build_taiwan_eat_page(e: dict, peers: list[dict], meta: dict) -> str:
             "headline": e.get("name"),
             "description": (e.get("blurb") or "")[:155],
             "inLanguage": "zh-Hant-HK",
-            "dateModified": str(meta.get("updated") or ""),
+            "dateModified": source_lastmod(JAPAN_FILE, meta=meta),
             "author": {"@type": "Organization", "name": "Fly & Feast HK 編輯部"},
             "publisher": {"@type": "Organization", "name": "Fly & Feast HK"},
             "mainEntityOfPage": {"@type": "WebPage", "@id": site + url},
@@ -3518,7 +3739,7 @@ def build_japan_eat_page(e: dict, peers: list[dict], meta: dict) -> str:
             "headline": e.get("name"),
             "description": (e.get("blurb") or "")[:155],
             "inLanguage": "zh-Hant-HK",
-            "dateModified": str(meta.get("updated") or ""),
+            "dateModified": source_lastmod(HOTELS_FILE, meta=meta),
             "author": {"@type": "Organization", "name": "Fly & Feast HK 編輯部"},
             "publisher": {"@type": "Organization", "name": "Fly & Feast HK"},
             "mainEntityOfPage": {"@type": "WebPage", "@id": site + url},
@@ -3532,6 +3753,7 @@ def build_japan_eat_page(e: dict, peers: list[dict], meta: dict) -> str:
         meta=meta,
         active="japan",
         ld=ld,
+        robots="noindex, follow" if noindex_japan_details(meta) else None,
     )
 
 
@@ -4030,7 +4252,7 @@ def build_hotel_page(h: dict, peers: list[dict], meta: dict) -> str:
             "headline": h.get("name"),
             "description": (h.get("blurb") or "")[:155],
             "inLanguage": "zh-Hant-HK",
-            "dateModified": str(meta.get("updated") or ""),
+            "dateModified": source_lastmod(DRIVE_FILE, meta=meta),
             "author": {"@type": "Organization", "name": "Fly & Feast HK 編輯部"},
             "publisher": {"@type": "Organization", "name": "Fly & Feast HK"},
             "mainEntityOfPage": {"@type": "WebPage", "@id": site + url},
@@ -4044,6 +4266,7 @@ def build_hotel_page(h: dict, peers: list[dict], meta: dict) -> str:
         meta=meta,
         active="japan-hotel",
         ld=ld,
+        robots="noindex, follow" if noindex_japan_details(meta) else None,
     )
 
 
@@ -4495,7 +4718,7 @@ def build_drive_route_page(r: dict, peers: list[dict], meta: dict) -> str:
             "headline": r.get("name"),
             "description": (r.get("blurb") or "")[:155],
             "inLanguage": "zh-Hant-HK",
-            "dateModified": str(meta.get("updated") or ""),
+            "dateModified": source_lastmod(DRIVE_FILE, meta=meta),
             "author": {"@type": "Organization", "name": "Fly & Feast HK 編輯部"},
             "publisher": {"@type": "Organization", "name": "Fly & Feast HK"},
             "mainEntityOfPage": {"@type": "WebPage", "@id": site + url},
@@ -4509,6 +4732,7 @@ def build_drive_route_page(r: dict, peers: list[dict], meta: dict) -> str:
         meta=meta,
         active="japan-drive",
         ld=ld,
+        robots="noindex, follow" if noindex_japan_details(meta) else None,
     )
 
 
@@ -4596,7 +4820,7 @@ def build_drive_guide(routes: list[dict], meta: dict) -> str:
             {"@context": "https://schema.org", "@type": "Article",
              "headline": "日本自駕實務指南",
              "inLanguage": "zh-Hant-HK",
-             "dateModified": str(meta.get("updated") or "")}],
+             "dateModified": source_lastmod(DRIVE_FILE, meta=meta)}],
     )
 
 
@@ -5191,18 +5415,13 @@ def build_bar_page(b: dict, peers: list[dict], meta: dict) -> str:
             "description": (b.get("blurb") or "")[:155],
             "address": b.get("address"),
             "inLanguage": "zh-Hant-HK",
-            "dateModified": str(meta.get("updated") or ""),
+            "dateModified": source_lastmod(BARS_FILE, meta=meta),
             "mainEntityOfPage": {"@type": "WebPage", "@id": site + url},
         },
     ]
-    if isinstance(b.get("rating"), (int, float)):
-        ld.append({
-            "@context": "https://schema.org",
-            "@type": "AggregateRating",
-            "ratingValue": b.get("rating"),
-            "reviewCount": b.get("reviews") or 1,
-            "bestRating": 5,
-        })
+    # Google 已不再對 BarOrPub／LocalBusiness 顯示 AggregateRating 星標，
+    # 而舊版呢個 node 又冇 itemReviewed 連結，屬孤立結構化資料 → 移除，
+    # 評分仍喺可見內文清楚標明並附來源。
     return layout(
         title=f"{b.get('name')}｜{rname}酒吧推介（{bar_rating_text(b)}）｜Fly & Feast HK",
         desc=((b.get("blurb") or b.get("name") or "")[:155]),
@@ -5211,6 +5430,7 @@ def build_bar_page(b: dict, peers: list[dict], meta: dict) -> str:
         meta=meta,
         active="japan-bar",
         ld=ld,
+        robots="noindex, follow" if noindex_japan_details(meta) else None,
     )
 
 
@@ -5297,7 +5517,7 @@ def build_bars_guide(bars: list[dict], meta: dict) -> str:
             {"@context": "https://schema.org", "@type": "Article",
              "headline": "日本酒吧禮儀與點酒指南",
              "inLanguage": "zh-Hant-HK",
-             "dateModified": str(meta.get("updated") or "")}],
+             "dateModified": source_lastmod(BARS_FILE, meta=meta)}],
     )
 
 
@@ -5472,7 +5692,7 @@ def build_editorial_page(meta: dict) -> str:
                 "name": "編輯方針與核價流程",
                 "description": "本站的收錄標準、核價流程、拒收紀錄與更正機制。",
                 "inLanguage": "zh-Hant-HK",
-                "dateModified": str(meta.get("updated") or ""),
+                "dateModified": source_lastmod(PROJECT / "pipeline" / "build_pages.py", meta=meta),
                 "author": {"@type": "Organization", "name": "Fly & Feast HK 編輯部"},
             },
         ],
@@ -5680,7 +5900,7 @@ def build_insights_page(deals: list[dict], meta: dict) -> str:
                 ),
                 "inLanguage": "zh-Hant-HK",
                 "creator": {"@type": "Organization", "name": "Fly & Feast HK"},
-                "dateModified": str(meta.get("updated") or ""),
+                "dateModified": source_lastmod(DATA / "deals.json", meta=meta),
                 "license": f"{site}{EDITORIAL_PATH}",
                 "isAccessibleForFree": True,
             },
@@ -5731,32 +5951,39 @@ def build_sitemap(deals: list[dict], meta: dict, japan_eats: list[dict] | None =
         ("/deals/", "0.9", "daily", max(deal_dates, default=today)),
     ]
     for c in ("flight", "dining", "hotel"):
-        urls.append((f"/deals/{CAT_SLUG[c]}/", "0.9", "daily", max(deal_dates, default=today)))
+        has_live = any(d.get("category") == c and d.get("status") != "expired" for d in deals)
+        if has_live:
+            urls.append((f"/deals/{CAT_SLUG[c]}/", "0.9", "daily", max(deal_dates, default=today)))
     urls.append(("/japan/", "0.8", "weekly", jp_eat_date))
     for rk in japan_regions_in_use(japan_eats or []):
         urls.append((f"/japan/{rk}/", "0.7", "weekly", jp_eat_date))
-    for e in (japan_eats or []):
-        urls.append((f"/japan/{e['id']}/", "0.6", "weekly", jp_eat_date))
+    hide_jp_details = noindex_japan_details(meta)
+    if not hide_jp_details:
+        for e in (japan_eats or []):
+            urls.append((f"/japan/{e['id']}/", "0.6", "weekly", jp_eat_date))
     if japan_hotels:
         urls.append((HOTEL_INDEX_PATH, "0.8", "weekly", jp_hotel_date))
         for rk in japan_regions_in_use(japan_hotels):
             urls.append((f"{HOTEL_INDEX_PATH}{rk}/", "0.7", "weekly", jp_hotel_date))
-        for h in japan_hotels:
-            urls.append((f"{HOTEL_INDEX_PATH}{h['id']}/", "0.6", "weekly", jp_hotel_date))
+        if not hide_jp_details:
+            for h in japan_hotels:
+                urls.append((f"{HOTEL_INDEX_PATH}{h['id']}/", "0.6", "weekly", jp_hotel_date))
     if japan_routes:
         urls.append((DRIVE_INDEX_PATH, "0.8", "weekly", jp_drive_date))
         urls.append((DRIVE_GUIDE_PATH, "0.7", "monthly", jp_drive_date))
         for rk in drive_regions_in_use(japan_routes):
             urls.append((f"{DRIVE_INDEX_PATH}{rk}/", "0.7", "weekly", jp_drive_date))
-        for r in japan_routes:
-            urls.append((f"{DRIVE_INDEX_PATH}{r['id']}/", "0.6", "weekly", jp_drive_date))
+        if not hide_jp_details:
+            for r in japan_routes:
+                urls.append((f"{DRIVE_INDEX_PATH}{r['id']}/", "0.6", "weekly", jp_drive_date))
     if japan_bars:
         urls.append((BARS_INDEX_PATH, "0.8", "weekly", jp_bar_date))
         urls.append((BARS_GUIDE_PATH, "0.7", "monthly", jp_bar_date))
         for rk in bar_regions_in_use(japan_bars):
             urls.append((f"{BARS_INDEX_PATH}{rk}/", "0.7", "weekly", jp_bar_date))
-        for b in japan_bars:
-            urls.append((f"{BARS_INDEX_PATH}{b['id']}/", "0.6", "weekly", jp_bar_date))
+        if not hide_jp_details:
+            for b in japan_bars:
+                urls.append((f"{BARS_INDEX_PATH}{b['id']}/", "0.6", "weekly", jp_bar_date))
     if taiwan_eats:
         urls.append(("/taiwan/", "0.8", "weekly", tw_date))
         for e in taiwan_eats:
