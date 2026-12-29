@@ -36,6 +36,8 @@ import shutil
 import statistics
 import sys
 import urllib.parse
+
+import guides_data
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -864,6 +866,22 @@ def noindex_japan_details(meta: dict) -> bool:
     return NOINDEX_JAPAN_DETAILS
 
 
+# 2026-12-29：第二批整固。日本／中國台灣嘅「按 Google 評分自動排序」目錄頁
+# （分區／入境／酒店／自駕／酒吧／台灣餐厅合集）同屬第三方評分聚合，
+# 繼續保留供站內導覽但 noindex, follow 並移出 sitemap；原創攻略與
+# /japan/drive/guide/、/japan/bars/guide/ 兩篇原創長文維持可索引。
+# 設 meta.noindexDirectoryPages = false 即可一次過還原。
+NOINDEX_DIRECTORY_PAGES = True
+
+
+def noindex_directory_pages(meta: dict) -> bool:
+    """讀 meta.noindexDirectoryPages，未設定时用預設值。"""
+    v = (meta or {}).get("noindexDirectoryPages")
+    if isinstance(v, bool):
+        return v
+    return NOINDEX_DIRECTORY_PAGES
+
+
 def source_lastmod(*paths: Path, meta: dict | None = None) -> str:
     """JSON-LD dateModified 用內容／來源檔嘅真實修改日，唔好一律寫建置當日。
 
@@ -1465,6 +1483,23 @@ GUIDES = [
         "icon": "🧳",
         "title": "香港出發平機票核價四步：連稅、行李、燃油與改期",
         "desc": "點解「HK$99 起」唔等於實付；用本站機票收錄門檻同實際個案，拆開四項最易睇漏嘅成本。",
+    },    {
+        "slug": "hk-deal-window-audit",
+        "icon": "⏳",
+        "title": "由全站收錄紀錄睇香港快閃嘅時間窗：幾時開、幾時死",
+        "desc": "用本站資料庫即時計出截止月份分佈、由上架到截止嘅中位數日數，分清楚預訂期同使用期，避開過期先至後悔。",
+    },
+    {
+        "slug": "hk-bogo-headcount-math",
+        "icon": "👥",
+        "title": "買一送一唔一定最抵：2 人、3 人、4 人嘅人均分界",
+        "desc": "拆解買一送一、買二送一、買二送二同「第二位加價」喺唔同人數下嘅計法，附本站進行中個案對照。",
+    },
+    {
+        "slug": "hk-dining-price-bands",
+        "icon": "📊",
+        "title": "香港自助餐每人幾多先算抵？由全站餐飲個案睇價位分佈",
+        "desc": "由本站資料庫即時計算四分位數與價位分佈，解釋點解中位數唔等於抵，並俾出三步計實付上限。",
     },
 ]
 
@@ -2510,6 +2545,12 @@ def build_guide_page(slug: str, deals: list[dict], meta: dict) -> str:
         content, _ = guide_hk_surcharge(deals, meta)
     elif slug == "hk-flight-fare-audit":
         content, _ = guide_hk_flight_audit(deals, meta)
+    elif slug in guides_data.GUIDES_DATA_SLUGS:
+        content, _ = guides_data.render(slug, deals, meta, {
+            "esc": esc, "hk_num": hk_num, "per_head": per_head,
+            "ends_text": ends_text, "published_date": published_date,
+            "parse_dt": parse_dt,
+        })
     else:
         content, _ = guide_checklist(deals, meta)
 
@@ -3150,6 +3191,7 @@ def build_taiwan_index(eats: list[dict], meta: dict) -> str:
         path="/taiwan/",
         body=body,
         meta=meta,
+        robots="noindex, follow" if noindex_directory_pages(meta) else None,
         active="taiwan",
         ld=[breadcrumb_ld([("中國台灣美食", None)], site),
             {"@context": "https://schema.org", "@type": "CollectionPage",
@@ -3275,6 +3317,7 @@ def build_taiwan_eat_page(e: dict, peers: list[dict], meta: dict) -> str:
         meta=meta,
         active="taiwan",
         ld=ld,
+         robots="noindex, follow" if noindex_directory_pages(meta) else None,
     )
 
 
@@ -3437,6 +3480,7 @@ def build_japan_region_page(rkey: str, pool: list[dict], meta: dict) -> str:
         body=body,
         meta=meta,
         active="japan",
+        robots="noindex, follow" if noindex_directory_pages(meta) else None,
         ld=[breadcrumb_ld([("日本美食", "/japan/"), (rname, None)], site),
             {"@context": "https://schema.org", "@type": "CollectionPage",
              "name": f"日本美食專欄：{rname}", "inLanguage": "zh-Hant-HK"}],
@@ -3653,6 +3697,7 @@ def build_japan_index(eats: list[dict], meta: dict) -> str:
         path="/japan/",
         body=body,
         meta=meta,
+        robots="noindex, follow" if noindex_directory_pages(meta) else None,
         active="japan",
         ld=[breadcrumb_ld([("日本美食", None)], site),
             {"@context": "https://schema.org", "@type": "CollectionPage",
@@ -4072,6 +4117,7 @@ def build_hotels_index(hotels: list[dict], meta: dict) -> str:
         path="/japan/hotels/",
         body=body,
         meta=meta,
+        robots="noindex, follow" if noindex_directory_pages(meta) else None,
         active="japan-hotel",
         ld=[breadcrumb_ld([("日本酒店推介", None)], site),
             {"@context": "https://schema.org", "@type": "CollectionPage",
@@ -4154,6 +4200,7 @@ def build_hotel_region_page(rkey: str, pool: list[dict], meta: dict) -> str:
         path=f"{HOTEL_INDEX_PATH}{rkey}/",
         body=body,
         meta=meta,
+        robots="noindex, follow" if noindex_directory_pages(meta) else None,
         active="japan-hotel",
         ld=[breadcrumb_ld([("日本酒店推介", HOTEL_INDEX_PATH), (rname, None)], site),
             {"@context": "https://schema.org", "@type": "CollectionPage",
@@ -4586,6 +4633,7 @@ def build_drive_index(routes: list[dict], meta: dict) -> str:
         path=DRIVE_INDEX_PATH,
         body=body,
         meta=meta,
+        robots="noindex, follow" if noindex_directory_pages(meta) else None,
         active="japan-drive",
         ld=[breadcrumb_ld([("日本自駕遊", None)], site),
             {"@context": "https://schema.org", "@type": "CollectionPage",
@@ -4637,6 +4685,7 @@ def build_drive_region_page(rkey: str, pool: list[dict], meta: dict) -> str:
         path=f"{DRIVE_INDEX_PATH}{rkey}/",
         body=body,
         meta=meta,
+        robots="noindex, follow" if noindex_directory_pages(meta) else None,
         active="japan-drive",
         ld=[breadcrumb_ld([("日本自駕遊", DRIVE_INDEX_PATH), (rname, None)], site),
             {"@context": "https://schema.org", "@type": "CollectionPage",
@@ -5282,6 +5331,7 @@ def build_bars_index(bars: list[dict], meta: dict) -> str:
         path=BARS_INDEX_PATH,
         body=body,
         meta=meta,
+        robots="noindex, follow" if noindex_directory_pages(meta) else None,
         active="japan-bar",
         ld=[breadcrumb_ld([("日本酒吧", None)], site),
             {"@context": "https://schema.org", "@type": "CollectionPage",
@@ -5334,6 +5384,7 @@ def build_bar_region_page(rkey: str, pool: list[dict], meta: dict) -> str:
         path=f"{BARS_INDEX_PATH}{rkey}/",
         body=body,
         meta=meta,
+        robots="noindex, follow" if noindex_directory_pages(meta) else None,
         active="japan-bar",
         ld=[breadcrumb_ld([("日本酒吧", BARS_INDEX_PATH), (rname, None)], site),
             {"@context": "https://schema.org", "@type": "CollectionPage",
@@ -5954,37 +6005,44 @@ def build_sitemap(deals: list[dict], meta: dict, japan_eats: list[dict] | None =
         has_live = any(d.get("category") == c and d.get("status") != "expired" for d in deals)
         if has_live:
             urls.append((f"/deals/{CAT_SLUG[c]}/", "0.9", "daily", max(deal_dates, default=today)))
-    urls.append(("/japan/", "0.8", "weekly", jp_eat_date))
-    for rk in japan_regions_in_use(japan_eats or []):
-        urls.append((f"/japan/{rk}/", "0.7", "weekly", jp_eat_date))
     hide_jp_details = noindex_japan_details(meta)
+    hide_dir = noindex_directory_pages(meta)
+    if not hide_dir:
+        urls.append(("/japan/", "0.8", "weekly", jp_eat_date))
+        for rk in japan_regions_in_use(japan_eats or []):
+            urls.append((f"/japan/{rk}/", "0.7", "weekly", jp_eat_date))
     if not hide_jp_details:
         for e in (japan_eats or []):
             urls.append((f"/japan/{e['id']}/", "0.6", "weekly", jp_eat_date))
     if japan_hotels:
-        urls.append((HOTEL_INDEX_PATH, "0.8", "weekly", jp_hotel_date))
-        for rk in japan_regions_in_use(japan_hotels):
-            urls.append((f"{HOTEL_INDEX_PATH}{rk}/", "0.7", "weekly", jp_hotel_date))
+        if not hide_dir:
+            urls.append((HOTEL_INDEX_PATH, "0.8", "weekly", jp_hotel_date))
+            for rk in japan_regions_in_use(japan_hotels):
+                urls.append((f"{HOTEL_INDEX_PATH}{rk}/", "0.7", "weekly", jp_hotel_date))
         if not hide_jp_details:
             for h in japan_hotels:
                 urls.append((f"{HOTEL_INDEX_PATH}{h['id']}/", "0.6", "weekly", jp_hotel_date))
     if japan_routes:
-        urls.append((DRIVE_INDEX_PATH, "0.8", "weekly", jp_drive_date))
+        if not hide_dir:
+            urls.append((DRIVE_INDEX_PATH, "0.8", "weekly", jp_drive_date))
         urls.append((DRIVE_GUIDE_PATH, "0.7", "monthly", jp_drive_date))
-        for rk in drive_regions_in_use(japan_routes):
-            urls.append((f"{DRIVE_INDEX_PATH}{rk}/", "0.7", "weekly", jp_drive_date))
+        if not hide_dir:
+            for rk in drive_regions_in_use(japan_routes):
+                urls.append((f"{DRIVE_INDEX_PATH}{rk}/", "0.7", "weekly", jp_drive_date))
         if not hide_jp_details:
             for r in japan_routes:
                 urls.append((f"{DRIVE_INDEX_PATH}{r['id']}/", "0.6", "weekly", jp_drive_date))
     if japan_bars:
-        urls.append((BARS_INDEX_PATH, "0.8", "weekly", jp_bar_date))
+        if not hide_dir:
+            urls.append((BARS_INDEX_PATH, "0.8", "weekly", jp_bar_date))
         urls.append((BARS_GUIDE_PATH, "0.7", "monthly", jp_bar_date))
-        for rk in bar_regions_in_use(japan_bars):
-            urls.append((f"{BARS_INDEX_PATH}{rk}/", "0.7", "weekly", jp_bar_date))
+        if not hide_dir:
+            for rk in bar_regions_in_use(japan_bars):
+                urls.append((f"{BARS_INDEX_PATH}{rk}/", "0.7", "weekly", jp_bar_date))
         if not hide_jp_details:
             for b in japan_bars:
                 urls.append((f"{BARS_INDEX_PATH}{b['id']}/", "0.6", "weekly", jp_bar_date))
-    if taiwan_eats:
+    if taiwan_eats and not hide_dir:
         urls.append(("/taiwan/", "0.8", "weekly", tw_date))
         for e in taiwan_eats:
             urls.append((f"/taiwan/{e['id']}/", "0.6", "weekly", tw_date))

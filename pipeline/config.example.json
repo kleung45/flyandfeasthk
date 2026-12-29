@@ -15,8 +15,11 @@
   },
   "threads": {
     "userId": "Threads 使用者 ID（以 Threads token 呼叫 graph.threads.net/v1.0/me 取得）",
-    "accessToken": "需具備 threads_basic + threads_content_publish 權限的長期 token"
+    "accessToken": "需具備 threads_basic + threads_content_publish 權限的長期 token",
+    "appId": "選填：Threads App ID，用於換 60 日長效 token",
+    "appSecret": "選填：Threads App Secret，用於換 60 日長效 token"
   },
+  "_refreshHint": "更新 token 或補發帖文：python pipeline/refresh_meta_tokens.py --verify-only；取得新 token 後用 --facebook-token／--threads-token，再 --republish。",
   "affiliate": {
     "agoda": "填入 Agoda 聯盟 CID，之後可用程式自動附加追蹤參數",
     "klook": "填入 Klook 聯盟 ID",

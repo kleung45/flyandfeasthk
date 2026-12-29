@@ -10,7 +10,8 @@
     "ga4MeasurementId": "G-83BHD7MNDL",
     "gtmContainerId": "GTM-KQVGKZTS",
     "adsenseClientId": "ca-pub-1777376842974340",
-    "noindexJapanDetails": true
+    "noindexJapanDetails": true,
+    "noindexDirectoryPages": true
   },
   "deals": [
     {
