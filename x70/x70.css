@@ -137,6 +137,19 @@
 .x70-step p { font-size: 13.5px; color: var(--x-mut); }
 .x70-sources p { margin-top: 12px; font-size: 13px; color: var(--x-mut); max-width: 860px; }
 
+.x70-comic-hero { margin-top: 24px; background: var(--x-panel); border: 1px solid var(--x-line); border-radius: 14px; padding: 18px; text-align: center; }
+.x70-comic-hero img { display: block; width: min(100%, 680px); height: auto; margin: 0 auto; border-radius: 8px; border: 1px solid var(--x-line); }
+.x70-comic-hero p { margin: 12px 0 0; font-size: 12.5px; color: var(--x-mut); }
+.x70-comic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 18px; }
+.x70-comic-item { margin: 0; background: var(--x-panel); border: 1px solid var(--x-line); border-radius: 12px; padding: 12px; }
+.x70-comic-item img { display: block; width: 100%; height: auto; border-radius: 7px; border: 1px solid var(--x-line); }
+.x70-comic-item figcaption { margin: 10px 2px 2px; display: flex; flex-direction: column; gap: 3px; }
+.x70-comic-item figcaption b { color: var(--x-txt); font-size: 14px; }
+.x70-comic-item figcaption span { color: var(--x-dim); font-size: 12px; line-height: 1.55; }
+.x70-comic-pair { margin-top: 20px; background: var(--x-panel); border: 1px solid var(--x-line); border-left: 3px solid var(--x-red); border-radius: 10px; padding: 14px 18px; font-size: 13.5px; color: var(--x-mut); }
+.x70-comic-pair b { color: var(--x-txt); }
+.x70-comic-pair code { font: 12px/1.5 var(--x-mono); color: var(--x-gold); }
+
 @media (max-width: 860px) {
   .x70-browser { grid-template-columns: 1fr; }
   .x70-brands { display: flex; flex-wrap: wrap; gap: 14px; }
