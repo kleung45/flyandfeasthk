@@ -4,7 +4,7 @@ window.DEAL_DATA = {
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-12-29T15:02:58+08:00",
+    "updated": "2026-12-30T10:41:27+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -15,123 +15,15 @@ window.DEAL_DATA = {
     "noindexDirectoryPages": true,
     "stats": {
       "total": 221,
-      "active": 26,
-      "ending": 11,
-      "expired": 195,
+      "active": 23,
+      "ending": 8,
+      "expired": 198,
       "flight": 23,
       "dining": 198,
       "hotel": 0
     }
   },
   "deals": [
-    {
-      "id": "dining-hoiyuntin-harbourgrandkowloon-seafood-dimsum-20261223",
-      "category": "dining",
-      "title": "九龍海逸君綽海雲天 120 分鐘海鮮點心半自助放題：平日午市 HK$120／位（原價 HK$576，約 21 折），12/23 12:00 開搶",
-      "subtitle": "KKday 12/23 12:00 開搶 · 預訂至 12/29 · 12/23–2027/1/31 適用 · 每位先奉龍蝦鮑魚海鮮盆",
-      "venue": "紅磡德豐街 20 號九龍海逸君綽酒店二樓 海雲天（港鐵黃埔站 D2 出口）",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E9%BE%8D%E6%B5%B7%E9%80%B8%E5%90%9B%E7%B6%BD%E9%85%92%E5%BA%97%20%E6%B5%B7%E9%9B%B2%E5%A4%A9%20%E7%B4%85%E7%A3%A1%E5%BE%B7%E8%B1%90%E8%A1%9720%E8%99%9F",
-      "priceLabel": "平日午市 HK$120／位（原價 HK$576／位，約 21 折）；午市 2 人同行人均 HK$216 起；晚市 2 人同行人均 HK$291",
-      "priceValue": 120,
-      "originalLabel": "平日午市原價 HK$576／位；午市 2 人同行第 1 位 5 折＋第 2 位 HK$144（平日 HK$432／2 位、週末及假期 HK$512／2 位）；晚市第 2 位 HK$194，人均 HK$291",
-      "discountPct": 79,
-      "endsAt": "2026-12-29T23:59:00+08:00",
-      "period": "KKday 預訂期 2026-12-23 12:00 至 12-29 23:59；使用日期 2026-12-23 至 2027-01-31（部分日子除外，以預訂頁面顯示為準）。堂食另收每位原價加一服務費 HK$57.6 及茶芥，於現場支付餐廳；身高 90 厘米以下小童免費。所有價格、名額及適用日子以 KKday 官方頁面為準。",
-      "summary": "紅磡九龍海逸君綽酒店海雲天推出 KKday 12 月 23 日快閃，120 分鐘「海鮮點心半自助放題」平日午市限量 HK$120／位（原價 HK$576／位，約 21 折），每位先奉上龍蝦鮑魚海鮮盆，另有 15 款即叫即蒸點心、4 款明爐燒味及片皮鴨等自助區任食。2 人同行午市第 1 位 5 折＋第 2 位 HK$144（人均 HK$216 起），晚市第 2 位 HK$194（人均 HK$291，每位送紅酒或白酒一杯）。預訂期至 12 月 29 日，使用至 2027 年 1 月 31 日；堂食須另付原價加一及茶芥。與 11 月已收錄的 HK$111 大閘蟹＋片皮鴨輪次屬不同方案及期次，一切以 KKday 官方頁面為準。",
-      "highlights": [
-        "12/23 12:00 KKday 開搶至 12/29 23:59；使用至 2027/1/31",
-        "平日午市限量 HK$120／位（原價 HK$576／位，約 21 折）",
-        "每位奉上龍蝦鮑魚海鮮盆；15 款即叫即蒸點心、4 款明爐燒味、片皮鴨任食",
-        "午市 2 人同行人均 HK$216 起；晚市 2 人同行人均 HK$291，送紅白酒一杯",
-        "堂食另收每位原價加一 HK$57.6 及茶芥；4 位同行送鹽焗東星仔，6 位送老虎斑"
-      ],
-      "url": "https://www.groupbuya.com/jetso/558914-KKday-12%E6%9C%8823%E6%97%A515",
-      "sourceLabel": "GroupBuya「KKday 12月23日 15:00 快閃」合集（海雲天方案）",
-      "sourceUrl": "https://www.groupbuya.com/jetso/558914-KKday-12%E6%9C%8823%E6%97%A515",
-      "tags": [
-        "21折",
-        "海鮮點心放題",
-        "海雲天",
-        "九龍海逸君綽",
-        "KKday快閃",
-        "12/23開賣"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-promenade-metropolis-lunch-bogo-20261223",
-      "category": "dining",
-      "title": "紅磡都會海逸 Promenade「國際美食」自助午餐買一送一：人均 HK$348 起（原價 HK$647／位起，已包加一），12/23 15:00 開搶",
-      "subtitle": "KKday 12/23 15:00 開搶 · 預訂至 12/29 · 2027/1/4–2/28 適用 · 雪花蟹腳、和牛、任飲汽水",
-      "venue": "紅磡都會道 7 號都會海逸酒店 7 樓西餐廳 Promenade（港鐵紅磡站 C2 出口）",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%83%BD%E6%9C%83%E6%B5%B7%E9%80%B8%E9%85%92%E5%BA%97%20%E8%A5%BF%E9%A4%90%E5%BB%B3%20Promenade%20%E7%B4%85%E7%A3%A1%E9%83%BD%E6%9C%83%E9%81%937%E8%99%9F",
-      "priceLabel": "【買一送一】自助午餐 HK$696／2 位起（人均 HK$348 起）；星期六人均 HK$398、星期日人均 HK$428（連任飲指定餐酒及啤酒）",
-      "priceValue": 348,
-      "originalLabel": "原價 HK$647／位起（已包加一）；HK$696／2 位相等於約 54 折",
-      "discountPct": 46,
-      "endsAt": "2026-12-29T23:59:00+08:00",
-      "period": "KKday 預訂期 2026-12-23 15:00 至 12-29 23:59；使用日期 2027-01-04 至 2027-02-28（部分日子除外）。自助午餐 12:00–14:30，任飲汽水、咖啡及紅茶；星期六、日及公眾假期連任飲指定餐酒及啤酒。價錢已包括原價 10% 服務費。2027/1/2 起午餐轉「莓果花漾．柚香漫霧」主題，菜單以酒店及 KKday 頁面為準。",
-      "summary": "紅磡都會海逸酒店西餐廳 Promenade 在 KKday 推出 12 月 23 日 15:00 快閃，國際美食自助午餐買一送一 HK$696／2 位起，人均 HK$348 起（原價 HK$647／位起，已包加一，約 54 折）；星期六人均 HK$398、星期日人均 HK$428，並連任飲指定餐酒及啤酒。預訂期至 12 月 29 日，使用期為 2027 年 1 月 4 日至 2 月 28 日。必食雪花蟹腳、海鮮拼盤、雜錦刺身及芒果拿破崙等甜品。與 10 月、11 月已收錄輪次屬不同開售期及使用期的新一輪，一切以 KKday 官方頁面為準。",
-      "highlights": [
-        "12/23 15:00 KKday 開搶至 12/29 23:59；使用 2027/1/4–2/28",
-        "買一送一 HK$696／2 位起＝人均 HK$348 起，原價 HK$647／位起（已包加一）",
-        "週末人均 HK$398／$428，連任飲指定餐酒及啤酒",
-        "雪花蟹腳、海鮮拼盤、刺身、即製班戟及芒果拿破崙",
-        "自助午餐 12:00–14:30；已包原價 10% 服務費，以 KKday 即時報價為準"
-      ],
-      "url": "https://www.kkday.com/zh-hk/product/143340?cid=9429",
-      "sourceLabel": "GroupBuya「KKday 12月23日 15:00 快閃」＋KKday 都會海逸 Promenade 官方產品頁",
-      "sourceUrl": "https://www.groupbuya.com/jetso/558914-KKday-12%E6%9C%8823%E6%97%A515",
-      "tags": [
-        "買一送一",
-        "自助午餐",
-        "都會海逸",
-        "Promenade",
-        "KKday快閃",
-        "12/23開賣"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-mira-yamm-lunch-bogo-20261223",
-      "category": "dining",
-      "title": "尖沙咀美麗華 Yamm 快閃自助午餐買一送一：2 位 HK$598（人均 HK$299，原價 HK$1,096／2 位），12/23 21:00 開賣",
-      "subtitle": "12/23 晚上 9 時開賣 · 預訂至 12/29 · 2027/1/2–1/31 適用 · 波士頓龍蝦、片皮鴨任食",
-      "venue": "尖沙咀彌敦道 118–130 號 Mira Place 美麗華酒店地下大堂 Yamm",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%BE%8E%E9%BA%97%E8%8F%AF%E9%85%92%E5%BA%97%20Yamm%20%E5%B0%96%E6%B2%99%E5%92%80%E5%BD%8C%E6%95%A6%E9%81%93118-130%E8%99%9F",
-      "priceLabel": "【買一送一】自助午餐 2 位 HK$598（人均 HK$299）；另設買二送一 3 位 HK$1,145 起（人均 HK$382 起）",
-      "priceValue": 299,
-      "originalLabel": "買一送一原價 HK$1,096／2 位（約 55 折）；買二送一原價 HK$1,643／3 位。以上價錢已包括加一服務費",
-      "discountPct": 45,
-      "endsAt": "2026-12-29T23:59:00+08:00",
-      "period": "2026-12-23 晚上 9 時開賣至 12/29（售完即止）；自助午餐買一送一適用 2027/1/2 至 1/31，買二送一適用即日起至 2027/1/31（各方案適用日子以預訂頁面為準）。自助午餐時段 12:00–14:30；節慶自助餐至 2027/1/1。實際價格、名額及供應以 Klook 官方頁面為準。",
-      "summary": "尖沙咀美麗華酒店 Yamm 於 12 月 23 日晚上 9 時在 Klook 開賣新一輪快閃，自助午餐買一送一 2 位 HK$598（人均 HK$299，原價 HK$1,096／2 位，約 55 折，已包加一），適用 2027 年 1 月 2 日至 31 日；另設買二送一 3 位 HK$1,145 起（人均 HK$382 起）。自助午餐設 4 款輪流主題，任食波士頓龍蝦、即切北京片皮鴨、刺身及 Häagen-Dazs 雪糕。與 10 月已收錄的午餐買一送一輪次屬不同開售期及使用期，一切以 Klook 官方頁面為準。",
-      "highlights": [
-        "12/23 21:00 開賣至 12/29，售完即止；買一送一適用 2027/1/2–1/31",
-        "自助午餐買一送一 2 位 HK$598＝人均 HK$299（原價 HK$1,096／2 位）",
-        "買二送一 3 位 HK$1,145 起＝人均 HK$382 起（原價 HK$1,643／3 位）",
-        "已包括加一服務費；午餐設味遊絲路、星馬尋味等 4 款輪流主題",
-        "波士頓龍蝦、雪蟹腳、即切片皮鴨及 Häagen-Dazs 雪糕任食"
-      ],
-      "url": "https://www.klook.com/zh-HK/activity/57436-yamm-the-mira-hong-kong/",
-      "sourceLabel": "Buffetcat 美麗華 Yamm 優惠整理（12/23 更新）＋Big Fun Trip 香港自助餐總表＋Klook 官方產品頁",
-      "sourceUrl": "https://buffetcat.com/%E7%BE%8E%E9%BA%97%E8%8F%AF%E9%85%92%E5%BA%97%E8%87%AA%E5%8A%A9%E9%A4%90%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80-%E8%B2%B7%E4%BA%8C%E9%80%81%E4%BA%8C/",
-      "tags": [
-        "買一送一",
-        "自助午餐",
-        "美麗華Yamm",
-        "KKday快閃",
-        "Klook快閃",
-        "12/23開賣"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
     {
       "id": "dining-sheraton-oysterbar-bogo-20261113",
       "category": "dining",
@@ -163,7 +55,7 @@ window.DEAL_DATA = {
         "酒店"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -200,7 +92,7 @@ window.DEAL_DATA = {
         "12/24開賣"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -235,7 +127,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -271,7 +163,7 @@ window.DEAL_DATA = {
         "無限暢飲"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -307,7 +199,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -343,7 +235,7 @@ window.DEAL_DATA = {
         "蟹粉"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -379,7 +271,7 @@ window.DEAL_DATA = {
         "5折"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -416,7 +308,7 @@ window.DEAL_DATA = {
         "生蠔"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "status": "ending"
     },
     {
@@ -452,7 +344,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -489,7 +381,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -526,7 +418,7 @@ window.DEAL_DATA = {
         "預告場"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -562,7 +454,7 @@ window.DEAL_DATA = {
         "預告場"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -597,7 +489,7 @@ window.DEAL_DATA = {
         "Klook 快閃"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 5,
       "status": "active"
     },
     {
@@ -632,7 +524,7 @@ window.DEAL_DATA = {
         "KKday 快閃"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 5,
       "status": "active"
     },
     {
@@ -667,7 +559,7 @@ window.DEAL_DATA = {
         "尖沙咀"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 5,
       "status": "active"
     },
     {
@@ -702,7 +594,7 @@ window.DEAL_DATA = {
         "Klook 快閃"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 5,
       "status": "active"
     },
     {
@@ -737,7 +629,7 @@ window.DEAL_DATA = {
         "Klook 快閃"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 5,
       "status": "active"
     },
     {
@@ -773,7 +665,7 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 7,
+      "daysLeft": 6,
       "status": "active"
     },
     {
@@ -810,7 +702,7 @@ window.DEAL_DATA = {
         "冬日暖身"
       ],
       "sample": false,
-      "daysLeft": 22,
+      "daysLeft": 21,
       "status": "active"
     },
     {
@@ -846,7 +738,7 @@ window.DEAL_DATA = {
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 33,
+      "daysLeft": 32,
       "status": "active"
     },
     {
@@ -882,7 +774,7 @@ window.DEAL_DATA = {
         "冬日暖身"
       ],
       "sample": false,
-      "daysLeft": 33,
+      "daysLeft": 32,
       "status": "active"
     },
     {
@@ -918,7 +810,7 @@ window.DEAL_DATA = {
         "蛇王芬"
       ],
       "sample": false,
-      "daysLeft": 40,
+      "daysLeft": 39,
       "status": "active"
     },
     {
@@ -955,7 +847,7 @@ window.DEAL_DATA = {
         "東瀛の味"
       ],
       "sample": false,
-      "daysLeft": 92,
+      "daysLeft": 91,
       "status": "active"
     },
     {
@@ -7832,6 +7724,114 @@ window.DEAL_DATA = {
         "港麗咖啡園",
         "KKday快閃",
         "12/22開賣"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-hoiyuntin-harbourgrandkowloon-seafood-dimsum-20261223",
+      "category": "dining",
+      "title": "九龍海逸君綽海雲天 120 分鐘海鮮點心半自助放題：平日午市 HK$120／位（原價 HK$576，約 21 折），12/23 12:00 開搶",
+      "subtitle": "KKday 12/23 12:00 開搶 · 預訂至 12/29 · 12/23–2027/1/31 適用 · 每位先奉龍蝦鮑魚海鮮盆",
+      "venue": "紅磡德豐街 20 號九龍海逸君綽酒店二樓 海雲天（港鐵黃埔站 D2 出口）",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E9%BE%8D%E6%B5%B7%E9%80%B8%E5%90%9B%E7%B6%BD%E9%85%92%E5%BA%97%20%E6%B5%B7%E9%9B%B2%E5%A4%A9%20%E7%B4%85%E7%A3%A1%E5%BE%B7%E8%B1%90%E8%A1%9720%E8%99%9F",
+      "priceLabel": "平日午市 HK$120／位（原價 HK$576／位，約 21 折）；午市 2 人同行人均 HK$216 起；晚市 2 人同行人均 HK$291",
+      "priceValue": 120,
+      "originalLabel": "平日午市原價 HK$576／位；午市 2 人同行第 1 位 5 折＋第 2 位 HK$144（平日 HK$432／2 位、週末及假期 HK$512／2 位）；晚市第 2 位 HK$194，人均 HK$291",
+      "discountPct": 79,
+      "endsAt": "2026-12-29T23:59:00+08:00",
+      "period": "KKday 預訂期 2026-12-23 12:00 至 12-29 23:59；使用日期 2026-12-23 至 2027-01-31（部分日子除外，以預訂頁面顯示為準）。堂食另收每位原價加一服務費 HK$57.6 及茶芥，於現場支付餐廳；身高 90 厘米以下小童免費。所有價格、名額及適用日子以 KKday 官方頁面為準。",
+      "summary": "紅磡九龍海逸君綽酒店海雲天推出 KKday 12 月 23 日快閃，120 分鐘「海鮮點心半自助放題」平日午市限量 HK$120／位（原價 HK$576／位，約 21 折），每位先奉上龍蝦鮑魚海鮮盆，另有 15 款即叫即蒸點心、4 款明爐燒味及片皮鴨等自助區任食。2 人同行午市第 1 位 5 折＋第 2 位 HK$144（人均 HK$216 起），晚市第 2 位 HK$194（人均 HK$291，每位送紅酒或白酒一杯）。預訂期至 12 月 29 日，使用至 2027 年 1 月 31 日；堂食須另付原價加一及茶芥。與 11 月已收錄的 HK$111 大閘蟹＋片皮鴨輪次屬不同方案及期次，一切以 KKday 官方頁面為準。",
+      "highlights": [
+        "12/23 12:00 KKday 開搶至 12/29 23:59；使用至 2027/1/31",
+        "平日午市限量 HK$120／位（原價 HK$576／位，約 21 折）",
+        "每位奉上龍蝦鮑魚海鮮盆；15 款即叫即蒸點心、4 款明爐燒味、片皮鴨任食",
+        "午市 2 人同行人均 HK$216 起；晚市 2 人同行人均 HK$291，送紅白酒一杯",
+        "堂食另收每位原價加一 HK$57.6 及茶芥；4 位同行送鹽焗東星仔，6 位送老虎斑"
+      ],
+      "url": "https://www.groupbuya.com/jetso/558914-KKday-12%E6%9C%8823%E6%97%A515",
+      "sourceLabel": "GroupBuya「KKday 12月23日 15:00 快閃」合集（海雲天方案）",
+      "sourceUrl": "https://www.groupbuya.com/jetso/558914-KKday-12%E6%9C%8823%E6%97%A515",
+      "tags": [
+        "21折",
+        "海鮮點心放題",
+        "海雲天",
+        "九龍海逸君綽",
+        "KKday快閃",
+        "12/23開賣"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-promenade-metropolis-lunch-bogo-20261223",
+      "category": "dining",
+      "title": "紅磡都會海逸 Promenade「國際美食」自助午餐買一送一：人均 HK$348 起（原價 HK$647／位起，已包加一），12/23 15:00 開搶",
+      "subtitle": "KKday 12/23 15:00 開搶 · 預訂至 12/29 · 2027/1/4–2/28 適用 · 雪花蟹腳、和牛、任飲汽水",
+      "venue": "紅磡都會道 7 號都會海逸酒店 7 樓西餐廳 Promenade（港鐵紅磡站 C2 出口）",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%83%BD%E6%9C%83%E6%B5%B7%E9%80%B8%E9%85%92%E5%BA%97%20%E8%A5%BF%E9%A4%90%E5%BB%B3%20Promenade%20%E7%B4%85%E7%A3%A1%E9%83%BD%E6%9C%83%E9%81%937%E8%99%9F",
+      "priceLabel": "【買一送一】自助午餐 HK$696／2 位起（人均 HK$348 起）；星期六人均 HK$398、星期日人均 HK$428（連任飲指定餐酒及啤酒）",
+      "priceValue": 348,
+      "originalLabel": "原價 HK$647／位起（已包加一）；HK$696／2 位相等於約 54 折",
+      "discountPct": 46,
+      "endsAt": "2026-12-29T23:59:00+08:00",
+      "period": "KKday 預訂期 2026-12-23 15:00 至 12-29 23:59；使用日期 2027-01-04 至 2027-02-28（部分日子除外）。自助午餐 12:00–14:30，任飲汽水、咖啡及紅茶；星期六、日及公眾假期連任飲指定餐酒及啤酒。價錢已包括原價 10% 服務費。2027/1/2 起午餐轉「莓果花漾．柚香漫霧」主題，菜單以酒店及 KKday 頁面為準。",
+      "summary": "紅磡都會海逸酒店西餐廳 Promenade 在 KKday 推出 12 月 23 日 15:00 快閃，國際美食自助午餐買一送一 HK$696／2 位起，人均 HK$348 起（原價 HK$647／位起，已包加一，約 54 折）；星期六人均 HK$398、星期日人均 HK$428，並連任飲指定餐酒及啤酒。預訂期至 12 月 29 日，使用期為 2027 年 1 月 4 日至 2 月 28 日。必食雪花蟹腳、海鮮拼盤、雜錦刺身及芒果拿破崙等甜品。與 10 月、11 月已收錄輪次屬不同開售期及使用期的新一輪，一切以 KKday 官方頁面為準。",
+      "highlights": [
+        "12/23 15:00 KKday 開搶至 12/29 23:59；使用 2027/1/4–2/28",
+        "買一送一 HK$696／2 位起＝人均 HK$348 起，原價 HK$647／位起（已包加一）",
+        "週末人均 HK$398／$428，連任飲指定餐酒及啤酒",
+        "雪花蟹腳、海鮮拼盤、刺身、即製班戟及芒果拿破崙",
+        "自助午餐 12:00–14:30；已包原價 10% 服務費，以 KKday 即時報價為準"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/143340?cid=9429",
+      "sourceLabel": "GroupBuya「KKday 12月23日 15:00 快閃」＋KKday 都會海逸 Promenade 官方產品頁",
+      "sourceUrl": "https://www.groupbuya.com/jetso/558914-KKday-12%E6%9C%8823%E6%97%A515",
+      "tags": [
+        "買一送一",
+        "自助午餐",
+        "都會海逸",
+        "Promenade",
+        "KKday快閃",
+        "12/23開賣"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-mira-yamm-lunch-bogo-20261223",
+      "category": "dining",
+      "title": "尖沙咀美麗華 Yamm 快閃自助午餐買一送一：2 位 HK$598（人均 HK$299，原價 HK$1,096／2 位），12/23 21:00 開賣",
+      "subtitle": "12/23 晚上 9 時開賣 · 預訂至 12/29 · 2027/1/2–1/31 適用 · 波士頓龍蝦、片皮鴨任食",
+      "venue": "尖沙咀彌敦道 118–130 號 Mira Place 美麗華酒店地下大堂 Yamm",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%BE%8E%E9%BA%97%E8%8F%AF%E9%85%92%E5%BA%97%20Yamm%20%E5%B0%96%E6%B2%99%E5%92%80%E5%BD%8C%E6%95%A6%E9%81%93118-130%E8%99%9F",
+      "priceLabel": "【買一送一】自助午餐 2 位 HK$598（人均 HK$299）；另設買二送一 3 位 HK$1,145 起（人均 HK$382 起）",
+      "priceValue": 299,
+      "originalLabel": "買一送一原價 HK$1,096／2 位（約 55 折）；買二送一原價 HK$1,643／3 位。以上價錢已包括加一服務費",
+      "discountPct": 45,
+      "endsAt": "2026-12-29T23:59:00+08:00",
+      "period": "2026-12-23 晚上 9 時開賣至 12/29（售完即止）；自助午餐買一送一適用 2027/1/2 至 1/31，買二送一適用即日起至 2027/1/31（各方案適用日子以預訂頁面為準）。自助午餐時段 12:00–14:30；節慶自助餐至 2027/1/1。實際價格、名額及供應以 Klook 官方頁面為準。",
+      "summary": "尖沙咀美麗華酒店 Yamm 於 12 月 23 日晚上 9 時在 Klook 開賣新一輪快閃，自助午餐買一送一 2 位 HK$598（人均 HK$299，原價 HK$1,096／2 位，約 55 折，已包加一），適用 2027 年 1 月 2 日至 31 日；另設買二送一 3 位 HK$1,145 起（人均 HK$382 起）。自助午餐設 4 款輪流主題，任食波士頓龍蝦、即切北京片皮鴨、刺身及 Häagen-Dazs 雪糕。與 10 月已收錄的午餐買一送一輪次屬不同開售期及使用期，一切以 Klook 官方頁面為準。",
+      "highlights": [
+        "12/23 21:00 開賣至 12/29，售完即止；買一送一適用 2027/1/2–1/31",
+        "自助午餐買一送一 2 位 HK$598＝人均 HK$299（原價 HK$1,096／2 位）",
+        "買二送一 3 位 HK$1,145 起＝人均 HK$382 起（原價 HK$1,643／3 位）",
+        "已包括加一服務費；午餐設味遊絲路、星馬尋味等 4 款輪流主題",
+        "波士頓龍蝦、雪蟹腳、即切片皮鴨及 Häagen-Dazs 雪糕任食"
+      ],
+      "url": "https://www.klook.com/zh-HK/activity/57436-yamm-the-mira-hong-kong/",
+      "sourceLabel": "Buffetcat 美麗華 Yamm 優惠整理（12/23 更新）＋Big Fun Trip 香港自助餐總表＋Klook 官方產品頁",
+      "sourceUrl": "https://buffetcat.com/%E7%BE%8E%E9%BA%97%E8%8F%AF%E9%85%92%E5%BA%97%E8%87%AA%E5%8A%A9%E9%A4%90%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80-%E8%B2%B7%E4%BA%8C%E9%80%81%E4%BA%8C/",
+      "tags": [
+        "買一送一",
+        "自助午餐",
+        "美麗華Yamm",
+        "KKday快閃",
+        "Klook快閃",
+        "12/23開賣"
       ],
       "sample": false,
       "daysLeft": 0,

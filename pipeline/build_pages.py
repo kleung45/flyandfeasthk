@@ -690,6 +690,7 @@ def nav_html(active: str) -> str:
         ("/japan/bars/", "日本酒吧", "japan-bar"),
         ("/taiwan/", "中國台灣美食", "taiwan"),
         ("/tokyo/", "東京遊記", "tokyo"),
+        ("/x70/", "X70 菲林實驗室", "x70"),
         ("/guides/", "優惠攻略", "guides"),
         ("/about/", "關於本站", "about"),
     ]
@@ -733,6 +734,7 @@ def footer_html() -> str:
         '<a href="/japan/bars/">日本酒吧</a>'
         '<a href="/taiwan/">中國台灣美食</a>'
         '<a href="/tokyo/">東京遊記</a>'
+        '<a href="/x70/">X70 菲林實驗室</a>'
         '<a href="/guides/">優惠攻略</a>'
         "</div>"
         '<div class="footer-links">'
@@ -908,6 +910,7 @@ def layout(
     ld: list[dict] | None = None,
     robots: str | None = None,
     og_type: str = "website",
+    extra_head: str = "",
 ) -> str:
     site = (meta.get("siteUrl") or SITE_FALLBACK).rstrip("/")
     canonical = site + path
@@ -982,6 +985,7 @@ def layout(
         '<link rel="icon" type="image/png" href="/assets/logo-mark.png">\n'
         '<link rel="stylesheet" href="/assets/style.css">\n'
         '<link rel="stylesheet" href="/assets/pages.css">\n'
+        + extra_head
         + head_extra
         + ld_html
         + "</head>\n<body>\n"
@@ -3039,6 +3043,7 @@ def build_404(deals: list[dict], meta: dict) -> str:
         ("日本美食", "/japan/"),
         ("中國台灣美食", "/taiwan/"),
         ("東京遊記", "/tokyo/"),
+        ("X70 菲林實驗室", "/x70/"),
         ("優惠攻略", "/guides/"),
     ]
     body = (
@@ -6050,6 +6055,9 @@ def build_sitemap(deals: list[dict], meta: dict, japan_eats: list[dict] | None =
     tokyo_index = PROJECT / "tokyo" / "index.html"
     if tokyo_index.exists():
         urls.append(("/tokyo/", "0.7", "monthly", _mtime_date(tokyo_index) or today))
+    x70_index = PROJECT / "x70" / "index.html"
+    if x70_index.exists():
+        urls.append(("/x70/", "0.7", "monthly", _mtime_date(x70_index) or today))
     urls.append(("/guides/", "0.8", "weekly", index_date))
     for g in GUIDES:
         urls.append((f"/guides/{g['slug']}/", "0.7", "weekly", index_date))
@@ -6256,6 +6264,13 @@ def build_all(meta: dict | None = None, deals: list[dict] | None = None) -> dict
     write_page(PROJECT / "privacy" / "index.html", build_privacy(deals, meta))
     write_page(PROJECT / "terms" / "index.html", build_terms(deals, meta))
     write_page(PROJECT / "404.html", build_404(deals, meta))
+
+    # X70 菲林實驗室（繁體中文原創攝影專欄，/x70/ 頂層目錄）
+    if (PROJECT / "x70" / "assets").exists():
+        import build_x70  # noqa: PLC0415  同目錄模組，需先加入 sys.path
+
+        write_page(PROJECT / "x70" / "index.html", build_x70.build_page(meta))
+        print("  X70 菲林實驗室：x70/index.html 已產生")
 
     total = build_sitemap(deals, meta, eats, hotels, routes, bars, taiwan_eats)
     result = {
