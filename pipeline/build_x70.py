@@ -84,16 +84,8 @@ STEPS = [
     ("04", "後期補足", "相機做唔到嘅顆粒、halation 同紙質紋理，交畀後製加上。"),
 ]
 
-# 本站原創「鴨嘴獸＋青蛙」漫畫插圖嘅黑白化版本（灰階＋輕微顆粒），
-# 只作黑白視覺配搭，唔係 X70 實拍底片掃描。
-COMICS = [
-    ("ramen-bw.png", 447, 348, "拉麵開餐", "鴨嘴獸同青蛙喺拉麵檔開餐，新幹線喺旁邊兜圈"),
-    ("bridge-bw.png", 462, 341, "出發", "鴨嘴獸舉旗帶住青蛙行過紅橋出發"),
-    ("gashapon-bw.png", 469, 332, "秋葉原扭蛋", "青蛙扭蛋、打鼓同打機"),
-    ("darts-bw.png", 454, 332, "飛鏢定行程", "鴨嘴獸同青蛙對住日本地圖玩飛鏢計劃行程"),
-    ("japanmap-bw.png", 606, 271, "路線卷軸", "日本地圖卷軸，東京京都路線連埋一齊"),
-    ("onsen-bw.png", 330, 257, "浸溫泉", "鴨嘴獸同青蛙浸溫泉，舉手鬆一口氣"),
-]
+# 本站原創「鴨嘴獸＋青蛙」黑白攝影漫畫（單幅，唔係 X70 實拍底片掃描）。
+COMIC_IMG = "x70-photo-comic.png"
 
 
 def _grade(de: float) -> str:
@@ -219,29 +211,20 @@ def _static_film_cards() -> str:
 
 
 def _comics_html() -> str:
-    """黑白化嘅本站原創鴨嘴獸＋青蛙漫畫插圖（無 JS 亦可完整顯示）。"""
-    items = "".join(
-        '<figure class="x70-comic-item">'
-        f'<img src="/x70/assets/bw/{esc(name)}" alt="{esc(cap)}（黑白漫畫插圖）" '
-        f'width="{w}" height="{h}" loading="lazy">'
-        f'<figcaption><b>{esc(title)}</b><span>{esc(cap)}</span></figcaption>'
-        "</figure>"
-        for name, w, h, title, cap in COMICS
-    )
+    """單幅本站原創黑白攝影漫畫插圖（無 JS 亦可完整顯示）。"""
     return (
         '<div class="x70-comic-hero">'
-        '<img src="/x70/assets/bw/hero-comic-bw.jpg" '
-        'alt="鴨嘴獸同青蛙嘅四格黑白漫畫：計劃、盛宴、挑戰、放鬆" '
-        'width="800" height="800" loading="lazy">'
-        "<p>四格黑白漫畫：計劃・盛宴・挑戰・放鬆（由本站原創彩色漫畫轉為灰階＋輕微顆粒）</p>"
+        f'<img src="/x70/assets/bw/{esc(COMIC_IMG)}" '
+        'alt="黑白漫畫：鴨嘴獸攞住細部相機影 24 格色卡，青蛙攞住菲林筒指住轉盤" '
+        'width="1280" height="934" loading="lazy">'
+        "<p>鴨嘴獸同青蛙嘅黑白攝影漫畫：影色卡、撥轉盤、拎菲林（原創插圖，非 X70 實拍）</p>"
         "</div>"
-        f'<div class="x70-comic-grid">{items}</div>'
         '<div class="x70-comic-pair">'
         "<b>想喺 X70 影出相近嘅黑白調子？</b> "
         '可以試試 <a href="#recipe-ilford-hp5-plus-400">Ilford HP5 Plus 400 配方</a>：'
         "<code>Monochrome · DR100 · H+2 · S−2 · Color 0 · Daylight</code>，"
         "ΔE00 2.9（A 級）。黑白配方誤差較低只因係純 L* 亮度映射，唔代表更貼近真實底片；"
-        "相機冇顆粒選項，要留住似呢度嘅紙感，仍要靠後期加上。"
+        "相機冇顆粒選項，要留住似呢度嘅網點紙感，仍要靠後期加上。"
         "</div>"
     )
 
@@ -299,10 +282,10 @@ def build_page(meta: dict) -> str:
         "</section>"
 
         '<section class="x70-sec" id="comics">'
-        '<h2>黑白漫畫｜<em>鴨嘴獸同青蛙。</em></h2>'
-        '<p class="x70-sub">呢度係 Fly &amp; Feast HK 原創嘅鴨嘴獸同青蛙漫畫插圖，'
-        '特登轉做黑白灰階、加少少幼顆粒，配合 X70 嘅 Monochrome 黑白配方一齊睇。'
-        '插圖只係黑白化處理嘅漫畫，唔係 X70 實拍或者底片掃描。</p>'
+        '<h2>黑白漫畫｜<em>影相啦。</em></h2>'
+        '<p class="x70-sub">一張 Fly &amp; Feast HK 原創嘅鴨嘴獸同青蛙黑白攝影漫畫：'
+        '影色卡、撥轉盤、拎菲林，配合 X70 嘅 Monochrome 黑白配方一齊睇。'
+        '插圖只係黑白漫畫，唔係 X70 實拍或者底片掃描。</p>'
         + _comics_html()
         + "</section>"
 
@@ -351,8 +334,8 @@ def build_page(meta: dict) -> str:
         '<p>標定日期：2026-11-19。數據來源：spektrafilm（CC BY-SA 4.0）、spectral_film_lut（MIT）、'
         'songjiun10-collab/Hncs（MIT）、RawTherapee Film Simulation（CC BY-SA 4.0，經 Norton0924/OpenSourceLuts 重取樣）。'
         '螢幕標定有輕微環境光干擾，飽和度可能較實際低 5–15%。</p>'
-        '<p>黑白漫畫插圖（鴨嘴獸同青蛙）為 Fly &amp; Feast HK 原創角色插圖，'
-        '黑白版由原有彩色圖以灰階與輕微顆粒處理而成，並非相機實拍或底片掃描；'
+        '<p>黑白攝影漫畫插圖（鴨嘴獸同青蛙）為 Fly &amp; Feast HK 原創角色插圖，'
+        '以灰階與網點繪製，並非相機實拍或底片掃描；'
         '角色與插圖版權屬本站，未經授權請勿轉載。</p>'
         '<p>本專欄為英文原站 <a href="' + SITE_ORIGIN + '" target="_blank" rel="noopener noreferrer">X70 FILM LAB</a> '
         '之繁體中文整理版，配方與標定數據版權屬原作者；非官方項目，與 FUJIFILM Corporation 無隸屬關係，'
@@ -366,7 +349,7 @@ def build_page(meta: dict) -> str:
 
     return bp.layout(
         title="X70 菲林實驗室｜Fujifilm X70 十三款菲林配方與機身標定｜Fly & Feast HK 飛嚐香港",
-        desc="十三款 Fujifilm X70 菲林配方，由開源菲林模擬數據擬合，再用 41 張標定照同 CIEDE2000 驗證。附完整選單設定、標定曲線、鴨嘴獸同青蛙黑白漫畫插圖同誠實限制。",
+        desc="十三款 Fujifilm X70 菲林配方，由開源菲林模擬數據擬合，再用 41 張標定照同 CIEDE2000 驗證。附完整選單設定、標定曲線、黑白攝影漫畫插圖同誠實限制。",
         path="/x70/",
         body=body,
         meta=meta,
@@ -376,7 +359,7 @@ def build_page(meta: dict) -> str:
                 "@context": "https://schema.org",
                 "@type": "Article",
                 "headline": "X70 菲林實驗室：Fujifilm X70 十三款菲林配方與機身標定",
-                "description": "以 41 張標定照建立 X70 機身模型，擬合十三款菲林配方，附完整選單設定、CIEDE2000 評分、黑白漫畫插圖與誠實限制。",
+                "description": "以 41 張標定照建立 X70 機身模型，擬合十三款菲林配方，附完整選單設定、CIEDE2000 評分、黑白攝影漫畫插圖與誠實限制。",
                 "inLanguage": "zh-Hant-HK",
                 "datePublished": CALIB_DATE,
                 "dateModified": lastmod,
