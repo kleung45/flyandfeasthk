@@ -1,13 +1,11 @@
 {
   "meta": {
     "note": "日本高性價比酒店推介資料庫。收錄鐵律：(1) 每間必須有可引用的來源網頁明確寫出 Google 評分（最好連評論數）；兩個來源評分矛盾即跳過；查不到評分不收錄，絕不自行評分或估算。(2) 地址須為門牌級。(3) 價位只寫來源有講的數字並標明查價日期；酒店房價浮動，頁面一律註明以訂房平台即時報價為準。(4)「性價比」以可量化硬指標判斷（Google 評分／距車站步行時間／評論數規模／房型與設施亮點），非編輯主觀評選。評分會浮動，ratingCheckedAt 記錄核對日期，出發前請以 Google Map 即時顯示為準。與 store.json（優惠）、japan.json（美食）分開管理，由 build_pages.py 讀取產生 /japan/hotels/ 專欄。",
-    "updated": "2026-12-28",
+    "updated": "2026-12-31",
     "minRating": 4.3,
     "rotation": [
       "大阪",
-      "京都",
       "東京",
-      "金澤",
       "札幌",
       "松山",
       "名古屋",
@@ -17,10 +15,12 @@
       "橫濱",
       "神戶",
       "廣島",
-      "沖繩"
+      "沖繩",
+      "京都",
+      "金澤"
     ],
     "pricePolicy": "價格一律標示「參考價＋查價日期」，並註明以訂房平台即時報價為準；未見可靠公開參考價者，不列數字，只寫「以訂房平台即時報價為準」。",
-    "rotationNote": "2026-12-28：廣島新增 1 間（廣島 Granvia South Gate 4.6／195，Open桑 2026-12-10 查價 TWD 3,560／2 位大人），廣島 5→6；沖繩新增 1 間（那霸格蘭康索爾飯店 4.5／438），沖繩 5→6。Granvia South Gate 三源同分：Google Maps 商家卡 4.6／195＋StayVersus From Google 4.6／371＋OPEN桑 Google 4.6，車站直結 1 分鐘、30㎡ 雙床房、連通房最多 6 人、14:00 入住；格蘭康索爾三源同分：bigfang Google 表 4.5／438＋travelpark Google 4.5＋mimigo Google 4.5，縣廳前站約 5 分鐘、全室浴廁分離、46㎡ 四床連通房、1 樓洗烘衣機。跳過：HOTEL COLLECTIVE 嘉新酒店（bigfang／愛旅誌 Google 4.5 vs travelruru 專文 Google 4.6，矛盾）；JR Kyushu Blossom 那霸（bigfang 4.4 vs travelpark／travelruru 4.5，矛盾）；沖繩逸之彩（dannypingu 4.6 vs travelruru 4.5／4.3，矛盾）；西南大飯店（bigfang 4.7 vs dannypingu 4.6，矛盾）；WeBase 廣島（OPEN桑 4.4 vs Google Maps 4.3，矛盾）；Dormy Inn 廣島（Klook／Ctrip 4.4 無明確 Google 標示）；宮島菊乃家（宮島棧橋步行 17 分鐘，車站硬指標偏弱）。rotation 已把廣島／沖繩移到末位；京都（2）、東京（3）、金澤（2）仍為最少，下輪優先。"
+    "rotationNote": "2026-12-31：京都新增 1 間（京都站前大和 ROYNET PREMIER 4.4／1,678）、金澤新增 2 間（HOTEL TORIFITO KANAZAWA 4.4／932、so, KANAZAWA 4.7／144），京都 2→3、金澤 2→4、關西 8→9、中部 7→9。三間均符合四項硬指標（Google 評分／評論規模／車站步行分鐘／房型設施），priceBand 一律不寫死價格（so, KANAZAWA 記愛旅誌 2026-12-01 查價 TWD 3,028 起並標明僅作參考）。跳過：Hotel Emion KYŌTO（Google 4.5 與 Wanderlog 舊快照 4.4 分歧）、京阪京都站南（Google 4.4／1,265 與 4.5／1,289 分歧）、京都格蘭比亞（Tripadvisor／ikyu 平台分非明確 Google）、Daiwa Roynet KANAZAWA-MIYABI（bigfang 4.5 vs Google 4.4）、Hyatt House Kanazawa（bigfang 4.2 vs 愛旅誌 4.5）、Minn Kanazawa（bigfang 4.6 vs 愛旅誌 4.5）。rotation 已把京都／金澤移到末位；下輪優先東京（3）、大阪（4）及最少地區。"
   },
   "hotels": [
     {
@@ -2009,6 +2009,96 @@
       "sourceLabel": "bigfang《2026那霸住宿》Google 評分表（Google 4.5／438，截自 2026/01）＋travelpark（Google 4.5）＋mimigo（Google 4.5／5.0）＋okinawatrip 實勘頁（地址、設施、交通）",
       "sourceUrl": "https://www.bigfang.tw/?p=242030",
       "addedAt": "2026-12-28"
+    },
+    {
+      "id": "jp-kyoto-daiwa-roynet-ekimae-premier",
+      "name": "京都站前大和 ROYNET PREMIER 酒店（Daiwa Roynet Hotel Kyoto Ekimae PREMIER）",
+      "nameEn": "Daiwa Roynet Hotel Kyoto Ekimae PREMIER",
+      "city": "京都",
+      "area": "下京區東塩小路町（JR 京都站約 320 米／步行約 3–4 分鐘，近京都塔）",
+      "type": "市區高級商務酒店",
+      "highlight": "京都站步行約 3–4 分鐘，18–40㎡ 房型，2 樓投幣洗烘衣機、1 樓備品區",
+      "rating": 4.4,
+      "reviews": 1678,
+      "ratingCheckedAt": "2026-12-31",
+      "priceBand": "以訂房平台即時報價為準（收錄時未見標明查價日期的可靠公開參考價，故不列數字）",
+      "address": "京都府京都市下京区東塩小路町707-2",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Daiwa%20Roynet%20Hotel%20Kyoto%20Ekimae%20PREMIER%20%E4%BA%AC%E9%83%BD%E5%BA%9C%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%8B%E4%BA%AC%E5%8C%BA%E6%9D%B1%E5%A1%A9%E5%B0%8F%E8%B7%AF%E7%94%BA707-2",
+      "blurb": "2016 年開幕，行去 JR 京都站大樓只係約 320 米，拖行李由新幹線出站過條馬路就到。房型由 18㎡ 到 40㎡，帶大件行李或一家三口可以揀 36–40㎡ 嘅較大房；2 樓有投幣洗烘衣機，1 樓設備品自取區，對面有兩間便利店。賞楓賞櫻以外嘅日子，係京都站前比較抵住嘅高分選擇。",
+      "valuePoints": [
+        "Google 評分 4.4／1,678 則評論（Google 旅遊酒店實體頁 4.4／1,678；另一快照 4.4／1,655；myhotels.sa 明寫「4.4/5 · 1,586 reviews on Google Maps」——多源同分）。",
+        "距 JR 京都站大樓約 320 米、步行約 3–4 分鐘；距京都塔約 140 米（JAPANiCAN 交通資料；Google 旅遊實體頁記京都塔步行 3 分鐘）。",
+        "房型 18–40㎡，包括 36㎡ 行政雙床房（Hana Type）同 40㎡ 行政雙人房，另有自助洗衣設備（JAPANiCAN 房型表；myhotels.sa 設施表）。",
+        "2 樓設洗烘衣機、1 樓備品自取區，對面有兩間便利店（Google 旅遊實體頁住客回饋原文）。"
+      ],
+      "tips": [
+        "站前路段遊客多，夜晚較熱鬧；想更安靜可要求和馬路／電梯保持距離嘅房間。",
+        "標準房 18㎡ 偏細，兩件 28 吋行李箱未必攤得開，建議直接揀 24㎡ 以上房型。",
+        "入住 14:00、退房 11:00（myhotels.sa）；房價浮動大，訂房時自行填日期比較。"
+      ],
+      "sourceLabel": "Google 旅遊酒店實體頁（4.4／1,678 及 1,655 兩快照）＋myhotels.sa（明寫 Google Maps 4.4／1,586）＋JAPANiCAN（地址、房型面積、距車站 320 m）",
+      "sourceUrl": "https://www.google.co.ke/travel/hotels/entity/ChoI66aVn9yR-YbKARoNL2cvMTFieXlsazBtNxAB",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "jp-kanazawa-torifito",
+      "name": "金澤托里菲托飯店（HOTEL TORIFITO KANAZAWA）",
+      "nameEn": "HOTEL TORIFITO KANAZAWA",
+      "city": "金澤",
+      "area": "金澤市本町（JR 金澤站東口步行約 4 分鐘，近江町市場約 7 分鐘）",
+      "type": "市區商務／大浴場酒店",
+      "highlight": "金澤站步行約 4 分鐘，設住客大浴場與館內餐廳，Google 4.4／932 則",
+      "rating": 4.4,
+      "reviews": 932,
+      "ratingCheckedAt": "2026-12-31",
+      "priceBand": "以訂房平台即時報價為準（收錄時未見標明查價日期的可靠公開參考價，故不列數字）",
+      "address": "石川県金沢市本町2丁目12-1",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=HOTEL%20TORIFITO%20KANAZAWA%20%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E6%9C%AC%E7%94%BA2%E4%B8%81%E7%9B%AE12-1",
+      "blurb": "行去 JR 金澤站東口約 4 分鐘，去近江町市場亦只係約 7 分鐘，食同買都方便。館內設住客共用大浴場同餐廳、供應早餐，房間走簡約商務路線；4.4 分企喺 900+ 則 Google 評論之上，係金澤站前兼顧位置同設施嘅穩陣選擇。",
+      "valuePoints": [
+        "Google 評分 4.4／932 則評論（Google 旅遊酒店實體頁 4.4／932；另一快照 4.4／847；Bigfang《2026金澤車站住宿》Google 4.4／790，截自 2026/01——三源同分）。",
+        "距 JR 金澤站步行約 4 分鐘、近江町市場步行約 7 分鐘（Google 旅遊酒店實體頁）。",
+        "設住客共用大浴場（communal bathhouses）與館內餐廳、早餐供應（Google 旅遊酒店實體頁設施描述）。",
+        "4 星級定位、房型簡約整齊（Google 旅遊酒店實體頁），評論樣本由 790 增至 932 則（2026/01 至 2026/12）仍維持 4.4 分。"
+      ],
+      "tips": [
+        "站前東口一帶辦公室同公寓較多，夜晚唔算繁華；想行街食宵夜建議行去近江町市場方向。",
+        "大浴場使用時間同入住人數限制可能按日調整，入住時向櫃台確認。",
+        "同區嘅 Torifito Hotel & Pod（上簾町2-33）係另一間 3 星膠囊／私人房物業，评分 4.1，訂房時唔好揀錯。"
+      ],
+      "sourceLabel": "Google 旅遊酒店實體頁（4.4／932 及 4.4／847 兩快照）＋Bigfang《2026金澤車站住宿》Google 評分表（4.4／790，截自 2026/01）",
+      "sourceUrl": "https://www.google.co.ke/travel/hotels/entity/ChkIq9vwkdy3v8xkGg0vZy8xMXA0dnFwam03EAE",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "jp-kanazawa-so-kanazawa",
+      "name": "so, KANAZAWA 金澤站前公寓酒店（so, KANAZAWA）",
+      "nameEn": "so, KANAZAWA",
+      "city": "金澤",
+      "area": "金澤市本町（JR 金澤站東口約 400–520 米／步行約 5–8 分鐘，近江町市場約 650 米）",
+      "type": "自助入住服務式公寓",
+      "highlight": "金澤站東口約 5–8 分鐘，36–60㎡ 家庭房附廚房與洗衣機，最多住 6 人",
+      "rating": 4.7,
+      "reviews": 144,
+      "ratingCheckedAt": "2026-12-31",
+      "priceBand": "以訂房平台即時報價為準（愛旅誌 2026-12-01 查價 Agoda 最低價 TWD 3,028 起，僅作參考；房價浮動，以平台即時報價為準）",
+      "address": "石川県金沢市本町2丁目1-14",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=so%2C%20KANAZAWA%20%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E6%9C%AC%E7%94%BA2%E4%B8%81%E7%9B%AE1-14",
+      "blurb": "喺金澤站前嘅安靜住宅區，採用線上自助入住，無真人櫃台但空間同設備好補足：36–60㎡ 房型配有完整廚房、洗衣機同西式床／榻榻米混合配置，最多可以住到 6 人。去近江町市場行約 650 米，買海鮮返房自己煮都得；四人以上或親子長線旅客，分攤落嚟比訂兩間酒店房更抵。",
+      "valuePoints": [
+        "Google 評分 4.7／144 則評論（Bigfang《2026金澤車站住宿》Google 4.7／144，截自 2026/01；愛旅誌《金澤住宿2026》Google 在地嚮導 4.7／144，更新 2026-12-01——兩源同分同評論數）。",
+        "距 JR 金澤站約 400–520 米、步行約 5–8 分鐘（愛旅誌記步行 400 m／5–10 分鐘；Trip.com 記 520 m；Stays in Japan 記 7 分鐘）。",
+        "房型 36–60㎡，包括 60㎡ 櫻花套房（最多 6 人）與 40㎡ 家庭房（最多 4 人），西式床＋榻榻米混合配置（Trip.com 房型表；愛旅誌實勘）。",
+        "每房設廚房（電磁爐、微波爐、烤箱、雙層冰箱）與洗衣機，採線上自助入住（愛旅誌實勘＋Trip.com 設施資料）。"
+      ],
+      "tips": [
+        "無館內餐廳、無真人櫃台、亦無免費停車場；旁邊有付費停車場（30 分鐘 100 日圓，愛旅誌實勘）。",
+        "入住 16:00、退房 10:00，11:00 後可先寄放行李；無每日客房清潔，垃圾袋放門外有人回收（愛旅誌）。",
+        "144 則評論屬細樣本，分數浮動會較大，出發前請覆核 Google Map 即時顯示。"
+      ],
+      "sourceLabel": "Bigfang《2026金澤車站住宿》Google 評分表（4.7／144，截自 2026/01）＋愛旅誌《金澤住宿2026》（Google 4.7／144，更新 2026-12-01）＋愛旅誌 so, KANAZAWA 實勘＋Trip.com 房型／地址",
+      "sourceUrl": "https://itravelblog.net/new-hotels-in-kanazawa/",
+      "addedAt": "2026-12-31"
     }
   ]
 }

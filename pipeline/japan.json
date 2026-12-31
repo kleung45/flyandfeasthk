@@ -1,12 +1,11 @@
 {
   "meta": {
     "note": "日本美食專欄資料庫。每筆須有可查證的 Google Maps 評分來源（第三方公開網站引用 Google 資料並附出處）、地址與城市。評分會浮動，ratingCheckedAt 記錄核對日期；出發前請以 Google Map 即時顯示為準。與 store.json（優惠）分開管理，由 build_pages.py 讀取產生 /japan/ 專欄。",
-    "updated": "2026-12-28",
+    "updated": "2026-12-31",
     "minRating": 4.2,
     "rotation": [
       "高知",
       "高松",
-      "仙台",
       "橫濱",
       "札幌",
       "沖繩",
@@ -18,9 +17,10 @@
       "金澤",
       "福岡",
       "松山",
-      "京都"
+      "京都",
+      "仙台"
     ],
-    "rotationNote": "2026-12-28：松山新增 2 間（天ぷら ご天 4.9／5,138、からあげ食堂 ごいち まつちか店 4.7／1,480），松山 2→4、四國 7→9；京都新增 2 間（麺屋 猪一 離れ 4.4／2,617、和牛牛排 はふう 本店 4.5／1,172），京都 2→4、關西 13→15。四間均多源同分核實：ご天用 Restaurant Guru（明示 Google 4.9／5,138）＋rockpin（4.9／6,172）；ごいち まつちか用 Restaurant Guru（明示 Google 4.7／1,480）＋rockpin（4.7／1,795），並與大街道本店分開；猪一 離れ用 Google Maps 商家卡（4.4／2,617 等多個快照）＋bigfang Google 表（4.4／2,311）；はふう 本店用 Wanderlog From Google（4.5／1,172）＋Restaurant Guru（明示 Google 4.5／1,145）＋KyotoGetaways（4.5／1,157）。跳過：三味洪庵 京都本店（mimitable 4.8 vs Wanderlog Google 4.5，矛盾）；餃子處 高辻亮昌 本店（bigfang Google 4.4 vs mimitable 4.5，矛盾）；お好み焼 喜樂 清水五條坂店（分支資料不一致，未同分店交叉確認）。rotation 已把松山／京都移到末位；高知（2）與高松（1）仍為最少，下輪優先四國餘下城市。"
+    "rotationNote": "2026-12-31：仙台新增 2 間（牛タン焼専門店 司 西口名掛丁店 4.3／1,638；ステーキ小次郎 4.6／367；與已收錄嘅司 東口店分開），仙台 6→8、東北 6→8。兩間均多源同分核實：司 西口名掛丁店用 Google Maps 商家卡 4.3／1,638＋Bigfang 2026/03 表 4.3／1,446；小次郎用 Restaurant Guru 明示 Google 4.6／367＋Wanderlog 4.6／397 及 361 兩快照。跳過：油そば春日亭 仙台店（RG 兩子域 4.4 vs 4.5 矛盾）、居酒屋 ちょーちょ／仙一ホルモン（僅單一明確 Google 源）、Restaurant HACHI 仙台本店（4.2 未達門檻）。rotation 已把仙台移到末位；四國高松／高知 4.3+ 已多次證實極少，下輪優先東北以外最少地區或同區加深。"
   },
   "eats": [
     {
@@ -2112,6 +2112,54 @@
       "sourceLabel": "Wanderlog place 頁（From Google 4.5／1,172；Tripadvisor 4.5／780）＋Restaurant Guru（明示「Google users ... 4.5」；Google 4.5／1,145）＋KyotoGetaways（4.5／1,157 Google reviews）＋官網 hafuu.com",
       "sourceUrl": "https://wanderlog.com/zh/place/details/114921",
       "addedAt": "2026-12-28"
+    },
+    {
+      "id": "jp-sendai-tsukasa-nishiguchi",
+      "name": "牛タン焼専門店 司 西口名掛丁店（Gyutanyaki Tsukasa Nishiguchi Nakakecho）",
+      "nameEn": "Gyutanyaki Tsukasa Nishiguchi Nakakecho",
+      "city": "仙台",
+      "area": "青葉區中央（名掛丁商店街，JR 仙台站西口步行約 2 分鐘）",
+      "cuisine": "牛舌・定食",
+      "signature": "炭烤厚切牛舌定食、牛尾湯、麥飯、南蠻味噌",
+      "rating": 4.3,
+      "reviews": 1638,
+      "ratingCheckedAt": "2026-12-31",
+      "priceRange": "每人約 JPY 2,000–3,999（Tabelog 標示預算；實際以店家餐牌為準）",
+      "address": "宮城県仙台市青葉区中央1-8-25 マジェスティビル2階",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gyutanyaki%20Tsukasa%20Nishiguchi%20Nakakecho%20%E5%AE%AE%E5%9F%8E%E7%9C%8C%E4%BB%99%E5%8F%B0%E5%B8%82%E9%9D%92%E8%91%89%E5%8C%BA%E4%B8%AD%E5%A4%AE1-8-25%20%E3%83%9E%E3%82%B8%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%93%E3%83%AB2%E9%9A%8E",
+      "blurb": "「司」喺仙台站周邊有幾間分店，呢間西口名掛丁店就喺有蓋商店街入面，落雨都唔使淋。牛舌用日本產櫟炭大火燒烤，醃料先熟成三日以上，外脆內嫩；配埋牛尾湯、麥飯同南蠻味噌，係仙台牛舌既定食入面比較穩陣嘅選擇。4.3 分係建喺 1,600+ 則評論之上，唔係靠少量好評撐起嚟。",
+      "tips": [
+        "同已收錄嘅「司 東口店」（榴岡1-2-37，ダイワロイネットホテル 1F）係唔同分店，地址同評論數都唔同，唔好搞亂。",
+        "營業時間 11:00–14:00、17:00–23:00（L.O. 22:30），店休不定，年末年初 1 月 1–3 日休息；可信用卡付款，全店禁菸（Tabelog 分店資料）。",
+        "設 50 席（含吧檯），午市同假日晚市常要排隊，避開 12:00–13:00 同 18:00–19:30 會慳時間。"
+      ],
+      "sourceLabel": "Google Maps 商家卡（4.3／1,638 則）＋Bigfang《仙台牛舌排名表》（Google 4.3／1,446，截自 2026/03）＋Tabelog 分店資料（地址、營業時間）",
+      "sourceUrl": "https://maps.app.goo.gl/HNRuHSevcb75kEpr6",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "jp-sendai-steak-kojiro",
+      "name": "仙台牛排 小次郎（ステーキ小次郎／Steak Kojiro Sendai）",
+      "nameEn": "Steak Kojiro Sendai",
+      "city": "仙台",
+      "area": "青葉區立町（仙台料亭街巷弄，地下鐵勾當台公園站步行約 10 分鐘）",
+      "cuisine": "鐵板燒・仙台牛排",
+      "signature": "A5 仙台牛鐵板牛排、三陸鮑魚套餐、和風個室會席",
+      "rating": 4.6,
+      "reviews": 367,
+      "ratingCheckedAt": "2026-12-31",
+      "priceRange": "午餐人均約 JPY 9,000、晚餐約 JPY 16,000（Gurunavi 標示平均預算；實際以官網／餐牌為準）",
+      "address": "宮城県仙台市青葉区立町15-3",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Steak%20Kojiro%20Sendai%20%E5%AE%AE%E5%9F%8E%E7%9C%8C%E4%BB%99%E5%8F%B0%E5%B8%82%E9%9D%92%E8%91%89%E5%8C%BA%E7%AB%8B%E7%94%BA15-3",
+      "blurb": "1983 年創業，藏喺仙台傳統料亭街嘅小巷入面，係當地少數做到 4.6 分嘅鐵板燒牛排名店。最高級 A5 仙台牛由師傅喺眼前嘅鐵板即煎，半圓形吧檯對住仿龍安寺蹲踞而建嘅坪庭；除咗牛排，三陸鮑魚等時令套餐亦係招牌。想喺仙台食一餐認真嘅慶祝晚飯，呢間比牛舌店更適合。",
+      "tips": [
+        "逢星期二休息；Gurunavi 標示 2026/12/31–2027/1/6 年末年始休業，出發前要再確認。",
+        "只有半圓形吧檯同和風個室，座位唔多，建議提前預約；有英文餐牌、可刷信用卡、設 Wi-Fi（Gurunavi）。",
+        "屬高價鐵板燒，午餐時段入場門檻比晚餐低；預算有限可揀仙台牛舌定食。"
+      ],
+      "sourceLabel": "Restaurant Guru place 頁（明示「Google (4.6/5) 367」）＋Wanderlog place 頁（Google 4.6／397 及 4.6／361 兩快照）＋宮城縣官方觀光頁／Gurunavi（地址、營業、價位）",
+      "sourceUrl": "https://restaurantguru.com/Steak-Kojiro-Sendai-Sendai",
+      "addedAt": "2026-12-31"
     }
   ]
 }
