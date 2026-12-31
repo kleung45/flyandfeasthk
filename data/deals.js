@@ -4,7 +4,7 @@ window.DEAL_DATA = {
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-12-30T11:05:51+08:00",
+    "updated": "2026-12-31T14:08:59+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -14,87 +14,16 @@ window.DEAL_DATA = {
     "noindexJapanDetails": true,
     "noindexDirectoryPages": true,
     "stats": {
-      "total": 221,
+      "total": 223,
       "active": 23,
-      "ending": 8,
-      "expired": 198,
-      "flight": 23,
-      "dining": 198,
+      "ending": 10,
+      "expired": 200,
+      "flight": 24,
+      "dining": 199,
       "hotel": 0
     }
   },
   "deals": [
-    {
-      "id": "dining-sheraton-oysterbar-bogo-20261113",
-      "category": "dining",
-      "title": "尖沙咀喜來登蠔酒吧：晚餐買一送一，4 道菜人均 HK$713 起",
-      "subtitle": "即日起至 12/30 供應 · 已包加一 · 18:30–22:30",
-      "venue": "香港九龍尖沙咀彌敦道 20 號香港喜來登酒店 18 樓 蠔酒吧 Oyster and Wine Bar",
-      "priceLabel": "4 道菜 2 位 HK$1,426（人均 HK$713）；5 道菜 2 位 HK$1,666（人均 HK$833）。已包加一服務費；龍蝦主菜需另加 HK$350",
-      "priceValue": 713,
-      "originalLabel": "買一送一前的單客套餐價：4 道菜 HK$1,426、5 道菜 HK$1,666，即約 5 折",
-      "discountPct": 50,
-      "endsAt": "2026-12-30T22:30:00+08:00",
-      "period": "供應期：即日起至 2026-12-30，每日 18:30–22:30；平台未列截止訂購日，以 KKday 頁面為準",
-      "summary": "尖沙咀喜來登 18 樓蠔酒吧做晚餐買一送一，4 道菜兩位合共 HK$1,426、人均 HK$713；5 道菜兩位 HK$1,666、人均 HK$833，價錢已包加一，等於半價。前菜可以自選生蠔、和牛塔塔、阿根廷小龍蝦塔塔、香煎鴨肝、美式焗蟹餅等，主菜有和牛二重奏、香煎南極海鱸魚、威士忌煙燻干貝燉飯同波士頓龍蝦（龍蝦約 680 克，需另加 HK$350）。落地玻璃望維港，適合紀念日同聖誕前聚餐。消費滿 HK$1,000 起有免費代客泊車。供應至 12 月 30 日，價格以商戶及平台頁面為準。",
-      "highlights": [
-        "4 道菜 2 位 HK$1,426（人均 HK$713）；5 道菜 2 位 HK$1,666（人均 HK$833）",
-        "買一送一即約 5 折，已包加一服務費",
-        "前菜 7 款任選，包括生蠔、和牛塔塔、香煎鴨肝、美式焗蟹餅",
-        "供應至 12/30，每日 18:30–22:30；消費滿 HK$1,000 有免費代客泊車"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sheraton%20Hong%20Kong%20Oyster%20and%20Wine%20Bar",
-      "sourceLabel": "RunHotel（2026-11-10，轉載 KKday 產品 930393 方案）",
-      "sourceUrl": "https://www.runhotel.hk/sheraton-oyster-wine-bar-dinner-offer/",
-      "bookingUrl": "https://www.kkday.com/zh-hk/product/930393",
-      "tags": [
-        "餐廳",
-        "尖沙咀",
-        "買一送一",
-        "生蠔",
-        "酒店"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-ngoudaaisou-1stanniversary-1off-20261225",
-      "category": "dining",
-      "title": "旺角牛大帥 1 週年「第一位 1 折」：2 位 HK$372（人均 HK$186），12/24 15:00 開搶",
-      "subtitle": "KKday 12/24 15:00–12/30 23:59 預訂 · 使用至 2027/1/31 · 120 分鐘潮汕手切牛肉任食任飲",
-      "venue": "旺角彌敦道 700 號 T.O.P This is Our Place 地庫 R1 號舖（牛大帥天天鮮牛肉火鍋）",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%97%BA%E8%A7%92%E5%BD%8C%E6%95%A6%E9%81%93700%E8%99%9F%20T.O.P%20This%20is%20Our%20Place%20%E5%9C%B0%E5%BA%ABR1%E8%99%9F%E8%88%96%20%E7%89%9B%E5%A4%A7%E5%B8%A5%E5%A4%A9%E5%A4%A9%E9%AE%AE%E7%89%9B%E8%82%89%E7%81%AB%E9%8D%8B",
-      "priceLabel": "2 位第一位 1 折 HK$372（人均 HK$186，原價 HK$338／位）；10 款牛肉版 2 位 HK$405（人均 HK$203）",
-      "priceValue": 186,
-      "originalLabel": "原價 HK$338／位（8 款牛肉）、HK$368／位（10 款牛肉）；3 人買二送一 HK$596／3 位起（人均 HK$199 起）",
-      "discountPct": 45,
-      "endsAt": "2026-12-30T23:59:00+08:00",
-      "period": "KKday 預訂期 2026-12-24 15:00 至 12-30 23:59；1 週年優惠使用日期至 2027-01-31（其他方案以預訂頁面顯示為準）。放題方案另須於現場支付每位醬料費 HK$18 及原價加一服務費。營業時間 11:30–22:30。所有價格、名額及條款以 KKday 官方頁面為準。",
-      "summary": "旺角牛大帥天天鮮牛肉火鍋慶祝 1 週年，KKday 12 月 24 日下午 3 時推出「二人同行第一位 1 折」：8 款牛肉 120 分鐘任食任飲放題第一位 HK$34＋第二位 HK$338＝HK$372／2 位，人均 HK$186（原價 HK$338／位，約 55 折）；加推 10 款牛肉版第一位 HK$37＋第二位 HK$368＝HK$405／2 位，人均 HK$203。另有 3 人買二送一 HK$596／3 位起、全日火鍋定食 HK$88／位起。放題包 8 款潮汕手切牛肉、一人一鍋、自助吧及指定汽水任飲，每位送刺身頭盤定食；現場另收醬料費 HK$18／位及原價加一。與 11 月已收錄的快閃買一送一屬不同週年方案，一切以 KKday 官方頁面為準。",
-      "highlights": [
-        "KKday 12/24 15:00 開搶至 12/30 23:59，使用至 2027/1/31",
-        "第一位 1 折：HK$34＋HK$338＝HK$372／2 位，人均 HK$186（原價 HK$338／位）",
-        "10 款牛肉升級版第一位 HK$37＋HK$368＝HK$405／2 位，人均 HK$203",
-        "3 人同行買二送一 HK$596／3 位起；全日火鍋定食 HK$88／位起",
-        "120 分鐘任食任飲、一人一鍋，每位送刺身頭盤；現場另收醬料費 HK$18 及原價加一"
-      ],
-      "url": "https://www.groupbuya.com/jetso/558952-KKday-%E5%BF%AB%E9%96%83",
-      "sourceLabel": "GroupBuya「KKday 快閃」12/24 合集＋KKday 產品頁 569461",
-      "sourceUrl": "https://www.kkday.com/zh-tw/product/569461",
-      "tags": [
-        "1折",
-        "買一送一",
-        "火鍋放題",
-        "牛大帥",
-        "旺角",
-        "KKday快閃",
-        "12/24開賣"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
     {
       "id": "dining-regal-kowloon-banyan-xmas-20261121",
       "category": "dining",
@@ -127,7 +56,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -163,7 +92,7 @@ window.DEAL_DATA = {
         "無限暢飲"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -199,7 +128,7 @@ window.DEAL_DATA = {
         "KKday"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -235,7 +164,7 @@ window.DEAL_DATA = {
         "蟹粉"
       ],
       "sample": false,
-      "daysLeft": 1,
+      "daysLeft": 0,
       "status": "ending"
     },
     {
@@ -271,7 +200,7 @@ window.DEAL_DATA = {
         "5折"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -308,7 +237,7 @@ window.DEAL_DATA = {
         "生蠔"
       ],
       "sample": false,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -344,8 +273,8 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-kowloonhotel-harbourview-nordicwinter-20261127",
@@ -381,8 +310,8 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-harbourgrand-hongkong-cafe-second1-jan-20261225",
@@ -418,8 +347,8 @@ window.DEAL_DATA = {
         "預告場"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-momocafe-shatin-bogo-jan-20261225",
@@ -454,8 +383,8 @@ window.DEAL_DATA = {
         "預告場"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-eaton-poking-astor-jan-bogo-20261229",
@@ -489,7 +418,7 @@ window.DEAL_DATA = {
         "Klook 快閃"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -524,7 +453,7 @@ window.DEAL_DATA = {
         "KKday 快閃"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -559,7 +488,7 @@ window.DEAL_DATA = {
         "尖沙咀"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -594,7 +523,7 @@ window.DEAL_DATA = {
         "Klook 快閃"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -629,7 +558,7 @@ window.DEAL_DATA = {
         "Klook 快閃"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -665,7 +594,77 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 6,
+      "daysLeft": 5,
+      "status": "active"
+    },
+    {
+      "id": "dining-royalpark-palatial-jan-bogo-20261231",
+      "category": "dining",
+      "title": "沙田帝都柏麗廳 1 月自助餐買一送一，晚市人均 HK$204 起",
+      "subtitle": "KKday 12/30 中午開賣至 2027-01-05 · 午餐低至 55 折 HK$186／位起",
+      "venue": "沙田白鶴汀街 8 號帝都酒店 3 樓柏麗廳 The Palate",
+      "priceLabel": "「美國極黑牛鐵板燒」自助晚餐買一送一，星期一至四 17:00–19:00，2 位 HK$408（人均 HK$204）起；星期五至日 2 位 HK$588。長腳蟹、龍蝦、日本和牛盛宴晚餐 2 位 HK$698 起。平日自助午餐低至 55 折，HK$186／位起",
+      "priceValue": 204,
+      "originalLabel": "KKday 方案標明買一送一及低至 55 折；原價隨餐種及日期變化，以 KKday 預訂頁列出的原價為準",
+      "endsAt": "2027-01-05T23:59:00+08:00",
+      "period": "預訂：2026-12-30 12:00 至 2027-01-05。用餐：2027-01-02 至 01-31，按各方案適用日期；極黑牛晚餐 17:00–19:00 方案由 01-09 起逢星期六、日及指定平日供應。現場另收原價加一服務費，只接受電子支付",
+      "summary": "沙田帝都酒店柏麗廳推出 1 月新一輪 KKday 快閃，12 月 30 日中午開賣，預訂至 2027 年 1 月 5 日。平日自助午餐低至 55 折，1 月 4 至 15 日星期一至五每位 HK$186，1 月 18 至 29 日每位 HK$203。自助晚餐買一送一，「美國極黑牛鐵板燒」17:00–19:00 時段星期一至四 2 位 HK$408（人均 HK$204）起；「長腳蟹、龍蝦、日本和牛盛宴」2 位 HK$698 起。1 月菜式加入即切燒西冷、蒜蓉焗蠔及北海道白樺豚壽喜燒。現場另收原價加一服務費，只接受電子支付；兒童及長者須提前三天致電預訂。",
+      "highlights": [
+        "KKday 12/30 12:00 開賣，預訂至 2027-01-05",
+        "極黑牛自助晚餐買一送一，2 位 HK$408（人均 HK$204）起",
+        "長腳蟹、龍蝦、日本和牛盛宴晚餐買一送一，2 位 HK$698 起",
+        "1 月平日自助午餐低至 55 折，HK$186／位起",
+        "用餐期 2027-01-02 至 01-31，各方案適用日不同",
+        "現場另收原價加一，只接受電子支付；以 KKday 及酒店公佈為準"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/279517",
+      "sourceLabel": "Big Fun Trip 自助餐總表（12/30 開賣）· KKday 帝都酒店柏麗廳",
+      "sourceUrl": "https://www.bigfuntrip.com/buffet/",
+      "tags": [
+        "帝都酒店",
+        "柏麗廳",
+        "沙田",
+        "自助餐",
+        "買一送一",
+        "55折",
+        "1月快閃"
+      ],
+      "sample": false,
+      "daysLeft": 5,
+      "status": "active"
+    },
+    {
+      "id": "flight-starlux-taipei-newyear-20261231",
+      "category": "flight",
+      "title": "星宇航空香港飛台北來回連稅 HK$1,553 起，包 23kg 寄艙行李",
+      "subtitle": "官網「飛越歲末 星動啟航」低至 7 折 · 訂票至 2027-01-10 · 1 月 1 日起燃油附加費再降",
+      "venue": "香港國際機場 → 台北桃園國際機場",
+      "priceLabel": "香港來回台北連稅 HK$1,553／位起，包 23kg 寄艙行李及機上 Wi-Fi（2026-12-31 查價；以星宇官網即時顯示為準）",
+      "priceValue": 1553,
+      "originalLabel": "星宇官方優惠頁列香港出發票價由 HKD1,387 起，搜尋金額會隨日期、稅項及附加費調整；本稿採用 MeetHK 明確列出之連稅參考價 HK$1,553",
+      "endsAt": "2027-01-10T23:59:00+08:00",
+      "period": "訂票：即日至 2027-01-10。台北出發日期：即日至 2027-02-04、2027-02-10 至 03-24、2027-03-30 至 06-30；指定 S/N/Q 經濟艙，座位有限，以官網搜尋結果為準",
+      "summary": "星宇航空推出「飛越歲末 星動啟航」限定優惠，香港往返台北低至 7 折。MeetHK 以 2027 年 1 月 1 日起燃油附加費下調計算，來回連稅 HK$1,553 起，包 23kg 寄艙行李及機上免費 Wi-Fi。官方優惠適用至 2027 年 1 月 10 日，台北航段可出發至 6 月 30 日，但 2 月 5 至 9 日及 3 月 25 至 29 日不在優惠出發期。優惠已套用在官網票價，毋須輸入優惠碼；附加費、稅項及其他收費以結帳頁為準。",
+      "highlights": [
+        "香港來回台北連稅參考價 HK$1,553／位起，低於 HK$1,600 門檻",
+        "包 23kg 寄艙行李及機上免費 Wi-Fi",
+        "訂票至 2027-01-10；台北出發至 2027-06-30，指定艙等及除外日期",
+        "星宇官網優惠頁確認低至 7 折，毋須優惠碼",
+        "票價浮動，一切以星宇官網結帳時所列連稅總額為準"
+      ],
+      "url": "https://www.starlux-airlines.com/flights/zh/flights-from-hong-kong",
+      "sourceLabel": "星宇航空官方優惠頁 · MeetHK 166805（2026-12-31）",
+      "sourceUrl": "https://www.meethk.com/166805/",
+      "tags": [
+        "星宇航空",
+        "台北",
+        "機票",
+        "連稅",
+        "7折",
+        "2027新年"
+      ],
+      "sample": false,
+      "daysLeft": 10,
       "status": "active"
     },
     {
@@ -702,7 +701,7 @@ window.DEAL_DATA = {
         "冬日暖身"
       ],
       "sample": false,
-      "daysLeft": 21,
+      "daysLeft": 20,
       "status": "active"
     },
     {
@@ -738,7 +737,7 @@ window.DEAL_DATA = {
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 32,
+      "daysLeft": 31,
       "status": "active"
     },
     {
@@ -774,7 +773,7 @@ window.DEAL_DATA = {
         "冬日暖身"
       ],
       "sample": false,
-      "daysLeft": 32,
+      "daysLeft": 31,
       "status": "active"
     },
     {
@@ -810,7 +809,7 @@ window.DEAL_DATA = {
         "蛇王芬"
       ],
       "sample": false,
-      "daysLeft": 39,
+      "daysLeft": 38,
       "status": "active"
     },
     {
@@ -847,7 +846,7 @@ window.DEAL_DATA = {
         "東瀛の味"
       ],
       "sample": false,
-      "daysLeft": 91,
+      "daysLeft": 90,
       "status": "active"
     },
     {
@@ -7832,6 +7831,77 @@ window.DEAL_DATA = {
         "KKday快閃",
         "Klook快閃",
         "12/23開賣"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-sheraton-oysterbar-bogo-20261113",
+      "category": "dining",
+      "title": "尖沙咀喜來登蠔酒吧：晚餐買一送一，4 道菜人均 HK$713 起",
+      "subtitle": "即日起至 12/30 供應 · 已包加一 · 18:30–22:30",
+      "venue": "香港九龍尖沙咀彌敦道 20 號香港喜來登酒店 18 樓 蠔酒吧 Oyster and Wine Bar",
+      "priceLabel": "4 道菜 2 位 HK$1,426（人均 HK$713）；5 道菜 2 位 HK$1,666（人均 HK$833）。已包加一服務費；龍蝦主菜需另加 HK$350",
+      "priceValue": 713,
+      "originalLabel": "買一送一前的單客套餐價：4 道菜 HK$1,426、5 道菜 HK$1,666，即約 5 折",
+      "discountPct": 50,
+      "endsAt": "2026-12-30T22:30:00+08:00",
+      "period": "供應期：即日起至 2026-12-30，每日 18:30–22:30；平台未列截止訂購日，以 KKday 頁面為準",
+      "summary": "尖沙咀喜來登 18 樓蠔酒吧做晚餐買一送一，4 道菜兩位合共 HK$1,426、人均 HK$713；5 道菜兩位 HK$1,666、人均 HK$833，價錢已包加一，等於半價。前菜可以自選生蠔、和牛塔塔、阿根廷小龍蝦塔塔、香煎鴨肝、美式焗蟹餅等，主菜有和牛二重奏、香煎南極海鱸魚、威士忌煙燻干貝燉飯同波士頓龍蝦（龍蝦約 680 克，需另加 HK$350）。落地玻璃望維港，適合紀念日同聖誕前聚餐。消費滿 HK$1,000 起有免費代客泊車。供應至 12 月 30 日，價格以商戶及平台頁面為準。",
+      "highlights": [
+        "4 道菜 2 位 HK$1,426（人均 HK$713）；5 道菜 2 位 HK$1,666（人均 HK$833）",
+        "買一送一即約 5 折，已包加一服務費",
+        "前菜 7 款任選，包括生蠔、和牛塔塔、香煎鴨肝、美式焗蟹餅",
+        "供應至 12/30，每日 18:30–22:30；消費滿 HK$1,000 有免費代客泊車"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sheraton%20Hong%20Kong%20Oyster%20and%20Wine%20Bar",
+      "sourceLabel": "RunHotel（2026-11-10，轉載 KKday 產品 930393 方案）",
+      "sourceUrl": "https://www.runhotel.hk/sheraton-oyster-wine-bar-dinner-offer/",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/930393",
+      "tags": [
+        "餐廳",
+        "尖沙咀",
+        "買一送一",
+        "生蠔",
+        "酒店"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-ngoudaaisou-1stanniversary-1off-20261225",
+      "category": "dining",
+      "title": "旺角牛大帥 1 週年「第一位 1 折」：2 位 HK$372（人均 HK$186），12/24 15:00 開搶",
+      "subtitle": "KKday 12/24 15:00–12/30 23:59 預訂 · 使用至 2027/1/31 · 120 分鐘潮汕手切牛肉任食任飲",
+      "venue": "旺角彌敦道 700 號 T.O.P This is Our Place 地庫 R1 號舖（牛大帥天天鮮牛肉火鍋）",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%97%BA%E8%A7%92%E5%BD%8C%E6%95%A6%E9%81%93700%E8%99%9F%20T.O.P%20This%20is%20Our%20Place%20%E5%9C%B0%E5%BA%ABR1%E8%99%9F%E8%88%96%20%E7%89%9B%E5%A4%A7%E5%B8%A5%E5%A4%A9%E5%A4%A9%E9%AE%AE%E7%89%9B%E8%82%89%E7%81%AB%E9%8D%8B",
+      "priceLabel": "2 位第一位 1 折 HK$372（人均 HK$186，原價 HK$338／位）；10 款牛肉版 2 位 HK$405（人均 HK$203）",
+      "priceValue": 186,
+      "originalLabel": "原價 HK$338／位（8 款牛肉）、HK$368／位（10 款牛肉）；3 人買二送一 HK$596／3 位起（人均 HK$199 起）",
+      "discountPct": 45,
+      "endsAt": "2026-12-30T23:59:00+08:00",
+      "period": "KKday 預訂期 2026-12-24 15:00 至 12-30 23:59；1 週年優惠使用日期至 2027-01-31（其他方案以預訂頁面顯示為準）。放題方案另須於現場支付每位醬料費 HK$18 及原價加一服務費。營業時間 11:30–22:30。所有價格、名額及條款以 KKday 官方頁面為準。",
+      "summary": "旺角牛大帥天天鮮牛肉火鍋慶祝 1 週年，KKday 12 月 24 日下午 3 時推出「二人同行第一位 1 折」：8 款牛肉 120 分鐘任食任飲放題第一位 HK$34＋第二位 HK$338＝HK$372／2 位，人均 HK$186（原價 HK$338／位，約 55 折）；加推 10 款牛肉版第一位 HK$37＋第二位 HK$368＝HK$405／2 位，人均 HK$203。另有 3 人買二送一 HK$596／3 位起、全日火鍋定食 HK$88／位起。放題包 8 款潮汕手切牛肉、一人一鍋、自助吧及指定汽水任飲，每位送刺身頭盤定食；現場另收醬料費 HK$18／位及原價加一。與 11 月已收錄的快閃買一送一屬不同週年方案，一切以 KKday 官方頁面為準。",
+      "highlights": [
+        "KKday 12/24 15:00 開搶至 12/30 23:59，使用至 2027/1/31",
+        "第一位 1 折：HK$34＋HK$338＝HK$372／2 位，人均 HK$186（原價 HK$338／位）",
+        "10 款牛肉升級版第一位 HK$37＋HK$368＝HK$405／2 位，人均 HK$203",
+        "3 人同行買二送一 HK$596／3 位起；全日火鍋定食 HK$88／位起",
+        "120 分鐘任食任飲、一人一鍋，每位送刺身頭盤；現場另收醬料費 HK$18 及原價加一"
+      ],
+      "url": "https://www.groupbuya.com/jetso/558952-KKday-%E5%BF%AB%E9%96%83",
+      "sourceLabel": "GroupBuya「KKday 快閃」12/24 合集＋KKday 產品頁 569461",
+      "sourceUrl": "https://www.kkday.com/zh-tw/product/569461",
+      "tags": [
+        "1折",
+        "買一送一",
+        "火鍋放題",
+        "牛大帥",
+        "旺角",
+        "KKday快閃",
+        "12/24開賣"
       ],
       "sample": false,
       "daysLeft": 0,
