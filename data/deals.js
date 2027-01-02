@@ -4,7 +4,7 @@ window.DEAL_DATA = {
     "brand": "Fly & Feast HK",
     "brandZh": "飛嚐香港",
     "siteUrl": "https://www.flyandfeasthk.com",
-    "updated": "2026-12-31T14:15:07+08:00",
+    "updated": "2027-01-02T10:45:52+08:00",
     "sample": false,
     "disclaimer": "本站為優惠情報整理平台，並非銷售方。價格、艙位與名額隨時變動，一切以商戶官方頁面為準。部分連結為聯盟連結，我們可能因此獲得佣金，並不影響你的價格。",
     "updatedAt": "2026-10-02T22:15:00+08:00",
@@ -14,232 +14,16 @@ window.DEAL_DATA = {
     "noindexJapanDetails": true,
     "noindexDirectoryPages": true,
     "stats": {
-      "total": 223,
-      "active": 23,
-      "ending": 10,
-      "expired": 200,
+      "total": 228,
+      "active": 22,
+      "ending": 12,
+      "expired": 206,
       "flight": 24,
-      "dining": 199,
+      "dining": 204,
       "hotel": 0
     }
   },
   "deals": [
-    {
-      "id": "dining-regal-kowloon-banyan-xmas-20261121",
-      "category": "dining",
-      "title": "尖沙咀富豪九龍酒店芊妍廳「聖誕天王自助餐」：晚餐 HK$615/位起（62 折）",
-      "subtitle": "早鳥 7 折 · 12/24–26 及 31 晚餐、12/25–26 及 1/1 午餐 · 鱈場蟹腳／和牛肉眼／堂煎法國鴨肝",
-      "venue": "尖沙咀麼地道 71 號富豪九龍酒店 3 樓 芊妍廳",
-      "priceLabel": "聖誕天王自助晚餐盛宴 HK$615/位起（原價 HK$988/位起，約 62 折，12/24–26 及 12/31 適用）；聖誕天王自助午餐盛宴 HK$479/位起（原價 HK$768/位起，約 7 折，12/25–26 及 1/1 適用）；加一以 KKday 頁面及現場為準",
-      "priceValue": 615,
-      "originalLabel": "原價晚餐 HK$988/位起、午餐 HK$768/位起（KKday 早鳥 7 折，U Food 引述）",
-      "discountPct": 62,
-      "endsAt": "2026-12-31T22:00:00+08:00",
-      "period": "使用日期：自助晚餐 2026-12-24 至 12-26 及 12-31；自助午餐 2026-12-25 至 12-26 及 2027-01-01；早鳥優惠期以 KKday 產品頁為準，售完即止",
-      "summary": "尖沙咀富豪九龍酒店芊妍廳今年聖誕推出「天王自助餐盛宴」，KKday 早鳥 7 折：自助晚餐 HK$615/位起（原價 HK$988，約 62 折），12 月 24 至 26 日及 31 日適用；自助午餐 HK$479/位起（原價 HK$768，約 7 折），12 月 25、26 日及 1 月 1 日適用。菜式包括鱈場蟹腳、海蝦、龍蝦、日式原隻鮑魚及多款刺身，肉食有澳洲和牛肉眼及堂煎法國鴨肝，另有即煮海膽醬意大利粉，甜品以火焰雪山作結。這間是首次收錄，適合想避開連鎖酒店人潮的讀者。名額有限，以 KKday 頁面為準。",
-      "highlights": [
-        "聖誕晚餐 HK$615/位起（原價 HK$988，約 62 折）",
-        "聖誕午餐 HK$479/位起（原價 HK$768，約 7 折）",
-        "鱈場蟹腳、龍蝦、原隻鮑魚、澳洲和牛肉眼",
-        "堂煎法國鴨肝、即煮海膽醬意大利粉、火焰雪山",
-        "晚餐 12/24–26 及 31；午餐 12/25–26 及 1/1"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E8%B1%AA%E4%B9%9D%E9%BE%8D%E9%85%92%E5%BA%97%20%E8%8A%8A%E5%A6%8D%E5%BB%B3",
-      "sourceLabel": "U Food（2026-11-19）KKday 聖誕早鳥合集 · KKday 產品頁 153914",
-      "sourceUrl": "https://ufood.com.hk/restaurant/news/detail/20119730",
-      "bookingUrl": "https://www.kkday.com/zh-hk/product/153914",
-      "tags": [
-        "自助餐",
-        "聖誕",
-        "酒店餐飲",
-        "尖沙咀",
-        "KKday"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-lukkwok-lemenu-xmas-20261122",
-      "category": "dining",
-      "title": "灣仔六國酒店 Le Menu 聖誕自助晚餐：54 折 HK$499／位，另送 1 小時＋升級無限暢飲",
-      "subtitle": "2 小時變 3 小時 · 波士頓龍蝦／雪花蟹腳／佛跳牆每位一客 · 四場即席烹調表演 · 汽水啤酒紅白酒氣泡酒任飲",
-      "venue": "灣仔告士打道 72 號六國酒店 1 樓 Le Menu 西餐廳",
-      "priceLabel": "2 小時自助晚餐（另送 1 小時）連升級無限暢飲 HK$499／位起（原價 HK$977／位起，約 54 折，聖誕檔期適用）；果漾花語下午茶自助餐二人同行 HK$239／位起（原價 HK$438，約 43 折）；半自助午餐 HK$148／位起（原價 HK$207，約 78 折）",
-      "priceValue": 499,
-      "originalLabel": "原價自助晚餐 HK$977／位起（KKday 產品頁 121621，U Food 引述）",
-      "discountPct": 54,
-      "endsAt": "2026-12-31T22:00:00+08:00",
-      "period": "使用日期：聖誕及節日檔期（KKday 產品頁顯示最早可預訂日 2026-11-20，各方案適用日期不同）；自助晚餐供應時間 18:00–22:00，加送 1 小時後可坐到約 23:00；預訂期以 KKday 頁面為準，售完即止",
-      "summary": "灣仔六國酒店 Le Menu 西餐廳今年聖誕推出「冬日盛宴自助晚餐」，經 KKday 預訂 2 小時自助晚餐（另送 1 小時）HK$499／位起，原價 HK$977，大約 54 折，並獨家升級無限暢飲汽水、凍果汁、啤酒、紅白酒及氣泡酒，等於用 54 折價錢食足 3 小時。海鮮有波士頓龍蝦、加拿大雪花蟹腳及麵包蟹，每位賓客另享一客佛跳牆；肉車區供應威靈頓牛柳、聖誕燒火雞及火腿、燒肉眼扒及片皮鵝，刺身壽司即叫即做。每晚設四場即席烹調表演，包括紅燒扣鮑魚鴨掌、慢煮煙燻牛柳、火焰雪山及蜜桃梅爾巴，甜品有聖誕樹頭蛋糕、聖誕布甸及 Häagen-Dazs 雪糕。惠顧自助晚餐可享晚上 6 至 10 時免費泊車。同場下午茶自助餐二人同行 HK$239／位起（原價 HK$438，43 折），半自助午餐 HK$148 起。這是六國酒店首次收錄，價格以酒店及 KKday 官方公佈為準。",
-      "highlights": [
-        "自助晚餐 HK$499／位起（原價 HK$977，54 折）",
-        "2 小時用餐另送 1 小時，變相食足 3 小時",
-        "升級無限暢飲：汽水、啤酒、紅白酒、氣泡酒",
-        "波士頓龍蝦、雪花蟹腳、每位一客佛跳牆",
-        "四場即席烹調表演；晚上 6–10 時免費泊車"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%85%AD%E5%9C%8B%E9%85%92%E5%BA%97%20Le%20Menu%20%E7%81%A3%E4%BB%94",
-      "sourceLabel": "U Food（KKday 聖誕早鳥合集）· KKday 產品頁 121621 · HyperAir 方案頁",
-      "sourceUrl": "https://ufood.com.hk/restaurant/news/detail/20114045",
-      "bookingUrl": "https://www.kkday.com/zh-hk/product/121621",
-      "tags": [
-        "自助餐",
-        "聖誕",
-        "酒店餐飲",
-        "灣仔",
-        "KKday",
-        "無限暢飲"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-kowloonhotel-harbourview-xmas-20261121",
-      "category": "dining",
-      "title": "尖沙咀九龍酒店倚窗閣聖誕除夕自助餐：晚餐 HK$531/位起（6 折），買一送一碼後人均 HK$455",
-      "subtitle": "12/24–26 及 31 晚餐 · 12/24–27 午餐 7 折 HK$366 起 · 全包無限暢飲 · 碼 DB11KL50 再享 11% OFF 最高減 $50",
-      "venue": "尖沙咀彌敦道 19–21 號九龍酒店 2 樓 倚窗閣",
-      "priceLabel": "聖誕除夕自助晚餐 成人 HK$531/位起（原價 HK$834/位起，約 6 折）、兒童低至 HK$299；聖誕自助午餐 HK$366/位起（原價 HK$526/位起，約 7 折）；獨家快閃成人買一送一：晚餐 HK$910/2 位（人均 HK$455）、午餐 HK$550/2 位（人均 HK$275），輸入碼 DB11KL50 享 11% OFF 最高減 HK$50；所有方案包無限暢飲指定飲料及果汁",
-      "priceValue": 531,
-      "originalLabel": "原價晚餐 HK$834/位起、午餐 HK$526/位起（KKday 聖誕早鳥，U Food 引述）",
-      "discountPct": 60,
-      "endsAt": "2026-12-31T23:59:00+08:00",
-      "period": "使用日期：自助晚餐 2026-12-24 至 12-26 及 12-31；自助午餐 2026-12-24 至 12-27；預訂期以 KKday 產品頁為準，售完即止",
-      "summary": "尖沙咀九龍酒店倚窗閣的聖誕除夕自助餐，晚餐成人 HK$531/位起（原價 HK$834，約 6 折）、兒童低至 HK$299，12 月 24 至 26 日及 31 日適用；自助午餐 HK$366/位起（原價 HK$526，約 7 折），12 月 24 至 27 日適用。全部方案包無限暢飲指定飲料及果汁。另外有獨家快閃成人買一送一：晚餐 HK$910/2 位（人均 HK$455）、午餐 HK$550/2 位（人均 HK$275），結帳輸入碼【DB11KL50】再享 11% OFF、最高減 HK$50。菜式有燒聖誕火雞及火腿伴金巴倫子汁、雜錦日式刺身、壽司卷物、冰島小龍蝦蟹子雞蛋沙律等。名額有限售完即止，以 KKday 頁面為準。",
-      "highlights": [
-        "聖誕除夕晚餐 HK$531/位起（原價 HK$834，約 6 折）",
-        "聖誕午餐 HK$366/位起（原價 HK$526，約 7 折）",
-        "成人買一送一：晚餐人均 HK$455、午餐 HK$275",
-        "碼 DB11KL50 再享 11% OFF（最高減 $50）",
-        "全包無限暢飲指定飲料及果汁"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E9%BE%8D%E9%85%92%E5%BA%97%20%E5%80%9A%E7%AA%97%E9%96%A3%20%E5%B0%96%E6%B2%99%E5%92%80",
-      "sourceLabel": "U Food（2026-11-19）KKday 聖誕早鳥合集 · KKday 產品頁 120782",
-      "sourceUrl": "https://ufood.com.hk/restaurant/news/detail/20119730",
-      "bookingUrl": "https://www.kkday.com/zh-hk/product/120782",
-      "tags": [
-        "自助餐",
-        "聖誕",
-        "除夕",
-        "酒店餐飲",
-        "尖沙咀",
-        "KKday"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-shnewdazhong-whitecrab-20261122",
-      "category": "dining",
-      "title": "上海新大眾「蟹中寶玉」白玉蟹 90 分鐘放題：HK$388／位（66 折），11/23 18:00 開搶",
-      "subtitle": "旺角／黃大仙三店適用 · 4–5 両蟹公＋3.5 両蟹乸任食 · 清蒸鹽焗避風塘花雕蒸無限追加 · 蟹粉撈麵小籠包任食",
-      "venue": "旺角彌敦道 726 號 9 樓全層｜黃大仙鳳德道 13 號地舖｜黃大仙飛鳳街 46 號 A 地下",
-      "priceLabel": "白玉蟹 90 分鐘任食 HK$388／位（原價星期一至四 HK$588、星期五至日及公眾假期 HK$628，約 66 折／62 折）；2 位起 HK$450／位（一至四）、HK$480／位（五六日）；買三送一 4 位平均 HK$441／位起；正宗江蘇清水大閘蟹放題 2 位起 HK$328／位起（一至四，約 7 折）；現場另收服務費每位 HK$80（現金）",
-      "priceValue": 388,
-      "originalLabel": "原價白玉蟹放題 HK$588／位（星期一至四）、HK$628／位（星期五至日及公眾假期）",
-      "discountPct": 66,
-      "endsAt": "2026-12-31T23:59:00+08:00",
-      "period": "預訂期：2026-11-23 18:00 至 11-29 23:59（KKday 快閃）；使用期：2026-11-24 至 12-31（12-19 至 12-22 不適用）；限 90 分鐘用餐，2 位起訂",
-      "summary": "上海新大眾大閘蟹專門店推出全港獨家的「蟹中寶玉」白玉蟹 90 分鐘任食放題，11 月 23 日傍晚 6 時在 KKday 開搶，快閃價 HK$388／位，原價平日 HK$588、週末及公眾假期 HK$628，大約 62 至 66 折。白玉蟹被稱為「蟹中愛馬仕」，外殼半透明乳白、蟹膏帶奶香及鹹蛋黃香，規格約 4 至 5 両蟹公配 3.5 両蟹乸，清蒸、鹽焗、避風塘及荷葉花雕蒸四種做法無限追加。放題另包 10 多款蟹粉鵝肝菜式，包括瀑布蟹黃金撈麵、爆汁蟹粉小籠包、芝士蟹粉釀蟹蓋、蟹黃鵝肝炒飯，以及黑松露薯條、咖喱角等小食，熱薑茶及汽水無限任飲。三間分店分別在旺角彌敦道、黃大仙鳳德道及黃大仙飛鳳街。要留意現場另收服務費每位 HK$80，須以現金支付；2 位起訂、用餐 90 分鐘。使用期至 12 月 31 日，12 月 19 至 22 日不適用。價格以商戶及 KKday 官方公佈為準。",
-      "highlights": [
-        "白玉蟹 90 分鐘任食 HK$388／位（原價 HK$588 起，66 折）",
-        "4–5 両蟹公＋3.5 両蟹乸，四種做法無限追加",
-        "10 多款蟹粉鵝肝菜式、小食、汽水薑茶任飲",
-        "旺角及黃大仙三間分店通用",
-        "11/23 18:00 開搶；使用期至 12/31（12/19–22 除外）"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E6%B5%B7%E6%96%B0%E5%A4%A7%E7%9C%BE%E5%A4%A7%E9%96%98%E8%9F%B9%20%E6%97%BA%E8%A7%92%E5%BD%8C%E6%95%A6%E9%81%93726%E8%99%9F",
-      "sourceLabel": "GroupBuya（2026-11-22 KKday 快閃）· U Food · Buffet Cat 價目表",
-      "sourceUrl": "https://www.groupbuya.com/jetso/557669-KKday-11%E6%9C%8823%E6%97%A518",
-      "bookingUrl": "https://www.kkday.com/zh-hk/product/251659",
-      "tags": [
-        "放題",
-        "大閘蟹",
-        "旺角",
-        "黃大仙",
-        "KKday",
-        "蟹粉"
-      ],
-      "sample": false,
-      "daysLeft": 0,
-      "status": "ending"
-    },
-    {
-      "id": "dining-harbourplaza8degrees-xmas-buffet-20261122",
-      "category": "dining",
-      "title": "土瓜灣 8 度海逸酒店聖誕自助餐：晚餐 HK$374 起（5 折），12 月即開生蠔回歸",
-      "subtitle": "12/14–1/1 節日檔期 · 聖誕午餐 HK$314 · 半自助午餐 HK$221 · 雙人聖誕下午茶 HK$256 · 購買期至 11/24",
-      "venue": "土瓜灣九龍城道 199 號 8 度海逸酒店地下 8 度餐廳 Café 8 Degrees",
-      "priceLabel": "聖誕自助晚餐成人 HK$374／位起（原價 HK$748，約 5 折）；聖誕自助午餐成人 HK$314／位起（原價約 HK$628）；聖誕半自助午餐 HK$221；雙人聖誕下午茶 HK$256（第二位加 HK$28 起，人均 HK$128）；The Pool Bar 六道菜節日晚餐 2 位 HK$826 起（人均 HK$413）；以上未包服務費，餐廳現場另收原價加一",
-      "priceValue": 374,
-      "originalLabel": "原價自助晚餐 HK$748／位（GroupBuya 引 KKday 聖誕早鳥快閃）",
-      "discountPct": 50,
-      "endsAt": "2027-01-01T22:00:00+08:00",
-      "period": "購買期：2026-11-18 15:00 至 11-24 23:59（KKday 快閃）；用餐期：2026-12-14 至 2027-01-01（節日及聖誕自助餐）；11 月「極品蟹賞」自助晚餐至 11-30，12-01 起自助晚餐加入即開生蠔",
-      "summary": "土瓜灣 8 度海逸酒店 8 度餐廳推出聖誕及節日自助餐快閃，12 月 14 日至 2027 年 1 月 1 日供應，自助晚餐成人 HK$374／位起、自助午餐 HK$314／位起，對比原價 HK$748 大約 5 折，是九龍區少數真正半價的聖誕 buffet。12 月 1 日起自助晚餐加入即開生蠔，冰鎮海鮮有鱈場蟹腳及麵包蟹，熱食有蒜蓉辣椒蒸扇貝、澳洲草飼有骨肉眼扒、香煎鴨肝配黑松露汁。不想食晚餐的話，聖誕半自助午餐 HK$221，雙人聖誕下午茶 HK$256（第二位加 HK$28 起）人均 HK$128，The Pool Bar 六道菜節日晚餐 2 位 HK$826 起。要留意 KKday 價未包服務費，現場會按原價另收加一；11 月 30 日前惠顧「極品蟹賞」自助晚餐每位另送兩隻清蒸大閘蟹。購買期至 11 月 24 日，價格以酒店及 KKday 官方公佈為準。",
-      "highlights": [
-        "聖誕自助晚餐 HK$374／位起（原價 HK$748，5 折）",
-        "聖誕自助午餐 HK$314／位起",
-        "12/1 起自助晚餐即開生蠔回歸",
-        "雙人聖誕下午茶 HK$256（人均 HK$128）",
-        "購買期至 11/24；用餐 12/14–2027/1/1"
-      ],
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=8%E5%BA%A6%E6%B5%B7%E9%80%B8%E9%85%92%E5%BA%97%208%20%E5%BA%A6%E9%A4%90%E5%BB%B3%20%E5%9C%9F%E7%93%9C%E7%81%A3",
-      "sourceLabel": "RunHotel（2026-11-19）· GroupBuya（2026-11-17 KKday 聖誕早鳥）· KKday 產品頁 115719",
-      "sourceUrl": "https://www.runhotel.hk/harbour-plaza-8-degrees-christmas-buffet-2026/",
-      "bookingUrl": "https://www.kkday.com/zh-hk/product/115719",
-      "tags": [
-        "自助餐",
-        "聖誕",
-        "酒店餐飲",
-        "土瓜灣",
-        "KKday",
-        "5折"
-      ],
-      "sample": false,
-      "daysLeft": 1,
-      "status": "ending"
-    },
-    {
-      "id": "dining-hotelease-eatease-xmas-bogo-20261227",
-      "category": "dining",
-      "title": "旭逸酒店．荃灣 Eat@ease 聖誕佛跳牆海鮮自助晚餐買一送一：人均 HK$323（原價 HK$592／位）",
-      "subtitle": "KKday 快閃 · 2 位 HK$646／4 位 HK$1,292 · 每位奉送一品佛跳牆 · 任食即開生蠔及鱈場蟹腳",
-      "venue": "Eat@ease，旭逸酒店．荃灣 1 樓（葵涌圳邊街 15–19 號）",
-      "priceLabel": "【買一送一】HK$646／2 位（人均 HK$323，原價 HK$592／位，約 55 折）；【買二送二】HK$1,292／4 位（人均 HK$323）；另設 6 折 HK$350／位起",
-      "priceValue": 323,
-      "originalLabel": "KKday 標原價 HK$592／位（已包加一；酒店官網標成人 HK$538 另收加一）",
-      "discountPct": 45,
-      "endsAt": "2027-01-01T23:59:00+08:00",
-      "period": "適用日期：2026-12-19 至 12-23、12-31 及 2027-01-01，用餐時段 18:00–21:30；買一送一最少須購買 2 位、買二送二最少 4 位，大小同價。預訂一經確認不得取消或修改，不可與其他優惠同時使用。供應及價錢以 KKday 及酒店官方公佈為準。",
-      "summary": "旭逸酒店．荃灣 Eat@ease 聖誕推出佛跳牆「蠔華 生蠔、海鮮」自助晚餐，KKday 快閃買一送一 2 位 HK$646（人均 HK$323，原價 HK$592／位，約 55 折），另有買二送二 4 位 HK$1,292。每位奉送嚐味一品佛跳牆（鮑魚、海參、海鮮），任食即開生蠔、鱈場蟹腳、冰鎮海鮮、雜錦刺身、日式爐端燒、香燒澳洲肉眼扒、脆皮燒乳豬及太史五蛇羹。適用 12/19–23、12/31 及 2027/1/1，除夕及元旦仲有得食。一切以商戶官方公佈為準。",
-      "highlights": [
-        "買一送一 2 位 HK$646（人均 HK$323，原價 HK$592／位，約 55 折）",
-        "每位奉送一品佛跳牆（鮑魚、海參、海鮮）",
-        "任食即開生蠔、鱈場蟹腳、冰鎮海鮮、刺身、爐端燒、脆皮燒乳豬",
-        "適用 12/19–23、12/31 及 2027/1/1（18:00–21:30）；買二送二 4 位 HK$1,292",
-        "地址：葵涌圳邊街 15–19 號旭逸酒店．荃灣 1 樓；查詢 3958 8355"
-      ],
-      "url": "https://www.kkday.com/zh-hk/product/161232",
-      "sourceLabel": "KKday 161232 官方產品頁 · 旭逸酒店聖誕慶典官網 · Yahoo Food／HKBuffetHunter",
-      "sourceUrl": "https://www.kkday.com/zh-hk/product/161232",
-      "bookingUrl": "https://www.kkday.com/zh-hk/product/161232",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%97%AD%E9%80%B8%E9%85%92%E5%BA%97%20%E8%8D%83%E7%81%A3%20Eat%40ease%20%E8%91%B5%E6%B6%8C%E5%9C%B3%E9%82%8A%E8%A1%9715-19%E8%99%9F",
-      "tags": [
-        "酒店自助餐",
-        "買一送一",
-        "聖誕",
-        "除夕",
-        "荃灣",
-        "生蠔"
-      ],
-      "sample": false,
-      "daysLeft": 1,
-      "status": "ending"
-    },
     {
       "id": "dining-harbourplaza-np-green-crab-bogo-20261115",
       "category": "dining",
@@ -273,7 +57,7 @@ window.DEAL_DATA = {
         "eShop"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -310,7 +94,7 @@ window.DEAL_DATA = {
         "聖誕"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -347,7 +131,7 @@ window.DEAL_DATA = {
         "預告場"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -383,7 +167,7 @@ window.DEAL_DATA = {
         "預告場"
       ],
       "sample": false,
-      "daysLeft": 3,
+      "daysLeft": 1,
       "status": "ending"
     },
     {
@@ -418,8 +202,8 @@ window.DEAL_DATA = {
         "Klook 快閃"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 2,
+      "status": "ending"
     },
     {
       "id": "dining-teppanyaki-haige-tst-jan-bogo-20261229",
@@ -453,8 +237,8 @@ window.DEAL_DATA = {
         "KKday 快閃"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 2,
+      "status": "ending"
     },
     {
       "id": "dining-hyatt-tst-jan-b2g2-20261229",
@@ -488,8 +272,8 @@ window.DEAL_DATA = {
         "尖沙咀"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 2,
+      "status": "ending"
     },
     {
       "id": "dining-lhotel-islandsouth-ion-jan-bogo-20261229",
@@ -523,8 +307,8 @@ window.DEAL_DATA = {
         "Klook 快閃"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 2,
+      "status": "ending"
     },
     {
       "id": "dining-goldcoast-cafelagoon-second12-jan-20261229",
@@ -558,8 +342,8 @@ window.DEAL_DATA = {
         "Klook 快閃"
       ],
       "sample": false,
-      "daysLeft": 4,
-      "status": "active"
+      "daysLeft": 2,
+      "status": "ending"
     },
     {
       "id": "dining-wmhotel-cafewm-second1-20261223",
@@ -594,8 +378,8 @@ window.DEAL_DATA = {
         "12/23開賣"
       ],
       "sample": false,
-      "daysLeft": 5,
-      "status": "active"
+      "daysLeft": 3,
+      "status": "ending"
     },
     {
       "id": "dining-royalpark-palatial-jan-bogo-20261231",
@@ -630,7 +414,144 @@ window.DEAL_DATA = {
         "1月快閃"
       ],
       "sample": false,
-      "daysLeft": 5,
+      "daysLeft": 3,
+      "status": "ending"
+    },
+    {
+      "id": "dining-lungting-teppanyaki-jan-20270102",
+      "category": "dining",
+      "title": "龍亭鐵板燒「極品海膽和牛龍蝦十道」午市快閃 HK$120／位（原價 HK$1,788）",
+      "subtitle": "KKday 12/30 15:00 開搶至 2027-01-05 · 中環／尖沙咀／佐敦／大埔／元朗 5 店適用",
+      "venue": "龍亭鐵板燒（中環、尖沙咀、佐敦、大埔、元朗）",
+      "priceLabel": "限量午市十道鐵板燒 HK$120／位（原價 HK$1,788／位，約 7 折）；同款午市兩位起訂 HK$388／位",
+      "priceValue": 120,
+      "originalLabel": "極品海膽和牛龍蝦十道午市原價 HK$1,788／位；現場另收原價加一服務費",
+      "discountPct": 93,
+      "endsAt": "2027-01-05T23:59:00+08:00",
+      "period": "預訂：2026-12-30 15:00 至 2027-01-05 23:59。使用：午市快閃 2027-01-04 至 01-29（星期一至五）；全日其他套餐 2026-12-31 至 2027-01-31",
+      "summary": "龍亭鐵板燒經 KKday 推出 1 月新年快閃，12 月 30 日下午 3 時開搶。「極品海膽和牛龍蝦十道鐵板燒」午市限量 HK$120／位，原價 HK$1,788／位，折幅約 93%；同款午市兩位起訂為 HK$388／位。另有「金沙拖羅鵝肝和牛盛宴十三品」全日 HK$488／位（原價 HK$976／位）、高級廚師發板十二品 HK$690／位（原價 HK$1,780／位）。每單訂 6 位以上送約 3 斤帝王蟹，當日壽星同行送魚子醬蛋糕。現場另收原價加一，訂單確認後不可取消或退款；一切以 KKday 及商戶官方公佈為準。",
+      "highlights": [
+        "KKday 12/30 15:00 開搶，預訂至 2027-01-05 23:59",
+        "午市極品海膽和牛龍蝦十道 HK$120／位，原價 HK$1,788／位",
+        "午市使用期 2027-01-04 至 01-29（星期一至五），5 間分店適用",
+        "全日還原價套餐包括十三品 HK$488／位（原價 HK$976／位）",
+        "現場另收原價加一服務費；以 KKday 及商戶官方公佈為準"
+      ],
+      "url": "https://www.kkday.com/zh-hk/",
+      "sourceLabel": "GroupBuya 559237／559133（KKday 快閃合集，2027-01-02 更新）",
+      "sourceUrl": "https://www.groupbuya.com/jetso/559237-KKday-1%E6%9C%884%E6%97%A512",
+      "tags": [
+        "龍亭鐵板燒",
+        "KKday",
+        "1折",
+        "鐵板燒",
+        "新年快閃"
+      ],
+      "sample": false,
+      "daysLeft": 3,
+      "status": "ending"
+    },
+    {
+      "id": "dining-teahouse-dimsum-jan-20270102",
+      "category": "dining",
+      "title": "茶皇殿／茶皇漁港「十大全手工點心盛」2 位 HK$149（原價 HK$338，約 44 折）",
+      "subtitle": "KKday 獨家快閃 · 12/31 15:00 開搶至 2027-01-06 · 全港 9 間分店適用",
+      "venue": "茶皇殿（旺角、油塘、何文田、觀塘、葵涌、啟德、荃灣、土瓜灣）及茶皇漁港（屯門）",
+      "priceLabel": "星期一至五 HK$149／2 位（人均 HK$74.5，約 44 折）；星期六、日及元旦 HK$176／2 位（人均 HK$88，53 折）",
+      "priceValue": 74.5,
+      "originalLabel": "原價 HK$338／2 位；現場另收原價加一服務費及每位茶芥",
+      "discountPct": 56,
+      "endsAt": "2027-01-06T23:59:00+08:00",
+      "period": "預訂：2026-12-31 15:00 至 2027-01-06 23:59。使用：2026-12-31 至 2027-02-26（星期一至五適用；1 月 29 至 31 日及 2 月 4 至 14 日除外）；星期六、日及 1 月 1 日按 HK$176／2 位計。午市 11:30 起入座、14:00 前離座；下午茶 14:00 起入座、16:30 前離座",
+      "summary": "茶皇殿及茶皇漁港經 KKday 推出「十大全手工點心・即叫即蒸點心盛」2 位裝快閃，平日 HK$149／2 位，較原價 HK$338／2 位平約 56%，人均 HK$74.5。包蟹籽燒賣皇、招牌蝦餃皇、竹炭黑金流沙包、杏汁花膠灌湯餃等十款點心，全港 9 間分店適用。同場加推自撈鮮活阿拉斯加蟹 HK$188／斤（原價 HK$338／斤）及 4 斤長腳蟹盛宴 7 折。每套供 2 位用，只限堂食散座，訂單確認後不可取消、更改或退款；一切以 KKday 及商戶官方公佈為準。",
+      "highlights": [
+        "KKday 12/31 15:00 開搶，預訂至 2027-01-06 23:59",
+        "平日 2 位 HK$149（人均 HK$74.5），原價 HK$338／2 位，約 44 折",
+        "十款全手工即叫即蒸點心，旺角／觀塘／荃灣／屯門等 9 店適用",
+        "現場另收原價加一服務費及每位茶芥；週末及元旦按 HK$176／2 位",
+        "使用期至 2027-02-26，1/29–31 及 2/4–14 除外；以官方公佈為準"
+      ],
+      "url": "https://www.kkday.com/zh-hk/",
+      "sourceLabel": "GroupBuya 559237／559166（KKday 快閃合集，2027-01-02 更新）",
+      "sourceUrl": "https://www.groupbuya.com/jetso/559237-KKday-1%E6%9C%884%E6%97%A512",
+      "tags": [
+        "茶皇殿",
+        "點心",
+        "KKday",
+        "44折",
+        "放題",
+        "1月快閃"
+      ],
+      "sample": false,
+      "daysLeft": 4,
+      "status": "active"
+    },
+    {
+      "id": "dining-kinsenhong-crabroe-bogo-20270102",
+      "category": "dining",
+      "title": "荃灣堅信號上海生煎皇「流金蟹黃」套餐買一送一，2 位 HK$128（人均 HK$64）",
+      "subtitle": "KKday 快閃 · 12/31 18:00 開搶至 2027-01-06 · 原價 HK$340／2 位，約 38 折",
+      "venue": "荃灣楊屋道 1 號荃新天地地下 G76A 及 G76B 號舖 堅信號上海生煎皇",
+      "priceLabel": "蟹黃拌麵套餐 2 位 HK$128（人均 HK$64，原價 HK$340／2 位）；蟹粉薺菜炒年糕套餐 2 位 HK$126（人均 HK$63，原價 HK$336／2 位）",
+      "priceValue": 63,
+      "originalLabel": "蟹黃拌麵原價 HK$340／2 位、蟹粉炒年糕原價 HK$336／2 位；約 38 折",
+      "discountPct": 62,
+      "endsAt": "2027-01-06T23:59:00+08:00",
+      "period": "預訂：2026-12-31 18:00 至 2027-01-06 23:59。使用：即日至 2027-01-31，營業時間 08:00–22:00；每次須購買 2 位，可分次兌換，適用堂食及外賣自取（外賣盒費另計）",
+      "summary": "荃灣荃新天地「堅信號上海生煎皇」經 KKday 推出「流金蟹黃」系列買一送一。蟹黃拌麵套餐（金箔蟹粉小籠包 2 個＋蟹黃拌麵配薑茶＋熱茉香綠茶）2 位 HK$128，原價 HK$340／2 位；蟹粉薺菜炒年糕套餐 2 位 HK$126，原價 HK$336／2 位，折後人均低至 HK$63，約 38 折。只限荃新天地分店，點餐前須出示電子憑證，不可與其他優惠同時使用，訂單確認後不可取消、更改或退款；一切以 KKday 及商戶官方公佈為準。",
+      "highlights": [
+        "KKday 12/31 18:00 開搶，預訂至 2027-01-06 23:59",
+        "蟹黃拌麵套餐 2 位 HK$128（人均 HK$64），原價 HK$340／2 位",
+        "蟹粉薺菜炒年糕套餐 2 位 HK$126（人均 HK$63），原價 HK$336／2 位",
+        "均包金箔蟹粉小籠包 2 個，可分次兌換，堂食及外賣自取均適用",
+        "只限荃灣荃新天地分店；以 KKday 及商戶官方公佈為準"
+      ],
+      "url": "https://www.kkday.com/zh-hk/",
+      "sourceLabel": "GroupBuya 559237／559166（KKday 快閃合集，2027-01-02 更新）",
+      "sourceUrl": "https://www.groupbuya.com/jetso/559237-KKday-1%E6%9C%884%E6%97%A512",
+      "tags": [
+        "堅信號",
+        "荃灣",
+        "買一送一",
+        "KKday",
+        "蟹黃",
+        "38折"
+      ],
+      "sample": false,
+      "daysLeft": 4,
+      "status": "active"
+    },
+    {
+      "id": "dining-harbourplaza-np-green-jan-bogo-20270102",
+      "category": "dining",
+      "title": "北角海逸綠怡咖啡廳 1 月新輪自助晚餐買一送一，人均 HK$450 起（已包加一）",
+      "subtitle": "KKday 12/31 12:00 開搶至 2027-01-06 · 另設「第 2 位 HK$1」連無限暢飲 HK$912／2 位起",
+      "venue": "香港北角英皇道 665 號北角海逸酒店 2 樓綠怡咖啡廳（港鐵鰂魚涌站 C 出口）",
+      "priceLabel": "自助晚餐買一送一 HK$900／2 位起（人均 HK$450，12/31–1/3 蟹腳・花膠燕窩）；1/7–2/28 惹味東南亞・龍蝦蟹饌 HK$912／2 位（人均 HK$456）；第 2 位 HK$1 連暢飲 HK$912／2 位起",
+      "priceValue": 450,
+      "originalLabel": "第 2 位 HK$1 方案標示原價 HK$834／位起；買一送一方案已包加一服務費",
+      "endsAt": "2027-01-06T23:59:00+08:00",
+      "period": "預訂：2026-12-31 12:00 至 2027-01-06 23:59。使用：2026-12-31 至 2027-02-28；自助晚餐 18:30–22:00（第 2 位 HK$1 由 2027-01-01 起適用）；自助早午餐買二送二 HK$1,148／4 位起",
+      "summary": "北角海逸酒店綠怡咖啡廳經 KKday 推出新年新一輪自助餐快閃，12 月 31 日中午開搶、預訂至 2027 年 1 月 6 日，使用期延至 2 月 28 日。自助晚餐買一送一 12/31 至 1/3「蟹腳・花膠燕窩尊尚盛宴」HK$900／2 位（人均 HK$450，已包加一）；1/7 起轉「惹味東南亞・龍蝦蟹饌」HK$912／2 位（人均 HK$456），配鱈場蟹腳、刺身、燒肉眼及 MÖVENPICK 雪糕。另設第 2 位 HK$1 連無限暢飲汽水及紅白酒 HK$912／2 位起、買二送二 HK$1,820／4 位起，以及 KITKAT 下午茶 7 折 HK$195／位。所有價目已包加一，訂單確認後不可取消、退款或更改；一切以 KKday 及酒店官方公佈為準。",
+      "highlights": [
+        "KKday 12/31 12:00 開搶，預訂至 2027-01-06 23:59",
+        "自助晚餐買一送一 HK$900／2 位起（人均 HK$450，已包加一）",
+        "另設「第 2 位 HK$1」連無限暢飲 HK$912／2 位起（原價 HK$834／位起）",
+        "1/7 起新主題「惹味東南亞・龍蝦蟹饌」，使用期至 2027-02-28",
+        "自助晚餐可免費泊車 3 小時，先到先得；以 KKday 及酒店官方公佈為準"
+      ],
+      "url": "https://www.kkday.com/zh-hk/",
+      "sourceLabel": "GroupBuya 559237／559166（KKday 快閃合集，2027-01-02 更新）",
+      "sourceUrl": "https://www.groupbuya.com/jetso/559237-KKday-1%E6%9C%884%E6%97%A512",
+      "tags": [
+        "北角海逸",
+        "綠怡咖啡廳",
+        "買一送一",
+        "自助晚餐",
+        "KKday"
+      ],
+      "sample": false,
+      "daysLeft": 4,
       "status": "active"
     },
     {
@@ -664,7 +585,42 @@ window.DEAL_DATA = {
         "2027新年"
       ],
       "sample": false,
-      "daysLeft": 10,
+      "daysLeft": 8,
+      "status": "active"
+    },
+    {
+      "id": "dining-fullerton-lighthouse-jan111-20270102",
+      "category": "dining",
+      "title": "富麗敦海洋公園星耀廳「春日暖意」新年輪 HK$111／位（晚餐原價 HK$922）",
+      "subtitle": "KKday 2027-01-04 12:00 開搶至 01-10 · 1 月指定平日午／晚自助餐，已包加一",
+      "venue": "黃竹坑海洋徑 3 號香港富麗敦海洋公園酒店 星耀廳 The Lighthouse",
+      "priceLabel": "自助晚餐 HK$111／位（原價 HK$922／位，約 12 折）；自助午餐 HK$111／位（原價 HK$537／位，約 21 折）；均已包加一",
+      "priceValue": 111,
+      "originalLabel": "自助晚餐原價 HK$922／位、自助午餐原價 HK$537／位（已包加一）；另有 BOGO、第 2 位 +$28、第 3 位 +$218 等組合",
+      "discountPct": 88,
+      "endsAt": "2027-01-10T23:59:00+08:00",
+      "period": "預訂：2027-01-04 12:00 至 01-10 23:59（售完即止）。使用：自助晚餐 2027-01-05 至 01-28（星期一至四，公眾假期除外，18:00–21:30）；自助午餐 2027-01-05 至 01-29（星期一至五，公眾假期除外，12:00–14:30）；其他快閃組合用至 2027-02-28",
+      "summary": "香港富麗敦海洋公園酒店星耀廳經 KKday 推出 2027 年 1 月新年輪「春日暖意・滋味盛宴」快閃，1 月 4 日中午 12 時開搶、預訂至 1 月 10 日。指定平日自助午餐及自助晚餐同價 HK$111／位，已包加一服務費，較原價 HK$537／HK$922 低至約 12 折；亦設買一送一、第 2 位 +HK$28、第 3 位 +HK$218 等組合（午餐人均 HK$268 起、晚餐人均 HK$408 起，用至 2 月 28 日），並送星耀廊蛋糕正價 8 折優惠碼。只適用成人，小童 3–11 歲按正價加一收費；訂單確認後不可取消、更改或退款；一切以 KKday 及酒店官方公佈為準。",
+      "highlights": [
+        "KKday 2027-01-04 12:00 開搶，預訂至 01-10 23:59",
+        "1 月指定平日午／晚自助餐同價 HK$111／位，已包加一",
+        "晚餐原價 HK$922／位（約 12 折）、午餐原價 HK$537／位（約 21 折）",
+        "另有買一送一／第 2 位 +$28／第 3 位 +$218 等組合，用至 2027-02-28",
+        "酒店提供往返海洋公園港鐵站 B 出口免費穿梭巴士；以官方公佈為準"
+      ],
+      "url": "https://www.kkday.com/zh-hk/",
+      "sourceLabel": "GroupBuya 559237／559166＋Big Fun Trip 自助餐總表（2027-01-02）",
+      "sourceUrl": "https://www.groupbuya.com/jetso/559237-KKday-1%E6%9C%884%E6%97%A512",
+      "tags": [
+        "富麗敦",
+        "星耀廳",
+        "KKday",
+        "HK$111",
+        "自助餐",
+        "預告場"
+      ],
+      "sample": false,
+      "daysLeft": 8,
       "status": "active"
     },
     {
@@ -701,7 +657,7 @@ window.DEAL_DATA = {
         "冬日暖身"
       ],
       "sample": false,
-      "daysLeft": 20,
+      "daysLeft": 18,
       "status": "active"
     },
     {
@@ -737,7 +693,7 @@ window.DEAL_DATA = {
         "燃油附加費"
       ],
       "sample": false,
-      "daysLeft": 31,
+      "daysLeft": 29,
       "status": "active"
     },
     {
@@ -773,7 +729,7 @@ window.DEAL_DATA = {
         "冬日暖身"
       ],
       "sample": false,
-      "daysLeft": 31,
+      "daysLeft": 29,
       "status": "active"
     },
     {
@@ -809,7 +765,7 @@ window.DEAL_DATA = {
         "蛇王芬"
       ],
       "sample": false,
-      "daysLeft": 38,
+      "daysLeft": 36,
       "status": "active"
     },
     {
@@ -846,7 +802,7 @@ window.DEAL_DATA = {
         "東瀛の味"
       ],
       "sample": false,
-      "daysLeft": 90,
+      "daysLeft": 88,
       "status": "active"
     },
     {
@@ -7902,6 +7858,222 @@ window.DEAL_DATA = {
         "旺角",
         "KKday快閃",
         "12/24開賣"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-regal-kowloon-banyan-xmas-20261121",
+      "category": "dining",
+      "title": "尖沙咀富豪九龍酒店芊妍廳「聖誕天王自助餐」：晚餐 HK$615/位起（62 折）",
+      "subtitle": "早鳥 7 折 · 12/24–26 及 31 晚餐、12/25–26 及 1/1 午餐 · 鱈場蟹腳／和牛肉眼／堂煎法國鴨肝",
+      "venue": "尖沙咀麼地道 71 號富豪九龍酒店 3 樓 芊妍廳",
+      "priceLabel": "聖誕天王自助晚餐盛宴 HK$615/位起（原價 HK$988/位起，約 62 折，12/24–26 及 12/31 適用）；聖誕天王自助午餐盛宴 HK$479/位起（原價 HK$768/位起，約 7 折，12/25–26 及 1/1 適用）；加一以 KKday 頁面及現場為準",
+      "priceValue": 615,
+      "originalLabel": "原價晚餐 HK$988/位起、午餐 HK$768/位起（KKday 早鳥 7 折，U Food 引述）",
+      "discountPct": 62,
+      "endsAt": "2026-12-31T22:00:00+08:00",
+      "period": "使用日期：自助晚餐 2026-12-24 至 12-26 及 12-31；自助午餐 2026-12-25 至 12-26 及 2027-01-01；早鳥優惠期以 KKday 產品頁為準，售完即止",
+      "summary": "尖沙咀富豪九龍酒店芊妍廳今年聖誕推出「天王自助餐盛宴」，KKday 早鳥 7 折：自助晚餐 HK$615/位起（原價 HK$988，約 62 折），12 月 24 至 26 日及 31 日適用；自助午餐 HK$479/位起（原價 HK$768，約 7 折），12 月 25、26 日及 1 月 1 日適用。菜式包括鱈場蟹腳、海蝦、龍蝦、日式原隻鮑魚及多款刺身，肉食有澳洲和牛肉眼及堂煎法國鴨肝，另有即煮海膽醬意大利粉，甜品以火焰雪山作結。這間是首次收錄，適合想避開連鎖酒店人潮的讀者。名額有限，以 KKday 頁面為準。",
+      "highlights": [
+        "聖誕晚餐 HK$615/位起（原價 HK$988，約 62 折）",
+        "聖誕午餐 HK$479/位起（原價 HK$768，約 7 折）",
+        "鱈場蟹腳、龍蝦、原隻鮑魚、澳洲和牛肉眼",
+        "堂煎法國鴨肝、即煮海膽醬意大利粉、火焰雪山",
+        "晚餐 12/24–26 及 31；午餐 12/25–26 及 1/1"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E8%B1%AA%E4%B9%9D%E9%BE%8D%E9%85%92%E5%BA%97%20%E8%8A%8A%E5%A6%8D%E5%BB%B3",
+      "sourceLabel": "U Food（2026-11-19）KKday 聖誕早鳥合集 · KKday 產品頁 153914",
+      "sourceUrl": "https://ufood.com.hk/restaurant/news/detail/20119730",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/153914",
+      "tags": [
+        "自助餐",
+        "聖誕",
+        "酒店餐飲",
+        "尖沙咀",
+        "KKday"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-lukkwok-lemenu-xmas-20261122",
+      "category": "dining",
+      "title": "灣仔六國酒店 Le Menu 聖誕自助晚餐：54 折 HK$499／位，另送 1 小時＋升級無限暢飲",
+      "subtitle": "2 小時變 3 小時 · 波士頓龍蝦／雪花蟹腳／佛跳牆每位一客 · 四場即席烹調表演 · 汽水啤酒紅白酒氣泡酒任飲",
+      "venue": "灣仔告士打道 72 號六國酒店 1 樓 Le Menu 西餐廳",
+      "priceLabel": "2 小時自助晚餐（另送 1 小時）連升級無限暢飲 HK$499／位起（原價 HK$977／位起，約 54 折，聖誕檔期適用）；果漾花語下午茶自助餐二人同行 HK$239／位起（原價 HK$438，約 43 折）；半自助午餐 HK$148／位起（原價 HK$207，約 78 折）",
+      "priceValue": 499,
+      "originalLabel": "原價自助晚餐 HK$977／位起（KKday 產品頁 121621，U Food 引述）",
+      "discountPct": 54,
+      "endsAt": "2026-12-31T22:00:00+08:00",
+      "period": "使用日期：聖誕及節日檔期（KKday 產品頁顯示最早可預訂日 2026-11-20，各方案適用日期不同）；自助晚餐供應時間 18:00–22:00，加送 1 小時後可坐到約 23:00；預訂期以 KKday 頁面為準，售完即止",
+      "summary": "灣仔六國酒店 Le Menu 西餐廳今年聖誕推出「冬日盛宴自助晚餐」，經 KKday 預訂 2 小時自助晚餐（另送 1 小時）HK$499／位起，原價 HK$977，大約 54 折，並獨家升級無限暢飲汽水、凍果汁、啤酒、紅白酒及氣泡酒，等於用 54 折價錢食足 3 小時。海鮮有波士頓龍蝦、加拿大雪花蟹腳及麵包蟹，每位賓客另享一客佛跳牆；肉車區供應威靈頓牛柳、聖誕燒火雞及火腿、燒肉眼扒及片皮鵝，刺身壽司即叫即做。每晚設四場即席烹調表演，包括紅燒扣鮑魚鴨掌、慢煮煙燻牛柳、火焰雪山及蜜桃梅爾巴，甜品有聖誕樹頭蛋糕、聖誕布甸及 Häagen-Dazs 雪糕。惠顧自助晚餐可享晚上 6 至 10 時免費泊車。同場下午茶自助餐二人同行 HK$239／位起（原價 HK$438，43 折），半自助午餐 HK$148 起。這是六國酒店首次收錄，價格以酒店及 KKday 官方公佈為準。",
+      "highlights": [
+        "自助晚餐 HK$499／位起（原價 HK$977，54 折）",
+        "2 小時用餐另送 1 小時，變相食足 3 小時",
+        "升級無限暢飲：汽水、啤酒、紅白酒、氣泡酒",
+        "波士頓龍蝦、雪花蟹腳、每位一客佛跳牆",
+        "四場即席烹調表演；晚上 6–10 時免費泊車"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%85%AD%E5%9C%8B%E9%85%92%E5%BA%97%20Le%20Menu%20%E7%81%A3%E4%BB%94",
+      "sourceLabel": "U Food（KKday 聖誕早鳥合集）· KKday 產品頁 121621 · HyperAir 方案頁",
+      "sourceUrl": "https://ufood.com.hk/restaurant/news/detail/20114045",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/121621",
+      "tags": [
+        "自助餐",
+        "聖誕",
+        "酒店餐飲",
+        "灣仔",
+        "KKday",
+        "無限暢飲"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-kowloonhotel-harbourview-xmas-20261121",
+      "category": "dining",
+      "title": "尖沙咀九龍酒店倚窗閣聖誕除夕自助餐：晚餐 HK$531/位起（6 折），買一送一碼後人均 HK$455",
+      "subtitle": "12/24–26 及 31 晚餐 · 12/24–27 午餐 7 折 HK$366 起 · 全包無限暢飲 · 碼 DB11KL50 再享 11% OFF 最高減 $50",
+      "venue": "尖沙咀彌敦道 19–21 號九龍酒店 2 樓 倚窗閣",
+      "priceLabel": "聖誕除夕自助晚餐 成人 HK$531/位起（原價 HK$834/位起，約 6 折）、兒童低至 HK$299；聖誕自助午餐 HK$366/位起（原價 HK$526/位起，約 7 折）；獨家快閃成人買一送一：晚餐 HK$910/2 位（人均 HK$455）、午餐 HK$550/2 位（人均 HK$275），輸入碼 DB11KL50 享 11% OFF 最高減 HK$50；所有方案包無限暢飲指定飲料及果汁",
+      "priceValue": 531,
+      "originalLabel": "原價晚餐 HK$834/位起、午餐 HK$526/位起（KKday 聖誕早鳥，U Food 引述）",
+      "discountPct": 60,
+      "endsAt": "2026-12-31T23:59:00+08:00",
+      "period": "使用日期：自助晚餐 2026-12-24 至 12-26 及 12-31；自助午餐 2026-12-24 至 12-27；預訂期以 KKday 產品頁為準，售完即止",
+      "summary": "尖沙咀九龍酒店倚窗閣的聖誕除夕自助餐，晚餐成人 HK$531/位起（原價 HK$834，約 6 折）、兒童低至 HK$299，12 月 24 至 26 日及 31 日適用；自助午餐 HK$366/位起（原價 HK$526，約 7 折），12 月 24 至 27 日適用。全部方案包無限暢飲指定飲料及果汁。另外有獨家快閃成人買一送一：晚餐 HK$910/2 位（人均 HK$455）、午餐 HK$550/2 位（人均 HK$275），結帳輸入碼【DB11KL50】再享 11% OFF、最高減 HK$50。菜式有燒聖誕火雞及火腿伴金巴倫子汁、雜錦日式刺身、壽司卷物、冰島小龍蝦蟹子雞蛋沙律等。名額有限售完即止，以 KKday 頁面為準。",
+      "highlights": [
+        "聖誕除夕晚餐 HK$531/位起（原價 HK$834，約 6 折）",
+        "聖誕午餐 HK$366/位起（原價 HK$526，約 7 折）",
+        "成人買一送一：晚餐人均 HK$455、午餐 HK$275",
+        "碼 DB11KL50 再享 11% OFF（最高減 $50）",
+        "全包無限暢飲指定飲料及果汁"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E9%BE%8D%E9%85%92%E5%BA%97%20%E5%80%9A%E7%AA%97%E9%96%A3%20%E5%B0%96%E6%B2%99%E5%92%80",
+      "sourceLabel": "U Food（2026-11-19）KKday 聖誕早鳥合集 · KKday 產品頁 120782",
+      "sourceUrl": "https://ufood.com.hk/restaurant/news/detail/20119730",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/120782",
+      "tags": [
+        "自助餐",
+        "聖誕",
+        "除夕",
+        "酒店餐飲",
+        "尖沙咀",
+        "KKday"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-shnewdazhong-whitecrab-20261122",
+      "category": "dining",
+      "title": "上海新大眾「蟹中寶玉」白玉蟹 90 分鐘放題：HK$388／位（66 折），11/23 18:00 開搶",
+      "subtitle": "旺角／黃大仙三店適用 · 4–5 両蟹公＋3.5 両蟹乸任食 · 清蒸鹽焗避風塘花雕蒸無限追加 · 蟹粉撈麵小籠包任食",
+      "venue": "旺角彌敦道 726 號 9 樓全層｜黃大仙鳳德道 13 號地舖｜黃大仙飛鳳街 46 號 A 地下",
+      "priceLabel": "白玉蟹 90 分鐘任食 HK$388／位（原價星期一至四 HK$588、星期五至日及公眾假期 HK$628，約 66 折／62 折）；2 位起 HK$450／位（一至四）、HK$480／位（五六日）；買三送一 4 位平均 HK$441／位起；正宗江蘇清水大閘蟹放題 2 位起 HK$328／位起（一至四，約 7 折）；現場另收服務費每位 HK$80（現金）",
+      "priceValue": 388,
+      "originalLabel": "原價白玉蟹放題 HK$588／位（星期一至四）、HK$628／位（星期五至日及公眾假期）",
+      "discountPct": 66,
+      "endsAt": "2026-12-31T23:59:00+08:00",
+      "period": "預訂期：2026-11-23 18:00 至 11-29 23:59（KKday 快閃）；使用期：2026-11-24 至 12-31（12-19 至 12-22 不適用）；限 90 分鐘用餐，2 位起訂",
+      "summary": "上海新大眾大閘蟹專門店推出全港獨家的「蟹中寶玉」白玉蟹 90 分鐘任食放題，11 月 23 日傍晚 6 時在 KKday 開搶，快閃價 HK$388／位，原價平日 HK$588、週末及公眾假期 HK$628，大約 62 至 66 折。白玉蟹被稱為「蟹中愛馬仕」，外殼半透明乳白、蟹膏帶奶香及鹹蛋黃香，規格約 4 至 5 両蟹公配 3.5 両蟹乸，清蒸、鹽焗、避風塘及荷葉花雕蒸四種做法無限追加。放題另包 10 多款蟹粉鵝肝菜式，包括瀑布蟹黃金撈麵、爆汁蟹粉小籠包、芝士蟹粉釀蟹蓋、蟹黃鵝肝炒飯，以及黑松露薯條、咖喱角等小食，熱薑茶及汽水無限任飲。三間分店分別在旺角彌敦道、黃大仙鳳德道及黃大仙飛鳳街。要留意現場另收服務費每位 HK$80，須以現金支付；2 位起訂、用餐 90 分鐘。使用期至 12 月 31 日，12 月 19 至 22 日不適用。價格以商戶及 KKday 官方公佈為準。",
+      "highlights": [
+        "白玉蟹 90 分鐘任食 HK$388／位（原價 HK$588 起，66 折）",
+        "4–5 両蟹公＋3.5 両蟹乸，四種做法無限追加",
+        "10 多款蟹粉鵝肝菜式、小食、汽水薑茶任飲",
+        "旺角及黃大仙三間分店通用",
+        "11/23 18:00 開搶；使用期至 12/31（12/19–22 除外）"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E6%B5%B7%E6%96%B0%E5%A4%A7%E7%9C%BE%E5%A4%A7%E9%96%98%E8%9F%B9%20%E6%97%BA%E8%A7%92%E5%BD%8C%E6%95%A6%E9%81%93726%E8%99%9F",
+      "sourceLabel": "GroupBuya（2026-11-22 KKday 快閃）· U Food · Buffet Cat 價目表",
+      "sourceUrl": "https://www.groupbuya.com/jetso/557669-KKday-11%E6%9C%8823%E6%97%A518",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/251659",
+      "tags": [
+        "放題",
+        "大閘蟹",
+        "旺角",
+        "黃大仙",
+        "KKday",
+        "蟹粉"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-harbourplaza8degrees-xmas-buffet-20261122",
+      "category": "dining",
+      "title": "土瓜灣 8 度海逸酒店聖誕自助餐：晚餐 HK$374 起（5 折），12 月即開生蠔回歸",
+      "subtitle": "12/14–1/1 節日檔期 · 聖誕午餐 HK$314 · 半自助午餐 HK$221 · 雙人聖誕下午茶 HK$256 · 購買期至 11/24",
+      "venue": "土瓜灣九龍城道 199 號 8 度海逸酒店地下 8 度餐廳 Café 8 Degrees",
+      "priceLabel": "聖誕自助晚餐成人 HK$374／位起（原價 HK$748，約 5 折）；聖誕自助午餐成人 HK$314／位起（原價約 HK$628）；聖誕半自助午餐 HK$221；雙人聖誕下午茶 HK$256（第二位加 HK$28 起，人均 HK$128）；The Pool Bar 六道菜節日晚餐 2 位 HK$826 起（人均 HK$413）；以上未包服務費，餐廳現場另收原價加一",
+      "priceValue": 374,
+      "originalLabel": "原價自助晚餐 HK$748／位（GroupBuya 引 KKday 聖誕早鳥快閃）",
+      "discountPct": 50,
+      "endsAt": "2027-01-01T22:00:00+08:00",
+      "period": "購買期：2026-11-18 15:00 至 11-24 23:59（KKday 快閃）；用餐期：2026-12-14 至 2027-01-01（節日及聖誕自助餐）；11 月「極品蟹賞」自助晚餐至 11-30，12-01 起自助晚餐加入即開生蠔",
+      "summary": "土瓜灣 8 度海逸酒店 8 度餐廳推出聖誕及節日自助餐快閃，12 月 14 日至 2027 年 1 月 1 日供應，自助晚餐成人 HK$374／位起、自助午餐 HK$314／位起，對比原價 HK$748 大約 5 折，是九龍區少數真正半價的聖誕 buffet。12 月 1 日起自助晚餐加入即開生蠔，冰鎮海鮮有鱈場蟹腳及麵包蟹，熱食有蒜蓉辣椒蒸扇貝、澳洲草飼有骨肉眼扒、香煎鴨肝配黑松露汁。不想食晚餐的話，聖誕半自助午餐 HK$221，雙人聖誕下午茶 HK$256（第二位加 HK$28 起）人均 HK$128，The Pool Bar 六道菜節日晚餐 2 位 HK$826 起。要留意 KKday 價未包服務費，現場會按原價另收加一；11 月 30 日前惠顧「極品蟹賞」自助晚餐每位另送兩隻清蒸大閘蟹。購買期至 11 月 24 日，價格以酒店及 KKday 官方公佈為準。",
+      "highlights": [
+        "聖誕自助晚餐 HK$374／位起（原價 HK$748，5 折）",
+        "聖誕自助午餐 HK$314／位起",
+        "12/1 起自助晚餐即開生蠔回歸",
+        "雙人聖誕下午茶 HK$256（人均 HK$128）",
+        "購買期至 11/24；用餐 12/14–2027/1/1"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=8%E5%BA%A6%E6%B5%B7%E9%80%B8%E9%85%92%E5%BA%97%208%20%E5%BA%A6%E9%A4%90%E5%BB%B3%20%E5%9C%9F%E7%93%9C%E7%81%A3",
+      "sourceLabel": "RunHotel（2026-11-19）· GroupBuya（2026-11-17 KKday 聖誕早鳥）· KKday 產品頁 115719",
+      "sourceUrl": "https://www.runhotel.hk/harbour-plaza-8-degrees-christmas-buffet-2026/",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/115719",
+      "tags": [
+        "自助餐",
+        "聖誕",
+        "酒店餐飲",
+        "土瓜灣",
+        "KKday",
+        "5折"
+      ],
+      "sample": false,
+      "daysLeft": 0,
+      "status": "expired"
+    },
+    {
+      "id": "dining-hotelease-eatease-xmas-bogo-20261227",
+      "category": "dining",
+      "title": "旭逸酒店．荃灣 Eat@ease 聖誕佛跳牆海鮮自助晚餐買一送一：人均 HK$323（原價 HK$592／位）",
+      "subtitle": "KKday 快閃 · 2 位 HK$646／4 位 HK$1,292 · 每位奉送一品佛跳牆 · 任食即開生蠔及鱈場蟹腳",
+      "venue": "Eat@ease，旭逸酒店．荃灣 1 樓（葵涌圳邊街 15–19 號）",
+      "priceLabel": "【買一送一】HK$646／2 位（人均 HK$323，原價 HK$592／位，約 55 折）；【買二送二】HK$1,292／4 位（人均 HK$323）；另設 6 折 HK$350／位起",
+      "priceValue": 323,
+      "originalLabel": "KKday 標原價 HK$592／位（已包加一；酒店官網標成人 HK$538 另收加一）",
+      "discountPct": 45,
+      "endsAt": "2027-01-01T23:59:00+08:00",
+      "period": "適用日期：2026-12-19 至 12-23、12-31 及 2027-01-01，用餐時段 18:00–21:30；買一送一最少須購買 2 位、買二送二最少 4 位，大小同價。預訂一經確認不得取消或修改，不可與其他優惠同時使用。供應及價錢以 KKday 及酒店官方公佈為準。",
+      "summary": "旭逸酒店．荃灣 Eat@ease 聖誕推出佛跳牆「蠔華 生蠔、海鮮」自助晚餐，KKday 快閃買一送一 2 位 HK$646（人均 HK$323，原價 HK$592／位，約 55 折），另有買二送二 4 位 HK$1,292。每位奉送嚐味一品佛跳牆（鮑魚、海參、海鮮），任食即開生蠔、鱈場蟹腳、冰鎮海鮮、雜錦刺身、日式爐端燒、香燒澳洲肉眼扒、脆皮燒乳豬及太史五蛇羹。適用 12/19–23、12/31 及 2027/1/1，除夕及元旦仲有得食。一切以商戶官方公佈為準。",
+      "highlights": [
+        "買一送一 2 位 HK$646（人均 HK$323，原價 HK$592／位，約 55 折）",
+        "每位奉送一品佛跳牆（鮑魚、海參、海鮮）",
+        "任食即開生蠔、鱈場蟹腳、冰鎮海鮮、刺身、爐端燒、脆皮燒乳豬",
+        "適用 12/19–23、12/31 及 2027/1/1（18:00–21:30）；買二送二 4 位 HK$1,292",
+        "地址：葵涌圳邊街 15–19 號旭逸酒店．荃灣 1 樓；查詢 3958 8355"
+      ],
+      "url": "https://www.kkday.com/zh-hk/product/161232",
+      "sourceLabel": "KKday 161232 官方產品頁 · 旭逸酒店聖誕慶典官網 · Yahoo Food／HKBuffetHunter",
+      "sourceUrl": "https://www.kkday.com/zh-hk/product/161232",
+      "bookingUrl": "https://www.kkday.com/zh-hk/product/161232",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%97%AD%E9%80%B8%E9%85%92%E5%BA%97%20%E8%8D%83%E7%81%A3%20Eat%40ease%20%E8%91%B5%E6%B6%8C%E5%9C%B3%E9%82%8A%E8%A1%9715-19%E8%99%9F",
+      "tags": [
+        "酒店自助餐",
+        "買一送一",
+        "聖誕",
+        "除夕",
+        "荃灣",
+        "生蠔"
       ],
       "sample": false,
       "daysLeft": 0,
